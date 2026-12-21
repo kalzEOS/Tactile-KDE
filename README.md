@@ -8,7 +8,7 @@ Konsole, with light and dark variants where applicable.
 
 ![Tactile Dark Plasma preview](docs/screenshots/plasma-style-ksvg-preview-dark.png)
 
-![Tactile Icons at common panel and application sizes](docs/screenshots/icon-size-showcase.png)
+![Tactile Icons showcase: Firefox, Dolphin, Steam, VLC, Spotify, Octopi, Kvantum, and Windscribe](docs/screenshots/icon-showcase.png)
 
 ## Included
 
@@ -45,6 +45,12 @@ PySide6 available, regenerate them from the installed styles with:
 ```sh
 QT_QPA_PLATFORM=offscreen python3 tools/render_plasma_ksvg_preview.py
 QT_QPA_PLATFORM=offscreen python3 tools/render_plasma_ksvg_preview.py --dark
+```
+
+Regenerate the curated icon showcase with:
+
+```sh
+QT_QPA_PLATFORM=offscreen python3 tools/render_icon_showcase.py
 ```
 
 ## Attribution
