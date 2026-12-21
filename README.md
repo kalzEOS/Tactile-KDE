@@ -53,8 +53,10 @@ python3 recolor_folders.py blue --list
 python3 recolor_folders.py blue
 ```
 
-Available colors are black, blue, brown, cyan, green, grey, magenta, orange,
-red, violet, and yellow. Replace `blue` with another color to switch palettes.
+Available colors are black, blue, brown, cyan, green, grey, lime, magenta,
+orange, pink, purple, red, teal, violet, and yellow. The pink, purple, teal,
+and lime palettes are derived from the existing folder gradients to preserve
+their shading and depth. Replace `blue` with another color to switch palettes.
 
 ## Preview rendering
 
