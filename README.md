@@ -1,5 +1,5 @@
 # Tactile KDE
-
+This is a collection of color schemes, themes, and icons that I put together primarily for my own personal use and uploaded here as a backup and to share with anyone who might enjoy them. It's an ongoing personal project, so some things may be imperfect or inconsistent, and that's okay. Feel free to use, modify, or build upon it to suit your own preferences.
 Tactile KDE is an independent collection of dimensional themes for KDE Plasma
 6. It brings a shared tactile style to Plasma, Qt applications, icons, and
 Konsole, with light and dark variants where applicable.
