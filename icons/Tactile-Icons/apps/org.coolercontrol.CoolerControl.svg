@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- oxylite-depth-refinement: batch-3 / cooler-control -->
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<defs>
+      <linearGradient id="box" x1=".08" y1="0" x2=".92" y2="1"><stop stop-color="#fff"/><stop offset=".18" stop-color="#d9dcff"/><stop offset=".45" stop-color="#726bb0"/><stop offset=".75" stop-color="#40385f"/><stop offset="1" stop-color="#1a2034"/></linearGradient>
+      <linearGradient id="steel" x1="0" y1="0" x2="1" y2=".4"><stop stop-color="#425360"/><stop offset=".22" stop-color="#fff"/><stop offset=".48" stop-color="#80929a"/><stop offset=".74" stop-color="#f9ffff"/><stop offset="1" stop-color="#384852"/></linearGradient>
+      <linearGradient id="blue" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#c8ffff"/><stop offset=".25" stop-color="#65d9f4"/><stop offset="1" stop-color="#1880ba"/></linearGradient>
+      <linearGradient id="pink" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ffe8ff"/><stop offset=".28" stop-color="#ee83de"/><stop offset="1" stop-color="#9c3b9d"/></linearGradient>
+      <filter id="shadow" x="-20%" y="-25%" width="140%" height="150%"><feGaussianBlur stdDeviation="4"/></filter></defs>
+
+      <ellipse cx="128" cy="220" rx="87" ry="10" fill="#1a1933" opacity=".32" filter="url(#shadow)"/>
+      <path d="M47 26h162q18 0 18 18v153q0 18-18 18H47q-18 0-18-18V44q0-18 18-18Z" fill="url(#box)" stroke="#4a4773" stroke-width="4"/>
+      <path d="M44 42q45-10 83-5m78 3v17" fill="none" stroke="#fff" stroke-opacity=".78" stroke-width="4" stroke-linecap="round"/>
+      <g fill="url(#steel)" stroke="#1e2d3a" stroke-width="2"><rect x="67" y="60" width="16" height="133" rx="8"/><rect x="120" y="60" width="16" height="133" rx="8"/><rect x="173" y="60" width="16" height="133" rx="8"/></g>
+      <path d="M75 70v105m53-105v75m53-75v115" stroke="#263849" stroke-width="4" stroke-linecap="round"/><path d="M75 106v69m53-49v24m53 0v45" stroke="url(#blue)" stroke-width="5" stroke-linecap="round"/>
+      <g fill="url(#steel)" stroke="#263341" stroke-width="3"><path d="M57 88q0-11 12-11h19q12 0 12 11v12q0 11-12 11H69q-12 0-12-11Zm53 62q0-11 12-11h19q12 0 12 11v12q0 11-12 11h-19q-12 0-12-11Zm53-77q0-11 12-11h19q12 0 12 11v12q0 11-12 11h-19q-12 0-12-11Z"/></g>
+      <path d="M66 84q8-4 17-1m48 62q9-4 17 0m47-80q9-4 16 0" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/><circle cx="48" cy="203" r="4" fill="#b7fff8" stroke="#fff"/>
+    
+</svg>

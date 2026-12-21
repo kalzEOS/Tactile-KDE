@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="4.027852 6.777852 247.944296 247.944296">
+<!-- Batch 4: org.duckstation.DuckStation; source art retained, with material treatment selected for this object -->
+<defs>
+<linearGradient id="m-darkMetal" x1="0" y1="0" x2=".8" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#aeb8bf"/><stop offset=".2" stop-color="#515860"/><stop offset=".68" stop-color="#222830"/><stop offset=".9" stop-color="#929ca4"/><stop offset="1" stop-color="#151a20"/></linearGradient>
+<linearGradient id="m-silverEnamel" x1="0" y1="0" x2=".8" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#fff"/><stop offset=".22" stop-color="#fafafa"/><stop offset=".52" stop-color="#c9d3d7"/><stop offset=".82" stop-color="#929da3"/><stop offset=".94" stop-color="#fff"/><stop offset="1" stop-color="#a5afb4"/></linearGradient>
+<linearGradient id="m-cobalt" x1="0" y1="0" x2=".8" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#d4f1ff"/><stop offset=".18" stop-color="#66bcff"/><stop offset=".56" stop-color="#2073d9"/><stop offset=".84" stop-color="#12458d"/><stop offset=".96" stop-color="#8fe3ff"/><stop offset="1" stop-color="#0b3267"/></linearGradient>
+<linearGradient id="m-leafEnamel" x1="0" y1="0" x2=".8" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#e4ffd0"/><stop offset=".22" stop-color="#83dc62"/><stop offset=".68" stop-color="#279647"/><stop offset="1" stop-color="#12562d"/></linearGradient>
+<linearGradient id="m-deepLeaf" x1="0" y1="0" x2=".8" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#83d98a"/><stop offset=".35" stop-color="#187542"/><stop offset="1" stop-color="#063b2b"/></linearGradient>
+<linearGradient id="m-copper" x1="0" y1="0" x2=".8" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#ffe1ba"/><stop offset=".2" stop-color="#d38a59"/><stop offset=".62" stop-color="#8e4a2c"/><stop offset=".9" stop-color="#f1b184"/><stop offset="1" stop-color="#63301e"/></linearGradient>
+<linearGradient id="m-copperLight" x1="0" y1="0" x2=".8" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#fff1d4"/><stop offset=".3" stop-color="#eab978"/><stop offset=".72" stop-color="#ac602b"/><stop offset="1" stop-color="#753914"/></linearGradient>
+<linearGradient id="m-redEnamel" x1="0" y1="0" x2=".8" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#ffd4c6"/><stop offset=".2" stop-color="#ff735d"/><stop offset=".68" stop-color="#d83226"/><stop offset="1" stop-color="#81201e"/></linearGradient>
+<linearGradient id="m-amberEnamel" x1="0" y1="0" x2=".8" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#fff4bd"/><stop offset=".22" stop-color="#ffbd51"/><stop offset=".68" stop-color="#dc7411"/><stop offset="1" stop-color="#873e0c"/></linearGradient>
+<linearGradient id="m-vellum" x1="0" y1="0" x2=".8" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#fffef5"/><stop offset=".42" stop-color="#f2eee2"/><stop offset=".78" stop-color="#c9c4b7"/><stop offset=".94" stop-color="#fffdf2"/><stop offset="1" stop-color="#aaa69b"/></linearGradient>
+<linearGradient id="m-violetEnamel" x1="0" y1="0" x2=".8" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#ded8ff"/><stop offset=".24" stop-color="#9385d3"/><stop offset=".7" stop-color="#524878"/><stop offset="1" stop-color="#2e2947"/></linearGradient>
+<linearGradient id="m-recorderBlue" x1="0" y1="0" x2=".8" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#c8f1ff"/><stop offset=".2" stop-color="#45b6ff"/><stop offset=".62" stop-color="#087bd5"/><stop offset=".9" stop-color="#07508e"/><stop offset="1" stop-color="#43a8e7"/></linearGradient>
+<linearGradient id="m-bookGreen" x1="0" y1="0" x2=".8" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#b3f2db"/><stop offset=".2" stop-color="#26ad91"/><stop offset=".66" stop-color="#087267"/><stop offset=".92" stop-color="#1fc7a4"/><stop offset="1" stop-color="#064d49"/></linearGradient>
+<linearGradient id="m-duckOrange" x1="0" y1="0" x2=".8" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#fff0a3"/><stop offset=".24" stop-color="#ffad21"/><stop offset=".7" stop-color="#e85808"/><stop offset="1" stop-color="#993300"/></linearGradient>
+<linearGradient id="m-duckShadow" x1="0" y1="0" x2=".8" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#ffb45b"/><stop offset=".5" stop-color="#a63200"/><stop offset="1" stop-color="#511800"/></linearGradient>
+
+<filter id="softShadow" x="-25%" y="-25%" width="150%" height="165%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="0.3002" result="b"/><feOffset in="b" dx="0.1001" dy="0.6204" result="o"/><feFlood flood-color="#201713" flood-opacity=".48" result="s"/><feComposite in="s" in2="o" operator="in"/></filter>
+<filter id="objectFace" x="-24%" y="-24%" width="148%" height="160%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="0.0901" result="height"/><feSpecularLighting in="height" surfaceScale="0.6804" specularConstant="1.05" specularExponent="14" lighting-color="#fff1b2" result="shine"><feDistantLight azimuth="225" elevation="66"/></feSpecularLighting><feComposite in="shine" in2="SourceAlpha" operator="in" result="edge"/><feMerge><feMergeNode in="SourceGraphic"/><feMergeNode in="edge"/></feMerge></filter>
+<filter id="screenFace" x="-24%" y="-24%" width="148%" height="160%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="0.1401" result="height"/><feSpecularLighting in="height" surfaceScale="0.4403" specularConstant=".78" specularExponent="18" lighting-color="#fff1b2" result="shine"><feDistantLight azimuth="225" elevation="70"/></feSpecularLighting><feComposite in="shine" in2="SourceAlpha" operator="in" result="edge"/><feMerge><feMergeNode in="SourceGraphic"/><feMergeNode in="edge"/></feMerge></filter>
+<filter id="gearSide" x="-30%" y="-30%" width="160%" height="170%"><feMorphology in="SourceAlpha" operator="dilate" radius="0.2201" result="edge"/><feFlood flood-color="#612000" result="metal"/><feComposite in="metal" in2="edge" operator="in"/></filter></defs>
+<g transform="translate(5.5736 6.5105) scale(4.996997)"><g><path xmlns="http://www.w3.org/2000/svg" style="opacity:0.2" d="m 26,28.103563 -2,1.154296 v 6.509766 2.251953 l 2,1.15625 2,1.154297 2,-1.154297 v -2.251953 l -2,-1.15625 v -6.509766 z m -7,4.796875 -2,1.154297 v 6.509765 2.251953 l 2,1.15625 2,1.154297 2,-1.154297 V 41.72075 L 21,40.5645 v -6.509765 z" />
+ <path xmlns="http://www.w3.org/2000/svg" d="m 26,33.613787 -2,1.154297 v 2.251369 l 2,1.15625 2,1.154297 2,-1.154297 v -2.251369 l -2,-1.15625 z" fill="url(#m-duckShadow)" />
+ <path xmlns="http://www.w3.org/2000/svg" d="m 26,33.613203 -2,1.154297 2,1.15625 2,1.154297 2,-1.154297 -2,-1.15625 z" fill="url(#m-duckOrange)" />
+ <path xmlns="http://www.w3.org/2000/svg" d="m 26,27.103697 2,1.1547 v 6.509686 l -2,1.154701 -2,-1.154701 v -6.509686 z" fill="url(#m-duckOrange)" />
+ <path xmlns="http://www.w3.org/2000/svg" d="m 28,39.33 2,-1.154297 V 35.92375 l -2,1.154297 z" fill="url(#m-duckOrange)" />
+ <path xmlns="http://www.w3.org/2000/svg" d="m 26,27.103697 v 8.819087 l -2,-1.154701 v -6.509686 z" fill="url(#m-duckShadow)" />
+ <path xmlns="http://www.w3.org/2000/svg" d="m 19,38.41074 -2,1.154297 v 2.251369 l 2,1.15625 2,1.154297 2,-1.154297 v -2.251369 l -2,-1.15625 z" fill="url(#m-duckShadow)" />
+ <path xmlns="http://www.w3.org/2000/svg" d="m 21,44.126953 2,-1.154297 V 40.720703 L 21,41.875 Z" fill="url(#m-duckOrange)" />
+ <path xmlns="http://www.w3.org/2000/svg" d="M 19 38.410156 L 17 39.564453 L 19 40.720703 L 21 41.875 L 23 40.720703 L 21 39.564453 L 19 38.410156 z" fill="url(#m-duckOrange)" />
+ <path xmlns="http://www.w3.org/2000/svg" d="m 19,31.90065 2,1.1547 v 6.509686 l -2,1.154701 -2,-1.154701 V 33.05535 Z" fill="url(#m-duckOrange)" />
+ <path xmlns="http://www.w3.org/2000/svg" d="m 19,31.90065 v 8.819087 L 17,39.565036 V 33.05535 Z" fill="url(#m-duckShadow)" />
+ <path xmlns="http://www.w3.org/2000/svg" style="opacity:0.2" d="M 20,9.6421881 32,16.570391 32,30.426798 20,37.355 8,30.426797 l 4e-7,-13.856406 z" />
+ <path xmlns="http://www.w3.org/2000/svg" d="M 20,8.6421881 32,15.570391 32,29.426798 20,36.355 8,29.426797 l 4e-7,-13.856406 z" fill="url(#m-goldEnamel)" />
+ <path xmlns="http://www.w3.org/2000/svg" d="M 8,15.569599 V 29.42702 l 12,6.927735 V 22.499286 Z" fill="url(#m-duckOrange)" />
+ <path xmlns="http://www.w3.org/2000/svg" style="opacity:0.2" d="m 27,4.5089912 10,5.7735028 -10e-7,11.547005 L 27,27.603001 17,21.829498 l 1e-6,-11.547005 z" />
+ <path xmlns="http://www.w3.org/2000/svg" d="M 20,8.6418633 8,15.569599 20,22.499286 32,15.569599 Z" fill="url(#m-goldEnamel)" />
+ <path xmlns="http://www.w3.org/2000/svg" style="opacity:0.2" d="m 12,5.0403957 4,2.3094012 0,4.6188021 -4,2.309401 -4,-2.309401 10e-8,-4.6188023 z" />
+ <path xmlns="http://www.w3.org/2000/svg" d="m 12,4.040473 4,2.3094011 0,4.6188019 -4,2.309401 -4,-2.309401 10e-8,-4.6188021 z" fill="url(#m-duckOrange)" />
+ <path xmlns="http://www.w3.org/2000/svg" d="M 27,3.5085487 37,9.2820514 36.999999,20.829056 27,26.602558 17,20.829056 l 1e-6,-11.5470052 z" fill="url(#m-duckOrange)" />
+ <path xmlns="http://www.w3.org/2000/svg" style="opacity:0.2" d="m 35,22 -6,1 v 2 l 6,3 6,-3 v -2 z" />
+ <path xmlns="http://www.w3.org/2000/svg" transform="matrix(0.89442719,0.44721359,-0.89442719,0.44721359,0,0)" d="m 43.044312,3.9131148 6.708204,6.7082042 H 43.044312 L 40.808239,8.3852558 Z" fill="url(#m-duckShadow)" />
+ <path xmlns="http://www.w3.org/2000/svg" d="m 35.000007,20.999999 v 6 l 6,-3 9e-6,-2 z" fill="url(#m-duckOrange)" />
+ <rect xmlns="http://www.w3.org/2000/svg" width="6.708" height="6.708" x="40.81" y="1.68" transform="matrix(0.89442719,0.44721359,-0.89442719,0.44721359,0,0)" fill="url(#m-duckOrange)" />
+ <path xmlns="http://www.w3.org/2000/svg" style="fill:#3f3f3f" d="m 29,17.8 2,-1.2 v 2.7 l -2,1.2 z" />
+ <path xmlns="http://www.w3.org/2000/svg" d="m 17,9.28125 v 11.546875 l 10,5.775391 V 15.054688 Z" fill="url(#m-duckOrange)" />
+ <path xmlns="http://www.w3.org/2000/svg" d="M 27 3.5078125 L 17 9.28125 L 27 15.054688 L 37 9.28125 L 27 3.5078125 z" fill="url(#m-goldEnamel)" />
+ <path xmlns="http://www.w3.org/2000/svg" style="fill:#3f3f3f" d="m 33,15.553 2,-1.2 v 2.7 l -2,1.2 z" />
+ <path xmlns="http://www.w3.org/2000/svg" d="M 8,6.3496094 V 10.96875 l 4,2.308594 c 0,7.33e-4 0,-4.6171878 0,-4.6171878 z" fill="url(#m-duckOrange)" />
+ <path xmlns="http://www.w3.org/2000/svg" d="M 12 4.0410156 L 8 6.3496094 L 12 8.6601562 L 16 6.3496094 L 12 4.0410156 z" fill="url(#m-goldEnamel)" />
+ <path xmlns="http://www.w3.org/2000/svg" style="opacity:0.2;fill:#ffffff" d="M 27 3.5078125 L 17 9.28125 L 17.865234 9.78125 L 27 4.5078125 L 36.134766 9.78125 L 37 9.28125 L 27 3.5078125 z" />
+ <path xmlns="http://www.w3.org/2000/svg" style="opacity:0.2;fill:#ffffff" d="M 12 4.0410156 L 8 6.3496094 L 8.8652344 6.8496094 L 12 5.0410156 L 15.134766 6.8496094 L 16 6.3496094 L 12 4.0410156 z" />
+</g><g id="raised"><path xmlns="http://www.w3.org/2000/svg" style="opacity:0.2" d="m 26,28.103563 -2,1.154296 v 6.509766 2.251953 l 2,1.15625 2,1.154297 2,-1.154297 v -2.251953 l -2,-1.15625 v -6.509766 z m -7,4.796875 -2,1.154297 v 6.509765 2.251953 l 2,1.15625 2,1.154297 2,-1.154297 V 41.72075 L 21,40.5645 v -6.509765 z" />
+ <path xmlns="http://www.w3.org/2000/svg" d="m 26,33.613787 -2,1.154297 v 2.251369 l 2,1.15625 2,1.154297 2,-1.154297 v -2.251369 l -2,-1.15625 z" fill="url(#m-duckShadow)" />
+ <path xmlns="http://www.w3.org/2000/svg" d="m 26,33.613203 -2,1.154297 2,1.15625 2,1.154297 2,-1.154297 -2,-1.15625 z" fill="url(#m-duckOrange)" />
+ <path xmlns="http://www.w3.org/2000/svg" d="m 26,27.103697 2,1.1547 v 6.509686 l -2,1.154701 -2,-1.154701 v -6.509686 z" fill="url(#m-duckOrange)" />
+ <path xmlns="http://www.w3.org/2000/svg" d="m 28,39.33 2,-1.154297 V 35.92375 l -2,1.154297 z" fill="url(#m-duckOrange)" />
+ <path xmlns="http://www.w3.org/2000/svg" d="m 26,27.103697 v 8.819087 l -2,-1.154701 v -6.509686 z" fill="url(#m-duckShadow)" />
+ <path xmlns="http://www.w3.org/2000/svg" d="m 19,38.41074 -2,1.154297 v 2.251369 l 2,1.15625 2,1.154297 2,-1.154297 v -2.251369 l -2,-1.15625 z" fill="url(#m-duckShadow)" />
+ <path xmlns="http://www.w3.org/2000/svg" d="m 21,44.126953 2,-1.154297 V 40.720703 L 21,41.875 Z" fill="url(#m-duckOrange)" />
+ <path xmlns="http://www.w3.org/2000/svg" d="M 19 38.410156 L 17 39.564453 L 19 40.720703 L 21 41.875 L 23 40.720703 L 21 39.564453 L 19 38.410156 z" fill="url(#m-duckOrange)" />
+ <path xmlns="http://www.w3.org/2000/svg" d="m 19,31.90065 2,1.1547 v 6.509686 l -2,1.154701 -2,-1.154701 V 33.05535 Z" fill="url(#m-duckOrange)" />
+ <path xmlns="http://www.w3.org/2000/svg" d="m 19,31.90065 v 8.819087 L 17,39.565036 V 33.05535 Z" fill="url(#m-duckShadow)" />
+ <path xmlns="http://www.w3.org/2000/svg" style="opacity:0.2" d="M 20,9.6421881 32,16.570391 32,30.426798 20,37.355 8,30.426797 l 4e-7,-13.856406 z" />
+ <path xmlns="http://www.w3.org/2000/svg" d="M 20,8.6421881 32,15.570391 32,29.426798 20,36.355 8,29.426797 l 4e-7,-13.856406 z" fill="url(#m-goldEnamel)" />
+ <path xmlns="http://www.w3.org/2000/svg" d="M 8,15.569599 V 29.42702 l 12,6.927735 V 22.499286 Z" fill="url(#m-duckOrange)" />
+ <path xmlns="http://www.w3.org/2000/svg" style="opacity:0.2" d="m 27,4.5089912 10,5.7735028 -10e-7,11.547005 L 27,27.603001 17,21.829498 l 1e-6,-11.547005 z" />
+ <path xmlns="http://www.w3.org/2000/svg" d="M 20,8.6418633 8,15.569599 20,22.499286 32,15.569599 Z" fill="url(#m-goldEnamel)" />
+ <path xmlns="http://www.w3.org/2000/svg" style="opacity:0.2" d="m 12,5.0403957 4,2.3094012 0,4.6188021 -4,2.309401 -4,-2.309401 10e-8,-4.6188023 z" />
+ <path xmlns="http://www.w3.org/2000/svg" d="m 12,4.040473 4,2.3094011 0,4.6188019 -4,2.309401 -4,-2.309401 10e-8,-4.6188021 z" fill="url(#m-duckOrange)" />
+ <path xmlns="http://www.w3.org/2000/svg" d="M 27,3.5085487 37,9.2820514 36.999999,20.829056 27,26.602558 17,20.829056 l 1e-6,-11.5470052 z" fill="url(#m-duckOrange)" />
+ <path xmlns="http://www.w3.org/2000/svg" style="opacity:0.2" d="m 35,22 -6,1 v 2 l 6,3 6,-3 v -2 z" />
+ <path xmlns="http://www.w3.org/2000/svg" transform="matrix(0.89442719,0.44721359,-0.89442719,0.44721359,0,0)" d="m 43.044312,3.9131148 6.708204,6.7082042 H 43.044312 L 40.808239,8.3852558 Z" fill="url(#m-duckShadow)" />
+ <path xmlns="http://www.w3.org/2000/svg" d="m 35.000007,20.999999 v 6 l 6,-3 9e-6,-2 z" fill="url(#m-duckOrange)" />
+ <rect xmlns="http://www.w3.org/2000/svg" width="6.708" height="6.708" x="40.81" y="1.68" transform="matrix(0.89442719,0.44721359,-0.89442719,0.44721359,0,0)" fill="url(#m-duckOrange)" />
+ <path xmlns="http://www.w3.org/2000/svg" style="fill:#3f3f3f" d="m 29,17.8 2,-1.2 v 2.7 l -2,1.2 z" />
+ <path xmlns="http://www.w3.org/2000/svg" d="m 17,9.28125 v 11.546875 l 10,5.775391 V 15.054688 Z" fill="url(#m-duckOrange)" />
+ <path xmlns="http://www.w3.org/2000/svg" d="M 27 3.5078125 L 17 9.28125 L 27 15.054688 L 37 9.28125 L 27 3.5078125 z" fill="url(#m-goldEnamel)" />
+ <path xmlns="http://www.w3.org/2000/svg" style="fill:#3f3f3f" d="m 33,15.553 2,-1.2 v 2.7 l -2,1.2 z" />
+ <path xmlns="http://www.w3.org/2000/svg" d="M 8,6.3496094 V 10.96875 l 4,2.308594 c 0,7.33e-4 0,-4.6171878 0,-4.6171878 z" fill="url(#m-duckOrange)" />
+ <path xmlns="http://www.w3.org/2000/svg" d="M 12 4.0410156 L 8 6.3496094 L 12 8.6601562 L 16 6.3496094 L 12 4.0410156 z" fill="url(#m-goldEnamel)" />
+ <path xmlns="http://www.w3.org/2000/svg" style="opacity:0.2;fill:#ffffff" d="M 27 3.5078125 L 17 9.28125 L 17.865234 9.78125 L 27 4.5078125 L 36.134766 9.78125 L 37 9.28125 L 27 3.5078125 z" />
+ <path xmlns="http://www.w3.org/2000/svg" style="opacity:0.2;fill:#ffffff" d="M 12 4.0410156 L 8 6.3496094 L 8.8652344 6.8496094 L 12 5.0410156 L 15.134766 6.8496094 L 16 6.3496094 L 12 4.0410156 z" />
+</g><use href="#raised" filter="url(#softShadow)"/><use href="#raised" filter="url(#gearSide)" transform="translate(0 1.4008)"/><use href="#raised" filter="url(#objectFace)"/></g>
+</svg>

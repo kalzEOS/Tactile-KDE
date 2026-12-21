@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Stacer's original circular gauge and wordmark, rebuilt as a modeled instrument. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="housing" x1=".18" y1="0" x2=".82" y2="1">
+      <stop stop-color="#ffffff"/><stop offset=".12" stop-color="#d8e7e9"/>
+      <stop offset=".31" stop-color="#718790"/><stop offset=".49" stop-color="#f5ffff"/>
+      <stop offset=".68" stop-color="#8ba0a5"/><stop offset=".87" stop-color="#526973"/>
+      <stop offset="1" stop-color="#243b45"/>
+    </linearGradient>
+    <linearGradient id="bezel" x1=".16" y1="0" x2=".84" y2="1">
+      <stop stop-color="#faffff"/><stop offset=".14" stop-color="#b5cbd0"/>
+      <stop offset=".36" stop-color="#516a74"/><stop offset=".53" stop-color="#e6f3f4"/>
+      <stop offset=".74" stop-color="#718992"/><stop offset="1" stop-color="#263e48"/>
+    </linearGradient>
+    <radialGradient id="dial" cx=".32" cy=".2" r=".9">
+      <stop stop-color="#617c86"/><stop offset=".38" stop-color="#304b58"/>
+      <stop offset=".76" stop-color="#1b3341"/><stop offset="1" stop-color="#10232e"/>
+    </radialGradient>
+    <linearGradient id="glass" x1=".12" y1="0" x2=".78" y2="1">
+      <stop stop-color="#efffff" stop-opacity=".16"/><stop offset=".28" stop-color="#9fe4e4" stop-opacity=".04"/>
+      <stop offset=".74" stop-color="#071a25" stop-opacity=".02"/><stop offset="1" stop-color="#071a25" stop-opacity=".3"/>
+    </linearGradient>
+    <linearGradient id="cyan" x1=".15" y1="0" x2=".78" y2="1">
+      <stop stop-color="#eaffff"/><stop offset=".18" stop-color="#a6fff5"/>
+      <stop offset=".48" stop-color="#52e5d5"/><stop offset=".8" stop-color="#28a9a7"/>
+      <stop offset="1" stop-color="#12646d"/>
+    </linearGradient>
+    <linearGradient id="needle" x1=".1" y1="0" x2=".9" y2="1">
+      <stop stop-color="#ffffff"/><stop offset=".22" stop-color="#d8f4f5"/>
+      <stop offset=".48" stop-color="#82aab4"/><stop offset=".72" stop-color="#f7ffff"/>
+      <stop offset="1" stop-color="#71919a"/>
+    </linearGradient>
+    <linearGradient id="letter" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#ffffff"/><stop offset=".35" stop-color="#edf8f8"/>
+      <stop offset=".72" stop-color="#c8dadd"/><stop offset="1" stop-color="#839da4"/>
+    </linearGradient>
+    <filter id="cast-shadow" x="-25%" y="-25%" width="150%" height="160%">
+      <feGaussianBlur stdDeviation="3.2"/>
+    </filter>
+    <clipPath id="dial-clip"><circle cx="128" cy="128" r="83"/></clipPath>
+  </defs>
+
+  <!-- Close, soft grounding shadow; the case remains an independent object. -->
+  <ellipse cx="128" cy="226" rx="91" ry="11" fill="#07151d" opacity=".38" filter="url(#cast-shadow)"/>
+  <circle cx="128" cy="132" r="109" fill="#091b25" opacity=".72"/>
+  <circle cx="128" cy="128" r="109" fill="url(#housing)" stroke="#1b303a" stroke-width="3"/>
+  <circle cx="128" cy="128" r="103" fill="url(#bezel)" stroke="#f5ffff" stroke-opacity=".86" stroke-width="2"/>
+  <circle cx="128" cy="128" r="94" fill="#172e3b" stroke="#314b57" stroke-width="3"/>
+  <circle cx="128" cy="128" r="88" fill="url(#bezel)" stroke="#e8ffff" stroke-opacity=".72" stroke-width="1.5"/>
+  <circle cx="128" cy="128" r="83" fill="url(#dial)" stroke="#10232e" stroke-width="2"/>
+
+  <!-- Recessed instrument track and its luminous, enamelled active segment. -->
+  <path d="M53 158 C53 111 85 75 128 75 C171 75 203 111 203 158" fill="none" stroke="#0b1d28" stroke-width="15" stroke-linecap="round"/>
+  <path d="M53 155 C56 118 77 91 105 80 C115 76 122 75 128 75 C171 75 203 111 203 155" fill="none" stroke="#6d8790" stroke-opacity=".72" stroke-width="9" stroke-linecap="round"/>
+  <path d="M53 155 C56 118 77 91 105 80" fill="none" stroke="url(#cyan)" stroke-width="9" stroke-linecap="round"/>
+  <path d="M56 151 C60 119 78 95 101 84" fill="none" stroke="#efffff" stroke-opacity=".78" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Raised scale marks, individually angled like metal index pins. -->
+  <g fill="none" stroke-linecap="round">
+    <g stroke="#d9e9eb" stroke-width="4">
+      <path d="m55 143 13 3"/><path d="m69 111 12 7"/>
+      <path d="m91 87 9 11"/><path d="M128 76v15"/>
+      <path d="m165 87-9 11"/><path d="m187 111-12 7"/>
+      <path d="m201 143-13 3"/>
+    </g>
+    <g stroke="#78929a" stroke-width="1.4" opacity=".9">
+      <path d="m55 140 13 3"/><path d="m69 108 12 7"/>
+      <path d="m91 84 9 11"/><path d="M128 73v15"/>
+      <path d="m165 84-9 11"/><path d="m187 108-12 7"/>
+      <path d="m201 140-13 3"/>
+    </g>
+  </g>
+
+  <!-- Needle: dark occlusion side, reflective metal face, bright leading edge. -->
+  <path d="m124 161 39-67q5-8 7 1l-29 75Z" fill="#081923" opacity=".75" transform="translate(2 4)"/>
+  <path d="m122 158 40-67q4-7 7 1l-28 78Z" fill="#183643" stroke="#071923" stroke-width="2" stroke-linejoin="round" transform="translate(1 2)"/>
+  <path d="m122 155 40-66q4-7 7 1l-28 78Z" fill="url(#needle)" stroke="#dff8f8" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="m127 151 34-57" fill="none" stroke="#ffffff" stroke-opacity=".92" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="128" cy="159" r="15" fill="#0a1e29" opacity=".8" transform="translate(0 3)"/>
+  <circle cx="128" cy="159" r="14" fill="url(#bezel)" stroke="#102632" stroke-width="2"/>
+  <circle cx="128" cy="159" r="8" fill="url(#cyan)" stroke="#efffff" stroke-opacity=".9" stroke-width="1.5"/>
+  <ellipse cx="125" cy="156" rx="3.2" ry="1.6" fill="#ffffff" opacity=".9" transform="rotate(-35 125 156)"/>
+
+  <!-- Convex lens sheen and restrained lower occlusion inside the case. -->
+  <g clip-path="url(#dial-clip)">
+    <path d="M48 101 C69 54 118 39 159 49 C115 49 81 65 62 108Z" fill="#ffffff" opacity=".12"/>
+    <path d="M48 108 C68 67 103 50 132 48" fill="none" stroke="#ffffff" stroke-opacity=".54" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M45 188 Q128 211 211 188 V220 H45Z" fill="url(#glass)"/>
+  </g>
+  <circle cx="128" cy="128" r="83" fill="none" stroke="url(#glass)" stroke-width="4"/>
+
+  <!-- Stacer wordmark is raised on the dial, with a close dark sidewall. -->
+  <text x="128" y="197" text-anchor="middle" font-family="Noto Sans,DejaVu Sans,sans-serif" font-size="11" font-weight="800" letter-spacing="1.15" fill="#071923" stroke="#071923" stroke-width="3.4" paint-order="stroke fill">STACER</text>
+  <text x="128" y="195.5" text-anchor="middle" font-family="Noto Sans,DejaVu Sans,sans-serif" font-size="11" font-weight="800" letter-spacing="1.15" fill="#42616d" stroke="#c1d8dc" stroke-width="1.2" paint-order="stroke fill">STACER</text>
+  <text x="128" y="194" text-anchor="middle" font-family="Noto Sans,DejaVu Sans,sans-serif" font-size="11" font-weight="800" letter-spacing="1.15" fill="url(#letter)">STACER</text>
+  <path d="M105 185 Q128 182 151 185" fill="none" stroke="#ffffff" stroke-opacity=".68" stroke-width="1" stroke-linecap="round"/>
+</svg>

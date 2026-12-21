@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- oxylite-depth-refinement: batch-3 / k3b -->
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<defs>
+      <linearGradient id="ruby" x1=".1" y1="0" x2=".85" y2="1"><stop stop-color="#ffe0dc"/><stop offset=".18" stop-color="#ff695e"/><stop offset=".46" stop-color="#dc2528"/><stop offset=".78" stop-color="#a40e21"/><stop offset="1" stop-color="#530d1c"/></linearGradient>
+      <linearGradient id="silver" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#fff"/><stop offset=".22" stop-color="#cbd8de"/><stop offset=".5" stop-color="#71828a"/><stop offset=".72" stop-color="#fff"/><stop offset="1" stop-color="#374b56"/></linearGradient>
+      <radialGradient id="disc" cx=".28" cy=".2"><stop stop-color="#fff"/><stop offset=".16" stop-color="#eeffff"/><stop offset=".38" stop-color="#c7d9df"/><stop offset=".55" stop-color="#f5ffff"/><stop offset=".8" stop-color="#81959d"/><stop offset="1" stop-color="#243b45"/></radialGradient>
+      <filter id="shadow" x="-20%" y="-25%" width="140%" height="150%"><feGaussianBlur stdDeviation="4"/></filter></defs>
+
+      <ellipse cx="128" cy="222" rx="87" ry="11" fill="#40151c" opacity=".34" filter="url(#shadow)"/>
+      <!-- Optical disc provides the physical form; raised K3b wordmark is etched into ruby enamel. -->
+      <circle cx="128" cy="125" r="94" fill="#43111a" transform="translate(0 6)"/>
+      <circle cx="128" cy="120" r="94" fill="url(#silver)" stroke="#43545b" stroke-width="4"/>
+      <circle cx="128" cy="120" r="84" fill="url(#disc)" stroke="#f5ffff" stroke-width="2"/>
+      <circle cx="128" cy="120" r="55" fill="none" stroke="#91a7ae" stroke-width="2" opacity=".8"/><circle cx="128" cy="120" r="41" fill="none" stroke="#fff" stroke-opacity=".78" stroke-width="3"/>
+      <circle cx="128" cy="120" r="31" fill="url(#ruby)" stroke="#721420" stroke-width="4"/>
+      <circle cx="128" cy="120" r="15" fill="#15252e" stroke="url(#silver)" stroke-width="4"/>
+      <path d="M44 106q22-43 61-59m86 65q-7-34-28-48" fill="none" stroke="#fff" stroke-opacity=".82" stroke-width="5" stroke-linecap="round"/>
+      <path d="M51 148q29 25 71 29m62-28q-13 17-31 23" fill="none" stroke="#526a75" stroke-opacity=".56" stroke-width="4" stroke-linecap="round"/>
+      <path d="M68 184q60 22 120-1" fill="none" stroke="#46121d" stroke-width="4" opacity=".6"/>
+      <text x="128" y="127" text-anchor="middle" font-family="Noto Sans,sans-serif" font-size="22" font-weight="900" fill="#56101e" stroke="#f2b3ac" stroke-width="1" paint-order="stroke fill">K3b</text>
+    
+</svg>

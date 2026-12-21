@@ -1,0 +1,73 @@
+# Tactile KDE
+
+Tactile KDE is an independent collection of dimensional themes for KDE Plasma
+6. It brings a shared tactile style to Plasma, Qt applications, icons, and
+Konsole, with light and dark variants where applicable.
+
+![Tactile Light Plasma preview](docs/screenshots/plasma-style-ksvg-preview.png)
+
+![Tactile Dark Plasma preview](docs/screenshots/plasma-style-ksvg-preview-dark.png)
+
+![Tactile Icons at common panel and application sizes](docs/screenshots/icon-size-showcase.png)
+
+## Included
+
+- **Plasma Style:** Tactile Light and Tactile Dark
+- **Icons:** Tactile Icons, shared by both color modes
+- **KDE color schemes:** Tactile Light and Tactile Dark
+- **Kvantum:** TactileLight and TactileDark (Kvantum identifiers cannot contain spaces)
+- **Konsole:** Tactile Light and Tactile Dark
+- A Plasma component overlay that gives idle tool buttons the matching raised surface
+
+## Install
+
+Requires KDE Plasma 6 and Python 3. Install for your current user with:
+
+```sh
+python3 install.py --dry-run
+python3 install.py
+```
+
+The installer writes only to your user data and configuration directories. It
+does not need `sudo` and does not activate any style or color scheme. Select
+the components you want in System Settings, Kvantum Manager, and Konsole.
+Sign out and back in after installation so Plasma can load its component
+overlay.
+
+The scripts in `tools/` can remove the installed icon theme and Plasma
+component overlay. They refuse to remove the icon theme while it is selected.
+
+## Preview rendering
+
+The bundled Plasma previews use KDE's KSvg renderer. On a Plasma 6 system with
+PySide6 available, regenerate them from the installed styles with:
+
+```sh
+QT_QPA_PLATFORM=offscreen python3 tools/render_plasma_ksvg_preview.py
+QT_QPA_PLATFORM=offscreen python3 tools/render_plasma_ksvg_preview.py --dark
+```
+
+## Attribution
+
+Tactile KDE is independent and is not affiliated with Oxylite or KDE. The icon
+collection retains and adapts artwork from [Oxylite Icons by mx-2 and its
+contributors](https://github.com/mx-2/oxylite-icon-theme). Its upstream README
+and per-file `licenses.yml` are included with the icon files. The Plasma Style
+uses geometry and metrics from KDE's Oxygen theme. See
+[`docs/ATTRIBUTION.md`](docs/ATTRIBUTION.md) for notices and redistribution
+notes.
+
+Application names, logos, and marks remain the property of their respective
+owners. Tactile KDE does not claim ownership of third-party marks.
+
+Tactile KDE's original work is licensed under GPLv3; see [`LICENSE`](LICENSE).
+Third-party artwork retains its own license and attribution, as documented in
+[`docs/ATTRIBUTION.md`](docs/ATTRIBUTION.md) and the icon theme's
+`licenses.yml`.
+
+## Repository layout
+
+- `icons/` — shared Tactile Icons theme
+- `plasma/` — light and dark Plasma Styles and QML support
+- `qt/` — Kvantum, KDE color schemes, and Konsole schemes
+- `tools/` — installers, removers, and the Plasma preview renderer

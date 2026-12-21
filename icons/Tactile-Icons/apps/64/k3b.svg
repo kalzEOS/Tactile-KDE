@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="5.871849 -1.878151 246.256303 246.256303">
+<!-- Batch 5: K3b's red mark becomes a domed ruby-enamel optical-drive face with a raised wordmark --><defs>
+ <linearGradient id="steel" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#fff"/><stop offset=".12" stop-color="#d9e2e5"/><stop offset=".38" stop-color="#74828a"/><stop offset=".62" stop-color="#e9f1f2"/><stop offset=".84" stop-color="#7e898e"/><stop offset="1" stop-color="#424b50"/></linearGradient>
+ <linearGradient id="blackEnamel" x1="0" y1="0" x2=".7" y2="1"><stop stop-color="#59636b"/><stop offset=".16" stop-color="#232b32"/><stop offset=".65" stop-color="#090e13"/><stop offset=".9" stop-color="#35424a"/><stop offset="1" stop-color="#11171c"/></linearGradient>
+ <linearGradient id="redEnamel" x1="0" y1="0" x2=".75" y2="1"><stop stop-color="#ffe2db"/><stop offset=".12" stop-color="#ff675a"/><stop offset=".48" stop-color="#dc211e"/><stop offset=".83" stop-color="#9c151c"/><stop offset=".96" stop-color="#f58377"/><stop offset="1" stop-color="#71121a"/></linearGradient>
+ <linearGradient id="blueEnamel" x1="0" y1="0" x2=".7" y2="1"><stop stop-color="#e2faff"/><stop offset=".18" stop-color="#37b6ed"/><stop offset=".55" stop-color="#0876bb"/><stop offset=".85" stop-color="#06446f"/><stop offset="1" stop-color="#032e52"/></linearGradient>
+ <linearGradient id="goldEnamel" x1="0" y1="0" x2=".7" y2="1"><stop stop-color="#fff4c0"/><stop offset=".18" stop-color="#ffd059"/><stop offset=".62" stop-color="#c77b0b"/><stop offset=".9" stop-color="#f4bf38"/><stop offset="1" stop-color="#78450a"/></linearGradient>
+ <radialGradient id="glass" cx=".3" cy=".2" r=".85"><stop stop-color="#728997"/><stop offset=".18" stop-color="#253947"/><stop offset=".58" stop-color="#08131c"/><stop offset=".88" stop-color="#142632"/><stop offset="1" stop-color="#02080d"/></radialGradient>
+ <filter id="shadow" x="-25%" y="-25%" width="150%" height="170%"><feGaussianBlur in="SourceAlpha" stdDeviation="3" result="b"/><feOffset in="b" dx="1" dy="5" result="o"/><feFlood flood-color="#1b1715" flood-opacity=".52" result="s"/><feComposite in="s" in2="o" operator="in"/></filter>
+ <filter id="bevel" x="-24%" y="-24%" width="148%" height="165%"><feGaussianBlur in="SourceAlpha" stdDeviation=".7" result="h"/><feSpecularLighting in="h" surfaceScale="5" specularConstant="1.2" specularExponent="12" lighting-color="#fff" result="s"><feDistantLight azimuth="225" elevation="68"/></feSpecularLighting><feComposite in="s" in2="SourceAlpha" operator="in" result="shine"/><feMerge><feMergeNode in="SourceGraphic"/><feMergeNode in="shine"/></feMerge></filter>
+ </defs>
+<path d="M48 39q0-18 18-18h124q18 0 18 18v151q0 25-25 25H73q-25 0-25-25z" fill="#62131b" filter="url(#shadow)" transform="translate(0 6)"/>
+<path d="M48 33q0-18 18-18h124q18 0 18 18v151q0 25-25 25H73q-25 0-25-25z" fill="url(#redEnamel)" stroke="#69151b" stroke-width="5"/>
+<path d="M61 36q0-9 10-9h118q10 0 10 9v126q0 21-21 21H82q-21 0-21-21z" fill="none" stroke="#ffc5b8" stroke-width="3" opacity=".8"/>
+<path d="M64 42q45-16 124 0" fill="none" stroke="#fff" stroke-width="5" opacity=".42" stroke-linecap="round"/>
+<text x="128" y="121" text-anchor="middle" font-family="DejaVu Sans" font-size="62" font-weight="900" fill="#7e171d" stroke="#68151a" stroke-width="3" paint-order="stroke" letter-spacing="-8">K3b</text>
+<text x="128" y="121" text-anchor="middle" font-family="DejaVu Sans" font-size="62" font-weight="900" fill="url(#steel)" letter-spacing="-8" filter="url(#bevel)">K3b</text>
+<path d="M81 148h94" stroke="#ffd4c9" stroke-width="2" opacity=".44"/>
+</svg>

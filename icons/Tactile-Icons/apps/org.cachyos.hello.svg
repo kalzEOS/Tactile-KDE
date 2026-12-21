@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- oxylite-depth-refinement: batch-2 / org.cachyos.hello -->
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<defs>
+      <linearGradient id="green" x1=".1" y1="0" x2=".9" y2="1"><stop stop-color="#ebffb0"/><stop offset=".2" stop-color="#9af248"/><stop offset=".5" stop-color="#32b942"/><stop offset=".8" stop-color="#107743"/><stop offset="1" stop-color="#06452e"/></linearGradient>
+      <linearGradient id="blue" x1=".1" y1="0" x2=".9" y2="1"><stop stop-color="#f2ffff"/><stop offset=".2" stop-color="#8beaff"/><stop offset=".55" stop-color="#3195e1"/><stop offset="1" stop-color="#174d91"/></linearGradient>
+      <linearGradient id="teal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b9fff5"/><stop offset=".5" stop-color="#16d6c3"/><stop offset="1" stop-color="#08726e"/></linearGradient>
+      <filter id="softShadow" x="-20%" y="-30%" width="140%" height="165%"><feGaussianBlur stdDeviation="5"/></filter>
+      <filter id="helloContactShadow" x="-20%" y="-30%" width="140%" height="165%"><feGaussianBlur stdDeviation="3"/></filter>
+      <filter id="shadow" x="-20%" y="-25%" width="145%" height="155%"><feGaussianBlur stdDeviation="4"/></filter></defs>
+
+      <ellipse cx="128" cy="187" rx="70" ry="7" fill="#123b2b" opacity=".20" filter="url(#helloContactShadow)"/>
+      <!-- Faceted C emblem, with differently lit planes that retain the original silhouette. -->
+      <path d="m174 38 42 0-46 43-1 27 39 37-38 0-41-35 0-31Z" fill="#06442d" transform="translate(0 6)"/>
+      <path d="m165 31 44 0-47 46v32l41 39h-40l-41-39V76Z" fill="url(#green)" stroke="#125330" stroke-width="3" stroke-linejoin="round"/>
+      <path d="m164 39 31 0-34 32-24-1Z" fill="#d6ff9b"/>
+      <path d="m129 75 30 1v31l-29 27-20-19 19-19Z" fill="#31a94b"/>
+      <path d="m143 48 19-17h-22l-32 31v43l26 26 20-18-25-19 0-24Z" fill="url(#blue)" stroke="#e6fff1" stroke-opacity=".7" stroke-width="2"/>
+      <path d="M45 101q0-7 8-7h15q8 0 8 7v16q0 8-8 8H53q-8 0-8-8Z" fill="url(#teal)" stroke="#dfffff" stroke-width="2"/>
+      <!-- Glossy beads are separate raised forms, not flat dots. -->
+      <circle cx="214" cy="71" r="10" fill="url(#blue)" stroke="#d5faff" stroke-width="2"/><ellipse cx="211" cy="67" rx="4" ry="2.5" fill="#fff" opacity=".9"/>
+      <circle cx="220" cy="112" r="14" fill="url(#blue)" stroke="#efffff" stroke-width="2"/><ellipse cx="216" cy="107" rx="5" ry="3" fill="#fff" opacity=".82"/>
+      <circle cx="214" cy="159" r="19" fill="url(#blue)" stroke="#e8ffff" stroke-width="2.5"/><ellipse cx="208" cy="152" rx="7" ry="4" fill="#fff" opacity=".85"/>
+      <path d="M121 63q12-17 25-19m-91 57q7-5 15-4" fill="none" stroke="#fff" stroke-opacity=".75" stroke-width="3" stroke-linecap="round"/>
+    
+</svg>

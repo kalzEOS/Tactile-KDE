@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- oxylite-depth-refinement: batch-3 / fooyin -->
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<defs>
+      <linearGradient id="body" x1=".12" y1="0" x2=".85" y2="1"><stop stop-color="#fff4d7"/><stop offset=".2" stop-color="#e5d9bc"/><stop offset=".52" stop-color="#a99c82"/><stop offset=".78" stop-color="#eee3c8"/><stop offset="1" stop-color="#686253"/></linearGradient>
+      <linearGradient id="spine" x1="0" y1="0" x2=".7" y2="1"><stop stop-color="#fff"/><stop offset=".24" stop-color="#dbe3e3"/><stop offset=".7" stop-color="#7f8b90"/><stop offset="1" stop-color="#39454b"/></linearGradient>
+      <linearGradient id="quill" x1="0" y1="0" x2="1" y2=".7"><stop stop-color="#fff"/><stop offset=".45" stop-color="#b6c1c4"/><stop offset="1" stop-color="#48555b"/></linearGradient>
+      <radialGradient id="eye"><stop stop-color="#111a20"/><stop offset=".7" stop-color="#05090b"/><stop offset="1" stop-color="#000"/></radialGradient>
+      <filter id="shadow" x="-20%" y="-25%" width="140%" height="150%"><feGaussianBlur stdDeviation="4"/></filter></defs>
+
+      <ellipse cx="129" cy="222" rx="77" ry="10" fill="#202321" opacity=".3" filter="url(#shadow)"/>
+      <!-- Curled hedgehog body, divided into overlapping quill plates and a soft face. -->
+      <path d="M53 153q0-51 41-82 39-28 86-4 34 18 42 61 5 36-17 66-24 31-71 35-45 3-68-25-13-16-13-51Z" fill="#26323a" transform="translate(1 5)"/>
+      <path d="M48 147q2-49 44-75 43-27 87-2 36 20 43 61 5 35-18 64-24 30-68 33-44 3-68-25-22-24-20-56Z" fill="url(#body)" stroke="#4c5554" stroke-width="3"/>
+      <!-- Individual tapered quills overlap along the arched back. -->
+      <path d="m57 122 2-34 24 21 13-43 20 34 21-49 15 42 31-30 4 43 30-8-12 37-42 11-47-3-49 17Z" fill="#49545b"/>
+      <path d="m59 115 3-29 18 18 15-39 17 31 23-43 12 38 28-28 3 36 27-8-11 31-38 9-45-2-47 16Z" fill="url(#spine)" stroke="#f5f2df" stroke-opacity=".72" stroke-width="2" stroke-linejoin="round"/>
+      <path d="m67 105 12 5m14-34 12 24m26-35 9 29m29-26 1 29m28-18-7 28" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".88"/>
+      <path d="M77 158q-3-32 18-49 20-13 43-3 18 9 22 33 4 26-14 49-17 19-42 14-22-5-27-44Z" fill="url(#body)" stroke="#fff4d4" stroke-width="2"/>
+      <path d="M153 135q31-16 60 1 13 9 8 25-5 17-25 21l-34-7Z" fill="#d2bd99" stroke="#706451" stroke-width="3"/>
+      <ellipse cx="190" cy="151" rx="5" ry="7" fill="url(#eye)"/><path d="m211 163 17 4-13 9-11-4Z" fill="#52413b" stroke="#eee2c5" stroke-width="2"/>
+      <path d="M72 143q10-25 27-33m-32 70q17 18 35 17" fill="none" stroke="#fff" stroke-opacity=".78" stroke-width="3" stroke-linecap="round"/>
+    
+</svg>

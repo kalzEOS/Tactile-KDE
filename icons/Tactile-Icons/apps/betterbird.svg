@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="24 24 208 208">
+<defs>
+  <linearGradient id="birdEnamel" x1="12" y1="11" x2="46" y2="52" gradientUnits="userSpaceOnUse">
+    <stop stop-color="#ffd99a"/><stop offset=".12" stop-color="#ff9c4c"/><stop offset=".30" stop-color="#ff5d29"/>
+    <stop offset=".53" stop-color="#e82d16"/><stop offset=".76" stop-color="#a81510"/><stop offset=".91" stop-color="#d62614"/><stop offset="1" stop-color="#ff7840"/>
+  </linearGradient>
+  <linearGradient id="crestEnamel" x1="32" y1="10" x2="41" y2="26" gradientUnits="userSpaceOnUse">
+    <stop stop-color="#fff0c9"/><stop offset=".28" stop-color="#ffb35d"/><stop offset=".67" stop-color="#f44a21"/><stop offset="1" stop-color="#a9170e"/>
+  </linearGradient>
+  <linearGradient id="wingEnamel" x1="15" y1="23" x2="31" y2="39" gradientUnits="userSpaceOnUse">
+    <stop stop-color="#ffb56a"/><stop offset=".27" stop-color="#fc672f"/><stop offset=".72" stop-color="#d92a16"/><stop offset="1" stop-color="#8e160e"/>
+  </linearGradient>
+  <linearGradient id="tailEnamel" x1="17" y1="37" x2="38" y2="51" gradientUnits="userSpaceOnUse">
+    <stop stop-color="#f74c25"/><stop offset=".38" stop-color="#c91f14"/><stop offset=".78" stop-color="#87120d"/><stop offset="1" stop-color="#e53a1b"/>
+  </linearGradient>
+  <linearGradient id="featherGlint" x1="13" y1="18" x2="36" y2="39" gradientUnits="userSpaceOnUse">
+    <stop stop-color="#fff6dc" stop-opacity=".95"/><stop offset=".38" stop-color="#ffd08b" stop-opacity=".75"/><stop offset="1" stop-color="#ff8a4c" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="edgeLight" x1="12" y1="10" x2="48" y2="50" gradientUnits="userSpaceOnUse">
+    <stop stop-color="#fff4dc"/><stop offset=".34" stop-color="#ffb061"/><stop offset=".66" stop-color="#b51b11"/><stop offset="1" stop-color="#76200f"/>
+  </linearGradient>
+  <filter id="castShadow" x="-30%" y="-25%" width="165%" height="175%" color-interpolation-filters="sRGB">
+    <feGaussianBlur in="SourceAlpha" stdDeviation="1.2" result="blur"/><feOffset dy="1.8" result="drop"/>
+    <feFlood flood-color="#29110d" flood-opacity=".68" result="shade"/><feComposite in="shade" in2="drop" operator="in"/>
+  </filter>
+  <filter id="raisedFeather" x="-25%" y="-25%" width="150%" height="160%" color-interpolation-filters="sRGB">
+    <feGaussianBlur in="SourceAlpha" stdDeviation=".34" result="blur"/><feOffset dy=".5" result="drop"/>
+    <feFlood flood-color="#64140d" flood-opacity=".65" result="shade"/><feComposite in="shade" in2="drop" operator="in"/>
+  </filter>
+  <filter id="curvedFace" x="-20%" y="-20%" width="140%" height="145%" color-interpolation-filters="sRGB">
+    <feGaussianBlur in="SourceAlpha" stdDeviation=".45" result="softEdge"/>
+    <feSpecularLighting in="SourceAlpha" surfaceScale="1.7" specularConstant=".95" specularExponent="16" lighting-color="#fff3cf" result="shine"><feDistantLight azimuth="225" elevation="58"/></feSpecularLighting>
+    <feComposite in="shine" in2="SourceAlpha" operator="in" result="highlight"/>
+    <feMerge><feMergeNode in="SourceGraphic"/><feMergeNode in="highlight"/></feMerge>
+  </filter>
+  <path id="bird" d="M32 10c.29 0 .578.016.867.027A15 15 0 0 0 32 10m.867.027c7.61.449 13.644 6.761 13.644 14.483 0 5.808-3.542 12.026-10.16 11.49-5.559-.566-7.037-2.75-7.35-5.588-.303-2.74 2.077-5.408 6.362-5.412 2.774-.004 5.38 1.436 4.74 3.718 3.972-4.017-2.769-10.55-9.379-10.669-2.594-.046-5.167.954-7.065 3.29 1.563-1.091 2.817-1.48 4.38-1.527-.799.379-1.926.86-2.619 1.898 1.265-.784 2.668-1.104 4.365-.934-4.885 1.034-8.318 7.323-7.87 14.162A14.46 14.46 0 0 1 17.49 24.51c0-7.763 6.098-14.103 13.764-14.491a22 22 0 0 0-7.313 1.506 22.06 22.06 0 0 0-9.086 6.69q-.048 4.365 1.128 9.343c-1.213-2.608-2.094-5.215-2.248-7.823a21.9 21.9 0 0 0-3.12 7.087 19.5 19.5 0 0 0 3.491 5.992q-1.94-1.218-3.88-3.959a22.2 22.2 0 0 0 .08 6.81c1.582 1.593 3.16 2.613 4.74 3.468q-1.926.14-4.147-.89c2.258 7.637 8.647 13.55 16.37 15.244 1.297-1.363 1.84-2.926 2.987-4.917.063 1.231-.583 3.147-1.483 5.193a22.2 22.2 0 0 0 6.457 0c-.9-2.046-1.546-3.962-1.483-5.193 1.148 1.991 1.69 3.552 2.987 4.917 7.727-1.7 14.112-7.603 16.37-15.243q-2.221 1.03-4.147.889c1.58-.855 3.159-1.875 4.74-3.467.377-2.253.405-4.55.08-6.81q-1.94 2.74-3.88 3.958a19.4 19.4 0 0 0 3.492-5.992 21.8 21.8 0 0 0-3.121-7.09c-.154 2.609-1.035 5.218-2.248 7.826q1.177-4.98 1.128-9.343a22.03 22.03 0 0 0-11.56-7.498v-.003a22 22 0 0 0-4.718-.687zm.723 10.41c1.71.643 3.269.18 2.535 1.184-.922-.276-1.75-.699-2.535-1.184"/>
+  <clipPath id="birdClip"><use href="#bird"/></clipPath>
+</defs>
+<g transform="translate(9.1429 9.1429) scale(3.714286)">
+  <!-- Dark red lower shell is visible around the curled body as a real sidewall. -->
+  <use href="#bird" fill="#71130e" transform="translate(0 1.25)"/>
+  <use href="#bird" fill="url(#birdEnamel)" filter="url(#castShadow)"/>
+  <use href="#bird" fill="url(#birdEnamel)" filter="url(#curvedFace)"/>
+  <!-- Feather plates follow the mark's original silhouette and overlap at their roots. -->
+  <g clip-path="url(#birdClip)">
+    <path d="M30.7 10.2c6.5.2 11.4 3.9 13.4 9.3-2.1-1.8-4.5-2.6-7-2.8 2.7 1.9 4.2 4.4 4.6 7.3-2.8-3.2-6.6-4.7-11.4-4.4-.6-3.4-.4-6.4.4-9.4z" fill="#8e180f" transform="translate(0 .55)" filter="url(#raisedFeather)"/>
+    <path d="M30.7 10.2c6.5.2 11.4 3.9 13.4 9.3-2.1-1.8-4.5-2.6-7-2.8 2.7 1.9 4.2 4.4 4.6 7.3-2.8-3.2-6.6-4.7-11.4-4.4-.6-3.4-.4-6.4.4-9.4z" fill="url(#crestEnamel)"/>
+    <path d="M15.2 19.1c2.8-3.4 6.4-5.7 10.5-6.9-3.9 3-6.2 6.8-6.6 11.7-.2 3.4 1 6.4 3.6 9.3-4.6-2.6-7.1-6.6-7.5-12-.1-.8-.1-1.5 0-2.1z" fill="#8d1710" transform="translate(0 .45)" filter="url(#raisedFeather)"/>
+    <path d="M15.2 19.1c2.8-3.4 6.4-5.7 10.5-6.9-3.9 3-6.2 6.8-6.6 11.7-.2 3.4 1 6.4 3.6 9.3-4.6-2.6-7.1-6.6-7.5-12-.1-.8-.1-1.5 0-2.1z" fill="url(#wingEnamel)"/>
+    <path d="M15 34.2c3.3 3.8 7.5 5.6 12.4 6.1-3.8 1-6.9.6-9.6-.8 2.7 3.4 6.1 5.6 10.4 6.8-5.6-.3-10-2.8-13-7.4-.7-1.1-.8-2.6-.2-4.7z" fill="#7e160f" transform="translate(0 .5)" filter="url(#raisedFeather)"/>
+    <path d="M15 34.2c3.3 3.8 7.5 5.6 12.4 6.1-3.8 1-6.9.6-9.6-.8 2.7 3.4 6.1 5.6 10.4 6.8-5.6-.3-10-2.8-13-7.4-.7-1.1-.8-2.6-.2-4.7z" fill="url(#tailEnamel)"/>
+    <path d="M21.3 43.4c4.7 3.2 10 4.4 15.8 2.8-3.3 3.4-7.1 4.7-11.3 3.8-2.4-1.2-3.9-3.3-4.5-6.6z" fill="url(#tailEnamel)"/>
+    <path d="M36 35.4c4.6-.7 7.6-3.1 9.5-7.3-.2 5.3-2.2 9.5-6.1 12.5-1.5-1.7-2.6-3.4-3.4-5.2z" fill="url(#crestEnamel)"/>
+    <!-- Curved narrow reflections describe the round feather shafts, not a global gloss. -->
+    <path d="M17.3 20.7c1.5-3.1 3.7-5.1 6.6-6.3" fill="none" stroke="url(#featherGlint)" stroke-width=".48" stroke-linecap="round"/>
+    <path d="M32.5 11.8c4 .8 6.5 2.6 8 5.4" fill="none" stroke="#fff0cf" stroke-opacity=".78" stroke-width=".42" stroke-linecap="round"/>
+    <path d="M17.1 36.1c2.2 2.7 4.7 4.4 7.8 5.4" fill="none" stroke="#ffb56b" stroke-opacity=".8" stroke-width=".46" stroke-linecap="round"/>
+    <path d="M23.2 46.1c3.1 1.3 6.3 1.4 9.3.5" fill="none" stroke="#ff7040" stroke-opacity=".76" stroke-width=".38" stroke-linecap="round"/>
+    <path d="M38 36.7c2.2-1.4 3.8-3.4 4.8-5.9" fill="none" stroke="#ffbe73" stroke-opacity=".75" stroke-width=".4" stroke-linecap="round"/>
+    <!-- Occlusion seams give the overlapping feather plates visible separation. -->
+    <path d="M24.3 22.8c2.3-2 5.1-2.7 8.3-2.2" fill="none" stroke="#75170f" stroke-opacity=".72" stroke-width=".38" stroke-linecap="round"/>
+    <path d="M26.1 40.4c2.9.8 5.6.7 8-.2" fill="none" stroke="#71130e" stroke-opacity=".7" stroke-width=".42" stroke-linecap="round"/>
+  </g>
+  <use href="#bird" fill="none" stroke="url(#edgeLight)" stroke-width=".34" opacity=".72"/>
+</g>
+</svg>

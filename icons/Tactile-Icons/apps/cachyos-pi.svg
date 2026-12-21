@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- oxylite-depth-refinement: batch-2 / cachyos-pi -->
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<defs>
+      <linearGradient id="green" x1=".1" y1="0" x2=".85" y2="1"><stop stop-color="#b5ffdc"/><stop offset=".2" stop-color="#32d99b"/><stop offset=".54" stop-color="#07916c"/><stop offset=".8" stop-color="#075844"/><stop offset="1" stop-color="#03382f"/></linearGradient>
+      <linearGradient id="side" x1="0" y1="0" x2="1" y2=".4"><stop stop-color="#0b785e"/><stop offset=".55" stop-color="#064936"/><stop offset="1" stop-color="#022c25"/></linearGradient>
+      <linearGradient id="top" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#edfff5"/><stop offset=".48" stop-color="#9deccd"/><stop offset="1" stop-color="#238e6b"/></linearGradient>
+      <filter id="softShadow" x="-20%" y="-30%" width="140%" height="165%"><feGaussianBlur stdDeviation="5"/></filter>
+      <filter id="shadow" x="-20%" y="-25%" width="145%" height="155%"><feGaussianBlur stdDeviation="4"/></filter></defs>
+
+      <ellipse cx="130" cy="204" rx="70" ry="9" fill="#063b30" opacity=".26" filter="url(#softShadow)"/>
+      <!-- Three interlocking package cubes have independent top, lit face, and shaded side. -->
+      <g stroke="#063c32" stroke-width="3" stroke-linejoin="round">
+       <path d="m107 48 37-21 38 21-38 22Z" fill="url(#top)"/><path d="m107 48 37 22v43l-37-22Z" fill="url(#green)"/><path d="m144 70 38-22v43l-38 22Z" fill="url(#side)"/>
+       <path d="m57 101 38-22 38 22-38 22Z" fill="url(#top)"/><path d="m57 101 38 22v43l-38-22Z" fill="url(#green)"/><path d="m95 123 38-22v43l-38 22Z" fill="url(#side)"/>
+       <path d="m115 129 38-22 40 23-40 23Z" fill="url(#top)"/><path d="m115 129 38 24v44l-38-23Z" fill="url(#green)"/><path d="m153 153 40-23v43l-40 24Z" fill="url(#side)"/>
+      </g>
+      <path d="m112 48 31-17m-50 77 31-18m-3 43 31-17" stroke="#f0fff6" stroke-opacity=".82" stroke-width="3" stroke-linecap="round"/>
+      <path d="M109 53v31m-47 20v31m58 0v31" stroke="#fff" stroke-opacity=".35" stroke-width="2"/>
+    
+</svg>

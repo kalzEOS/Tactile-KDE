@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- oxylite-depth-refinement: batch-3 / vivaldi -->
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<defs>
+      <radialGradient id="red" cx=".28" cy=".18" r=".84"><stop stop-color="#fff0ef"/><stop offset=".13" stop-color="#ff9a96"/><stop offset=".38" stop-color="#f34748"/><stop offset=".66" stop-color="#c61e2c"/><stop offset=".88" stop-color="#7d1424"/><stop offset="1" stop-color="#420e1a"/></radialGradient>
+      <linearGradient id="porcelain" x1=".12" y1="0" x2=".82" y2="1"><stop stop-color="#fff"/><stop offset=".3" stop-color="#f8f4f1"/><stop offset=".72" stop-color="#d2d0d1"/><stop offset="1" stop-color="#747983"/></linearGradient>
+      <filter id="shadow" x="-20%" y="-25%" width="140%" height="150%"><feGaussianBlur stdDeviation="4"/></filter></defs>
+
+      <ellipse cx="128" cy="221" rx="83" ry="10" fill="#4d171d" opacity=".32" filter="url(#shadow)"/>
+      <circle cx="128" cy="122" r="96" fill="#64131e" transform="translate(0 7)"/>
+      <circle cx="128" cy="118" r="96" fill="url(#red)" stroke="#741b23" stroke-width="4"/>
+      <circle cx="128" cy="118" r="86" fill="none" stroke="#ffc2b8" stroke-width="3" opacity=".88"/>
+      <path d="M58 82q19-43 66-50m72 11q18 17 23 42" fill="none" stroke="#fff" stroke-opacity=".88" stroke-width="6" stroke-linecap="round"/>
+      <!-- The V is a curved ceramic inlay: thick underside, rounded shoulders, and its own glint. -->
+      <path d="m69 77 28-11 31 69 31-69 28 11-44 99q-6 13-15 13-10 0-16-13Z" fill="#4f1720" transform="translate(2 8)"/>
+      <path d="m64 70 29-12 35 75 35-75 29 12-48 106q-6 13-16 13t-16-13Z" fill="url(#porcelain)" stroke="#524953" stroke-width="4" stroke-linejoin="round"/>
+      <path d="m72 73 15-6 34 74-7 15Zm105-6 15 6-42 92 8-28Z" fill="#fff" opacity=".84"/>
+      <path d="M85 65q10-6 20-4m50 0 11 4" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+    
+</svg>

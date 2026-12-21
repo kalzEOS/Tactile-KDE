@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- oxylite-depth-refinement: batch-1 / iso-image-writer -->
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<defs>
+        <linearGradient id="alu" x1=".1" y1="0" x2=".88" y2="1"><stop stop-color="#fff"/><stop offset=".14" stop-color="#dfe9ed"/><stop offset=".36" stop-color="#91a8b2"/><stop offset=".52" stop-color="#f5fbfc"/><stop offset=".78" stop-color="#829ba5"/><stop offset="1" stop-color="#425a67"/></linearGradient>
+        <linearGradient id="blue" x1="0" y1="0" x2=".7" y2="1"><stop stop-color="#b7edff"/><stop offset=".22" stop-color="#48baf2"/><stop offset=".56" stop-color="#087bd0"/><stop offset=".82" stop-color="#07509d"/><stop offset="1" stop-color="#092f63"/></linearGradient>
+        <linearGradient id="glass" x1=".1" y1="0" x2=".6" y2="1"><stop stop-color="#f5ffff" stop-opacity=".9"/><stop offset=".23" stop-color="#90e9ff" stop-opacity=".54"/><stop offset=".56" stop-color="#198ac0" stop-opacity=".82"/><stop offset="1" stop-color="#083d70"/></linearGradient>
+        <radialGradient id="led"><stop stop-color="#fff"/><stop offset=".22" stop-color="#a3fff3"/><stop offset=".5" stop-color="#12dfc1"/><stop offset="1" stop-color="#00745f"/></radialGradient>
+        <filter id="shadow" x="-25%" y="-30%" width="155%" height="170%"><feGaussianBlur stdDeviation="6"/></filter>
+        </defs>
+
+        <ellipse cx="127" cy="217" rx="97" ry="15" fill="#183547" opacity=".45" filter="url(#shadow)"/>
+        <!-- A real flash writer device: milled shell, connector, glass activity lamp, and a disc mark. -->
+        <path d="M31 82q0-22 22-22h137q25 0 25 24v95q0 25-25 25H53q-22 0-22-23Z" fill="#263f4c" opacity=".65" transform="translate(0 7)"/>
+        <path d="M31 77q0-22 22-22h137q25 0 25 24v95q0 25-25 25H53q-22 0-22-23Z" fill="url(#alu)" stroke="#344d58" stroke-width="4"/>
+        <path d="M39 80q0-17 17-17h134q17 0 17 17v91q0 18-18 18H56q-17 0-17-17Z" fill="#203642" stroke="#f6fcff" stroke-opacity=".75" stroke-width="2"/>
+        <path d="M48 84q0-15 15-15h124q13 0 13 14v82q0 16-16 16H62q-14 0-14-15Z" fill="url(#blue)" stroke="#a5d8ef" stroke-width="2"/>
+        <path d="M54 82q33-11 65-7m72 2v35" fill="none" stroke="#fff" stroke-opacity=".8" stroke-width="4" stroke-linecap="round"/>
+        <!-- USB-A plug protrudes from one end, with dark socket and individual contacts. -->
+        <path d="M203 98h31q10 0 10 10v38q0 10-10 10h-31Z" fill="url(#alu)" stroke="#344e5b" stroke-width="3"/>
+        <path d="M232 106h9v42h-9q-7 0-7-7v-28q0-7 7-7Z" fill="#243943" stroke="#dce7eb" stroke-width="2"/>
+        <path d="M235 112v6m0 7v6m0 7v6" stroke="#efc55d" stroke-width="3" stroke-linecap="round"/>
+        <!-- The engraved ISO/disc symbol is a raised silver-and-glass circular mark. -->
+        <circle cx="121" cy="128" r="36" fill="#063e76" opacity=".7" transform="translate(0 5)"/>
+        <circle cx="121" cy="125" r="36" fill="url(#alu)" stroke="#153c58" stroke-width="3"/>
+        <circle cx="121" cy="125" r="29" fill="url(#glass)" stroke="#ddf8ff" stroke-width="2"/>
+        <circle cx="121" cy="125" r="8" fill="#174c70" stroke="#ddfaff" stroke-width="3"/>
+        <path d="M121 98a27 27 0 0 1 23 13M145 131a27 27 0 0 1-19 20M115 151a27 27 0 0 1-21-14M94 117a27 27 0 0 1 20-19" fill="none" stroke="#efffff" stroke-opacity=".72" stroke-width="3" stroke-linecap="round"/>
+        <circle cx="176" cy="164" r="8" fill="#063b48"/><circle cx="174" cy="161" r="6" fill="url(#led)" stroke="#d8fff7" stroke-width="1.5"/>
+        <path d="M61 173h47" stroke="#d8f5ff" stroke-opacity=".55" stroke-width="2" stroke-linecap="round"/>
+        <text x="70" y="100" font-family="Noto Sans,sans-serif" font-weight="700" font-size="10" fill="#e8faff" opacity=".8">ISO</text>
+        
+</svg>

@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="3.741542 6.741542 248.516915 248.516915">
+<!-- Batch 4: com.github.AppManager; source art retained, with material treatment selected for this object -->
+<defs><defs xmlns="http://www.w3.org/2000/svg" id="defs6">
+    <linearGradient id="prefix__a" x1="8.466" x2="8.466" y1="1.058" y2="15.875" gradientTransform="scale(3.7796)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#02c5fd" offset="0" id="stop1" />
+      <stop stop-color="#2f71f9" offset="1" id="stop2" />
+    </linearGradient>
+    <linearGradient id="prefix__c" x1="15.081" x2="12.7" y1="14.816" y2="12.171" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2dacfa" offset="0" id="stop3" />
+      <stop stop-color="#2dacfa" stop-opacity="0" offset="1" id="stop4" />
+    </linearGradient>
+    <linearGradient id="prefix__d" x1="6.745" x2="10.583" y1="1.058" y2="11.312" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#3ae7fd" offset="0" id="stop5" />
+      <stop stop-color="#3ae7fd" stop-opacity="0" offset="1" id="stop6" />
+    </linearGradient>
+    <filter id="prefix__b" x="-0.011986232" y="-0.011987041" width="1.0239725" height="1.0239741" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation=".074" id="feGaussianBlur6" />
+    </filter>
+  </defs>
+  
+<linearGradient id="m-darkMetal" x1="0" y1="0" x2=".8" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#aeb8bf"/><stop offset=".2" stop-color="#515860"/><stop offset=".68" stop-color="#222830"/><stop offset=".9" stop-color="#929ca4"/><stop offset="1" stop-color="#151a20"/></linearGradient>
+<linearGradient id="m-silverEnamel" x1="0" y1="0" x2=".8" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#fff"/><stop offset=".22" stop-color="#fafafa"/><stop offset=".52" stop-color="#c9d3d7"/><stop offset=".82" stop-color="#929da3"/><stop offset=".94" stop-color="#fff"/><stop offset="1" stop-color="#a5afb4"/></linearGradient>
+<linearGradient id="m-cobalt" x1="0" y1="0" x2=".8" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#d4f1ff"/><stop offset=".18" stop-color="#66bcff"/><stop offset=".56" stop-color="#2073d9"/><stop offset=".84" stop-color="#12458d"/><stop offset=".96" stop-color="#8fe3ff"/><stop offset="1" stop-color="#0b3267"/></linearGradient>
+<linearGradient id="m-leafEnamel" x1="0" y1="0" x2=".8" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#e4ffd0"/><stop offset=".22" stop-color="#83dc62"/><stop offset=".68" stop-color="#279647"/><stop offset="1" stop-color="#12562d"/></linearGradient>
+<linearGradient id="m-deepLeaf" x1="0" y1="0" x2=".8" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#83d98a"/><stop offset=".35" stop-color="#187542"/><stop offset="1" stop-color="#063b2b"/></linearGradient>
+<linearGradient id="m-copper" x1="0" y1="0" x2=".8" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#ffe1ba"/><stop offset=".2" stop-color="#d38a59"/><stop offset=".62" stop-color="#8e4a2c"/><stop offset=".9" stop-color="#f1b184"/><stop offset="1" stop-color="#63301e"/></linearGradient>
+<linearGradient id="m-copperLight" x1="0" y1="0" x2=".8" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#fff1d4"/><stop offset=".3" stop-color="#eab978"/><stop offset=".72" stop-color="#ac602b"/><stop offset="1" stop-color="#753914"/></linearGradient>
+<linearGradient id="m-redEnamel" x1="0" y1="0" x2=".8" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#ffd4c6"/><stop offset=".2" stop-color="#ff735d"/><stop offset=".68" stop-color="#d83226"/><stop offset="1" stop-color="#81201e"/></linearGradient>
+<linearGradient id="m-amberEnamel" x1="0" y1="0" x2=".8" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#fff4bd"/><stop offset=".22" stop-color="#ffbd51"/><stop offset=".68" stop-color="#dc7411"/><stop offset="1" stop-color="#873e0c"/></linearGradient>
+<linearGradient id="m-vellum" x1="0" y1="0" x2=".8" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#fffef5"/><stop offset=".42" stop-color="#f2eee2"/><stop offset=".78" stop-color="#c9c4b7"/><stop offset=".94" stop-color="#fffdf2"/><stop offset="1" stop-color="#aaa69b"/></linearGradient>
+<linearGradient id="m-violetEnamel" x1="0" y1="0" x2=".8" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#ded8ff"/><stop offset=".24" stop-color="#9385d3"/><stop offset=".7" stop-color="#524878"/><stop offset="1" stop-color="#2e2947"/></linearGradient>
+<linearGradient id="m-recorderBlue" x1="0" y1="0" x2=".8" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#c8f1ff"/><stop offset=".2" stop-color="#45b6ff"/><stop offset=".62" stop-color="#087bd5"/><stop offset=".9" stop-color="#07508e"/><stop offset="1" stop-color="#43a8e7"/></linearGradient>
+<linearGradient id="m-bookGreen" x1="0" y1="0" x2=".8" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#b3f2db"/><stop offset=".2" stop-color="#26ad91"/><stop offset=".66" stop-color="#087267"/><stop offset=".92" stop-color="#1fc7a4"/><stop offset="1" stop-color="#064d49"/></linearGradient>
+<linearGradient id="m-duckOrange" x1="0" y1="0" x2=".8" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#fff0a3"/><stop offset=".24" stop-color="#ffad21"/><stop offset=".7" stop-color="#e85808"/><stop offset="1" stop-color="#993300"/></linearGradient>
+<linearGradient id="m-duckShadow" x1="0" y1="0" x2=".8" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#ffb45b"/><stop offset=".5" stop-color="#a63200"/><stop offset="1" stop-color="#511800"/></linearGradient>
+
+<filter id="softShadow" x="-25%" y="-25%" width="150%" height="165%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="0.4081" result="b"/><feOffset in="b" dx="0.1360" dy="0.8433" result="o"/><feFlood flood-color="#201713" flood-opacity=".48" result="s"/><feComposite in="s" in2="o" operator="in"/></filter>
+<filter id="objectFace" x="-24%" y="-24%" width="148%" height="160%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="0.1224" result="height"/><feSpecularLighting in="height" surfaceScale="0.9249" specularConstant="1.05" specularExponent="14" lighting-color="#f4fbff" result="shine"><feDistantLight azimuth="225" elevation="66"/></feSpecularLighting><feComposite in="shine" in2="SourceAlpha" operator="in" result="edge"/><feMerge><feMergeNode in="SourceGraphic"/><feMergeNode in="edge"/></feMerge></filter>
+<filter id="screenFace" x="-24%" y="-24%" width="148%" height="160%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="0.1904" result="height"/><feSpecularLighting in="height" surfaceScale="0.5985" specularConstant=".78" specularExponent="18" lighting-color="#f4fbff" result="shine"><feDistantLight azimuth="225" elevation="70"/></feSpecularLighting><feComposite in="shine" in2="SourceAlpha" operator="in" result="edge"/><feMerge><feMergeNode in="SourceGraphic"/><feMergeNode in="edge"/></feMerge></filter>
+<filter id="gearSide" x="-30%" y="-30%" width="160%" height="170%"><feMorphology in="SourceAlpha" operator="dilate" radius="0.2992" result="edge"/><feFlood flood-color="#123c74" result="metal"/><feComposite in="metal" in2="edge" operator="in"/></filter></defs>
+<g transform="translate(10.5214 10.5214) scale(3.675994)"><g><path xmlns="http://www.w3.org/2000/svg" d="M20.26 4c-5.782 0-9.743 1.725-12.321 4.535C5.374 11.331 4 15.34 4 19.876v24.248c0 4.538 1.374 8.545 3.939 11.341C10.517 58.275 14.479 60 20.26 60h23.549c5.782 0 9.743-1.724 12.321-4.535C58.695 52.67 60 49.03 60 44.125V20.786c0-5.935-1.305-9.456-3.87-12.252C53.552 5.725 49.59 4 43.809 4H25.494z" fill="url(#prefix__a)" id="path6" />
+  <g xmlns="http://www.w3.org/2000/svg" transform="scale(3.7796)" filter="url(#prefix__b)" opacity=".75" style="mix-blend-mode:normal" id="g8">
+    <path d="M5.36 1.058c-1.53 0-2.577.457-3.26 1.2-.678.74-1.042 1.8-1.042 3.001v6.415c0 1.2.364 2.26 1.043 3 .682.744 1.73 1.2 3.26 1.2h6.23c1.53 0 2.577-.456 3.26-1.2.678-.739 1.024-1.702 1.024-3V5.5c0-1.57-.346-2.502-1.024-3.242-.683-.743-1.73-1.2-3.26-1.2H6.745zm0 .264h6.232c1.477 0 2.437.432 3.064 1.116.634.69.954 1.53.954 3.062v6.174c0 1.251-.322 2.134-.954 2.822-.627.684-1.587 1.114-3.064 1.114H5.359c-1.477 0-2.437-.43-3.064-1.114-.625-.682-.973-1.675-.973-2.822V5.26c0-1.148.348-2.14.973-2.822.627-.684 1.587-1.116 3.064-1.116z" fill="url(#prefix__c)" id="path7" />
+    <path d="M5.36 1.058c-1.53 0-2.577.457-3.26 1.2-.678.74-1.042 1.8-1.042 3.001v6.415c0 1.2.364 2.26 1.043 3 .682.744 1.73 1.2 3.26 1.2h6.23c1.53 0 2.577-.456 3.26-1.2.678-.739 1.024-1.702 1.024-3V5.5c0-1.57-.346-2.502-1.024-3.242-.683-.743-1.73-1.2-3.26-1.2H6.745zm0 .264h6.232c1.477 0 2.437.432 3.064 1.116.634.69.954 1.53.954 3.062v6.174c0 1.251-.322 2.134-.954 2.822-.627.684-1.587 1.114-3.064 1.114H5.359c-1.477 0-2.437-.43-3.064-1.114-.625-.682-.973-1.675-.973-2.822V5.26c0-1.148.348-2.14.973-2.822.627-.684 1.587-1.116 3.064-1.116z" fill="url(#prefix__d)" id="path8" />
+  </g>
+  <g xmlns="http://www.w3.org/2000/svg" transform="matrix(.5 0 0 .5 0 -1)" id="g11">
+    <path d="M40 32h48a8 8 0 018 8v16H32V40a8 8 0 018-8z" fill="#fff" opacity=".9" id="path9" />
+    <path d="M32 56h64v40a12 12 0 01-12 12H44a12 12 0 01-12-12z" fill="#fdfdfd" id="path10" />
+    <path d="m 48,68.39 h 32 v 12 H 48 Z" fill="url(#m-cobalt)" id="path11" />
+  </g>
+  <g xmlns="http://www.w3.org/2000/svg" id="g3" transform="matrix(0.5,0,0,0.5,0,-2.3000001)">
+    <circle cx="64" cy="96.199997" r="9" fill="url(#m-cobalt)" id="circle11" style="stroke-width:1.5001" />
+    <circle cx="64" cy="96.204002" r="6" fill="url(#m-cobalt)" id="circle11-5" style="stroke-width:1" />
+  </g>
+  <g xmlns="http://www.w3.org/2000/svg" xmlns:ns1="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" xmlns:ns2="http://www.inkscape.org/namespaces/inkscape" id="g2" transform="matrix(0.90773044,0.0158445,-0.0158445,0.90773044,3.4562392,0.68711925)">
+    <path ns1:type="star" id="path1" ns2:flatsided="true" ns1:sides="3" ns1:cx="51.78043" ns1:cy="45.517899" ns1:r1="15.251534" ns1:r2="7.6257672" ns1:arg1="0.51293501" ns1:arg2="1.5601326" ns2:rounded="0" ns2:randomized="0" d="M 65.069213,53.002386 38.654282,53.284079 51.617794,30.267231 Z" ns2:transform-center-x="-0.043450118" ns2:transform-center-y="-1.9996946" transform="matrix(0.53435688,0,0,0.53435688,4.2873183,3.3872842)" fill="url(#m-redEnamel)" />
+    <path ns1:type="star" style="fill:#ffffff" id="path1-6" ns2:flatsided="true" ns1:sides="3" ns1:cx="51.78043" ns1:cy="45.517899" ns1:r1="15.251534" ns1:r2="7.6257672" ns1:arg1="0.51293501" ns1:arg2="1.5601326" ns2:rounded="0" ns2:randomized="0" d="M 65.069213,53.002386 38.654282,53.284079 51.617794,30.267231 Z" ns2:transform-center-x="-0.031226795" ns2:transform-center-y="-1.4371596" transform="matrix(0.38403643,0,0,0.38403643,12.06365,10.256841)" />
+  </g>
+</g><g id="raised"><path xmlns="http://www.w3.org/2000/svg" d="M20.26 4c-5.782 0-9.743 1.725-12.321 4.535C5.374 11.331 4 15.34 4 19.876v24.248c0 4.538 1.374 8.545 3.939 11.341C10.517 58.275 14.479 60 20.26 60h23.549c5.782 0 9.743-1.724 12.321-4.535C58.695 52.67 60 49.03 60 44.125V20.786c0-5.935-1.305-9.456-3.87-12.252C53.552 5.725 49.59 4 43.809 4H25.494z" fill="url(#prefix__a)" id="path6" />
+  <g xmlns="http://www.w3.org/2000/svg" transform="scale(3.7796)" filter="url(#prefix__b)" opacity=".75" style="mix-blend-mode:normal" id="g8">
+    <path d="M5.36 1.058c-1.53 0-2.577.457-3.26 1.2-.678.74-1.042 1.8-1.042 3.001v6.415c0 1.2.364 2.26 1.043 3 .682.744 1.73 1.2 3.26 1.2h6.23c1.53 0 2.577-.456 3.26-1.2.678-.739 1.024-1.702 1.024-3V5.5c0-1.57-.346-2.502-1.024-3.242-.683-.743-1.73-1.2-3.26-1.2H6.745zm0 .264h6.232c1.477 0 2.437.432 3.064 1.116.634.69.954 1.53.954 3.062v6.174c0 1.251-.322 2.134-.954 2.822-.627.684-1.587 1.114-3.064 1.114H5.359c-1.477 0-2.437-.43-3.064-1.114-.625-.682-.973-1.675-.973-2.822V5.26c0-1.148.348-2.14.973-2.822.627-.684 1.587-1.116 3.064-1.116z" fill="url(#prefix__c)" id="path7" />
+    <path d="M5.36 1.058c-1.53 0-2.577.457-3.26 1.2-.678.74-1.042 1.8-1.042 3.001v6.415c0 1.2.364 2.26 1.043 3 .682.744 1.73 1.2 3.26 1.2h6.23c1.53 0 2.577-.456 3.26-1.2.678-.739 1.024-1.702 1.024-3V5.5c0-1.57-.346-2.502-1.024-3.242-.683-.743-1.73-1.2-3.26-1.2H6.745zm0 .264h6.232c1.477 0 2.437.432 3.064 1.116.634.69.954 1.53.954 3.062v6.174c0 1.251-.322 2.134-.954 2.822-.627.684-1.587 1.114-3.064 1.114H5.359c-1.477 0-2.437-.43-3.064-1.114-.625-.682-.973-1.675-.973-2.822V5.26c0-1.148.348-2.14.973-2.822.627-.684 1.587-1.116 3.064-1.116z" fill="url(#prefix__d)" id="path8" />
+  </g>
+  <g xmlns="http://www.w3.org/2000/svg" transform="matrix(.5 0 0 .5 0 -1)" id="g11">
+    <path d="M40 32h48a8 8 0 018 8v16H32V40a8 8 0 018-8z" fill="#fff" opacity=".9" id="path9" />
+    <path d="M32 56h64v40a12 12 0 01-12 12H44a12 12 0 01-12-12z" fill="#fdfdfd" id="path10" />
+    <path d="m 48,68.39 h 32 v 12 H 48 Z" fill="url(#m-cobalt)" id="path11" />
+  </g>
+  <g xmlns="http://www.w3.org/2000/svg" id="g3" transform="matrix(0.5,0,0,0.5,0,-2.3000001)">
+    <circle cx="64" cy="96.199997" r="9" fill="url(#m-cobalt)" id="circle11" style="stroke-width:1.5001" />
+    <circle cx="64" cy="96.204002" r="6" fill="url(#m-cobalt)" id="circle11-5" style="stroke-width:1" />
+  </g>
+  <g xmlns="http://www.w3.org/2000/svg" xmlns:ns1="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" xmlns:ns2="http://www.inkscape.org/namespaces/inkscape" id="g2" transform="matrix(0.90773044,0.0158445,-0.0158445,0.90773044,3.4562392,0.68711925)">
+    <path ns1:type="star" id="path1" ns2:flatsided="true" ns1:sides="3" ns1:cx="51.78043" ns1:cy="45.517899" ns1:r1="15.251534" ns1:r2="7.6257672" ns1:arg1="0.51293501" ns1:arg2="1.5601326" ns2:rounded="0" ns2:randomized="0" d="M 65.069213,53.002386 38.654282,53.284079 51.617794,30.267231 Z" ns2:transform-center-x="-0.043450118" ns2:transform-center-y="-1.9996946" transform="matrix(0.53435688,0,0,0.53435688,4.2873183,3.3872842)" fill="url(#m-redEnamel)" />
+    <path ns1:type="star" style="fill:#ffffff" id="path1-6" ns2:flatsided="true" ns1:sides="3" ns1:cx="51.78043" ns1:cy="45.517899" ns1:r1="15.251534" ns1:r2="7.6257672" ns1:arg1="0.51293501" ns1:arg2="1.5601326" ns2:rounded="0" ns2:randomized="0" d="M 65.069213,53.002386 38.654282,53.284079 51.617794,30.267231 Z" ns2:transform-center-x="-0.031226795" ns2:transform-center-y="-1.4371596" transform="matrix(0.38403643,0,0,0.38403643,12.06365,10.256841)" />
+  </g>
+</g><use href="#raised" filter="url(#softShadow)"/><use href="#raised" filter="url(#gearSide)" transform="translate(0 1.9042)"/><use href="#raised" filter="url(#objectFace)"/></g>
+</svg>

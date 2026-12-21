@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="-0.395062 -0.395062 256.790123 256.790123">
+<!-- Batch 4: corectrl; source art retained, with material treatment selected for this object -->
+<defs>
+<linearGradient id="m-darkMetal" x1="0" y1="0" x2=".8" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#aeb8bf"/><stop offset=".2" stop-color="#515860"/><stop offset=".68" stop-color="#222830"/><stop offset=".9" stop-color="#929ca4"/><stop offset="1" stop-color="#151a20"/></linearGradient>
+<linearGradient id="m-silverEnamel" x1="0" y1="0" x2=".8" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#fff"/><stop offset=".22" stop-color="#fafafa"/><stop offset=".52" stop-color="#c9d3d7"/><stop offset=".82" stop-color="#929da3"/><stop offset=".94" stop-color="#fff"/><stop offset="1" stop-color="#a5afb4"/></linearGradient>
+<linearGradient id="m-cobalt" x1="0" y1="0" x2=".8" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#d4f1ff"/><stop offset=".18" stop-color="#66bcff"/><stop offset=".56" stop-color="#2073d9"/><stop offset=".84" stop-color="#12458d"/><stop offset=".96" stop-color="#8fe3ff"/><stop offset="1" stop-color="#0b3267"/></linearGradient>
+<linearGradient id="m-leafEnamel" x1="0" y1="0" x2=".8" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#e4ffd0"/><stop offset=".22" stop-color="#83dc62"/><stop offset=".68" stop-color="#279647"/><stop offset="1" stop-color="#12562d"/></linearGradient>
+<linearGradient id="m-deepLeaf" x1="0" y1="0" x2=".8" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#83d98a"/><stop offset=".35" stop-color="#187542"/><stop offset="1" stop-color="#063b2b"/></linearGradient>
+<linearGradient id="m-copper" x1="0" y1="0" x2=".8" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#ffe1ba"/><stop offset=".2" stop-color="#d38a59"/><stop offset=".62" stop-color="#8e4a2c"/><stop offset=".9" stop-color="#f1b184"/><stop offset="1" stop-color="#63301e"/></linearGradient>
+<linearGradient id="m-copperLight" x1="0" y1="0" x2=".8" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#fff1d4"/><stop offset=".3" stop-color="#eab978"/><stop offset=".72" stop-color="#ac602b"/><stop offset="1" stop-color="#753914"/></linearGradient>
+<linearGradient id="m-redEnamel" x1="0" y1="0" x2=".8" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#ffd4c6"/><stop offset=".2" stop-color="#ff735d"/><stop offset=".68" stop-color="#d83226"/><stop offset="1" stop-color="#81201e"/></linearGradient>
+<linearGradient id="m-amberEnamel" x1="0" y1="0" x2=".8" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#fff4bd"/><stop offset=".22" stop-color="#ffbd51"/><stop offset=".68" stop-color="#dc7411"/><stop offset="1" stop-color="#873e0c"/></linearGradient>
+<linearGradient id="m-vellum" x1="0" y1="0" x2=".8" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#fffef5"/><stop offset=".42" stop-color="#f2eee2"/><stop offset=".78" stop-color="#c9c4b7"/><stop offset=".94" stop-color="#fffdf2"/><stop offset="1" stop-color="#aaa69b"/></linearGradient>
+<linearGradient id="m-violetEnamel" x1="0" y1="0" x2=".8" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#ded8ff"/><stop offset=".24" stop-color="#9385d3"/><stop offset=".7" stop-color="#524878"/><stop offset="1" stop-color="#2e2947"/></linearGradient>
+<linearGradient id="m-recorderBlue" x1="0" y1="0" x2=".8" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#c8f1ff"/><stop offset=".2" stop-color="#45b6ff"/><stop offset=".62" stop-color="#087bd5"/><stop offset=".9" stop-color="#07508e"/><stop offset="1" stop-color="#43a8e7"/></linearGradient>
+<linearGradient id="m-bookGreen" x1="0" y1="0" x2=".8" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#b3f2db"/><stop offset=".2" stop-color="#26ad91"/><stop offset=".66" stop-color="#087267"/><stop offset=".92" stop-color="#1fc7a4"/><stop offset="1" stop-color="#064d49"/></linearGradient>
+<linearGradient id="m-duckOrange" x1="0" y1="0" x2=".8" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#fff0a3"/><stop offset=".24" stop-color="#ffad21"/><stop offset=".7" stop-color="#e85808"/><stop offset="1" stop-color="#993300"/></linearGradient>
+<linearGradient id="m-duckShadow" x1="0" y1="0" x2=".8" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#ffb45b"/><stop offset=".5" stop-color="#a63200"/><stop offset="1" stop-color="#511800"/></linearGradient>
+
+<filter id="softShadow" x="-25%" y="-25%" width="150%" height="165%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="0.2885" result="b"/><feOffset in="b" dx="0.0962" dy="0.5962" result="o"/><feFlood flood-color="#201713" flood-opacity=".48" result="s"/><feComposite in="s" in2="o" operator="in"/></filter>
+<filter id="objectFace" x="-24%" y="-24%" width="148%" height="160%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="0.0865" result="height"/><feSpecularLighting in="height" surfaceScale="0.6538" specularConstant="1.05" specularExponent="14" lighting-color="#fff3dc" result="shine"><feDistantLight azimuth="225" elevation="66"/></feSpecularLighting><feComposite in="shine" in2="SourceAlpha" operator="in" result="edge"/><feMerge><feMergeNode in="SourceGraphic"/><feMergeNode in="edge"/></feMerge></filter>
+<filter id="screenFace" x="-24%" y="-24%" width="148%" height="160%" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="0.1346" result="height"/><feSpecularLighting in="height" surfaceScale="0.4231" specularConstant=".78" specularExponent="18" lighting-color="#fff3dc" result="shine"><feDistantLight azimuth="225" elevation="70"/></feSpecularLighting><feComposite in="shine" in2="SourceAlpha" operator="in" result="edge"/><feMerge><feMergeNode in="SourceGraphic"/><feMergeNode in="edge"/></feMerge></filter>
+<filter id="gearSide" x="-30%" y="-30%" width="160%" height="170%"><feMorphology in="SourceAlpha" operator="dilate" radius="0.2115" result="edge"/><feFlood flood-color="#25272b" result="metal"/><feComposite in="metal" in2="edge" operator="in"/></filter></defs>
+<g transform="translate(3.2000 3.2000) scale(5.200000)"><g><g xmlns="http://www.w3.org/2000/svg" fill="url(#m-silverEnamel)">
+  <g>
+   <rect width="2" height="40" x="27" y="-44" transform="rotate(90)" />
+   <rect width="2" height="40" x="23" y="-44" transform="rotate(90)" />
+   <rect width="2" height="40" x="19" y="-44" transform="rotate(90)" />
+   <rect width="2" height="40" x="15" y="-44" transform="rotate(90)" />
+   <rect width="2" height="40" x="31" y="-44" transform="rotate(90)" />
+   <rect width="2" height="40" x="35" y="-44" transform="rotate(90)" />
+   <rect width="2" height="40" x="39" y="-44" transform="rotate(90)" />
+   <rect width="2" height="40" x="11" y="-44" transform="rotate(90)" />
+   <rect width="2" height="40" x="7" y="-44" transform="rotate(90)" />
+  </g>
+  <rect width="2" height="40" x="23" y="4" />
+  <rect width="2" height="40" x="19" y="4" />
+  <rect width="2" height="40" x="15" y="4" />
+  <rect width="2" height="40" x="11" y="4" />
+  <rect width="2" height="40" x="27" y="4" />
+  <rect width="2" height="40" x="31" y="4" />
+  <rect width="2" height="40" x="35" y="4" />
+  <rect width="2" height="40" x="7" y="4" />
+  <rect width="2" height="40" x="39" y="4" />
+ </g>
+ <rect xmlns="http://www.w3.org/2000/svg" width="36" height="36" x="-42" y="-42" rx="1.8" ry="2.25" transform="matrix(0,-1,-1,0,0,0)" fill="url(#m-darkMetal)" />
+ <path xmlns="http://www.w3.org/2000/svg" fill="#fff" style="opacity:0.1" d="m8.25 6c-1.2465 0-2.25 0.8036-2.25 1.8008v1c0-0.9972 1.0035-1.8008 2.25-1.8008h31.5c1.246 0 2.25 0.8036 2.25 1.8008v-1c0-0.9972-1.004-1.8008-2.25-1.8008h-31.5z" />
+ <path xmlns="http://www.w3.org/2000/svg" opacity=".2" d="m6 40.199v1c0 0.997 1.0035 1.801 2.25 1.801h31.5c1.246 0 2.25-0.804 2.25-1.801v-1c0 0.997-1.004 1.801-2.25 1.801h-31.5c-1.2465 0-2.25-0.804-2.25-1.801z" />
+ <path xmlns="http://www.w3.org/2000/svg" style="opacity:0.2" d="M 27,27 V 39 H 36 V 35 H 34 V 37 H 31 V 34 L 29,32 V 29 H 34 V 31 H 36 V 27 Z M 27,11 V 23 H 36 V 19 H 34 V 21 H 31 V 18 L 29,16 V 13 H 34 V 15 H 36 V 11 Z" />
+ <path xmlns="http://www.w3.org/2000/svg" d="M 27,10 V 22 H 36 V 18 H 34 V 20 H 31 V 17 L 29,15 V 12 H 34 V 14 H 36 V 10 Z" fill="url(#m-amberEnamel)" />
+ <path xmlns="http://www.w3.org/2000/svg" d="M 27,26 V 38 H 36 V 34 H 34 V 36 H 31 V 33 L 29,31 V 28 H 34 V 30 H 36 V 26 Z" fill="url(#m-redEnamel)" />
+ <rect xmlns="http://www.w3.org/2000/svg" width="2" height="13" x="15" y="10" fill="url(#m-amberEnamel)" />
+ <rect xmlns="http://www.w3.org/2000/svg" width="2" height="15" x="15" y="23" fill="url(#m-redEnamel)" />
+ <rect xmlns="http://www.w3.org/2000/svg" width="8" height="4" x="12" y="22" fill="url(#m-redEnamel)" />
+ <path xmlns="http://www.w3.org/2000/svg" style="opacity:0.2" d="M 12,26 V 27 H 20 V 26 Z M 15,38 V 39 H 17 V 38 Z" />
+ <path xmlns="http://www.w3.org/2000/svg" style="opacity:0.2" d="M 27 10 L 27 11 L 36 11 L 36 10 L 27 10 z M 29 15 L 29 16 L 31 18 L 31 17 L 29 15 z M 34 18 L 34 19 L 36 19 L 36 18 L 34 18 z M 31 20 L 31 21 L 34 21 L 34 20 L 31 20 z" fill="url(#m-silverEnamel)" />
+ <path xmlns="http://www.w3.org/2000/svg" style="opacity:0.2" d="M 27 26 L 27 27 L 36 27 L 36 26 L 27 26 z M 29 31 L 29 32 L 31 34 L 31 33 L 29 31 z M 34 34 L 34 35 L 36 35 L 36 34 L 34 34 z M 31 36 L 31 37 L 34 37 L 34 36 L 31 36 z" fill="url(#m-silverEnamel)" />
+ <path xmlns="http://www.w3.org/2000/svg" style="opacity:0.2" d="M 12,22 V 23 H 20 V 22 Z" fill="url(#m-silverEnamel)" />
+</g><g id="raised"><path xmlns="http://www.w3.org/2000/svg" d="M 27,10 V 22 H 36 V 18 H 34 V 20 H 31 V 17 L 29,15 V 12 H 34 V 14 H 36 V 10 Z" fill="url(#m-amberEnamel)" />
+ <path xmlns="http://www.w3.org/2000/svg" d="M 27,26 V 38 H 36 V 34 H 34 V 36 H 31 V 33 L 29,31 V 28 H 34 V 30 H 36 V 26 Z" fill="url(#m-redEnamel)" />
+ <rect xmlns="http://www.w3.org/2000/svg" width="2" height="13" x="15" y="10" fill="url(#m-amberEnamel)" />
+ <rect xmlns="http://www.w3.org/2000/svg" width="2" height="15" x="15" y="23" fill="url(#m-redEnamel)" />
+ <rect xmlns="http://www.w3.org/2000/svg" width="8" height="4" x="12" y="22" fill="url(#m-redEnamel)" />
+ </g><use href="#raised" filter="url(#softShadow)"/><use href="#raised" filter="url(#gearSide)" transform="translate(0 1.3462)"/><use href="#raised" filter="url(#objectFace)"/></g>
+</svg>

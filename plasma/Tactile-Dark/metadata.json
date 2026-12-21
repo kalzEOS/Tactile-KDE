@@ -1,0 +1,24 @@
+{
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "Tactile KDE contributors"
+            },
+            {
+                "Name": "Oxylite Icons contributors (mx-2 and contributors)"
+            },
+            {
+                "Name": "The Oxygen Project",
+                "Email": "kde-artists@kde.org"
+            }
+        ],
+        "Category": "Plasma Style",
+        "Description": "Tactile KDE dark surfaces with the matching dark color scheme",
+        "EnabledByDefault": true,
+        "Id": "tactile-dark",
+        "License": "GPL",
+        "Name": "Tactile Dark",
+        "Version": "1.0.6"
+    },
+    "X-Plasma-API": "5.0"
+}

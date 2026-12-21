@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- oxylite-depth-refinement: batch-1 / krita -->
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<defs>
+        <linearGradient id="wood" x1=".05" y1=".08" x2=".82" y2=".9"><stop stop-color="#fff1d4"/><stop offset=".2" stop-color="#d9ad75"/><stop offset=".45" stop-color="#8c5834"/><stop offset=".7" stop-color="#d9a669"/><stop offset="1" stop-color="#543323"/></linearGradient>
+        <linearGradient id="grain" x2="0" y2="1"><stop stop-color="#6d4228" stop-opacity=".6"/><stop offset=".45" stop-color="#fff0c4" stop-opacity=".4"/><stop offset="1" stop-color="#3f281c" stop-opacity=".6"/></linearGradient>
+        <linearGradient id="ferrule" x1="0" y1="0" x2="1" y2=".1"><stop stop-color="#596774"/><stop offset=".18" stop-color="#f5fafb"/><stop offset=".4" stop-color="#8299a4"/><stop offset=".64" stop-color="#fff"/><stop offset="1" stop-color="#394d5a"/></linearGradient>
+        <linearGradient id="bristle" x1="0" y1="0" x2="1" y2=".2"><stop stop-color="#302d31"/><stop offset=".35" stop-color="#16191f"/><stop offset=".72" stop-color="#605750"/><stop offset="1" stop-color="#171719"/></linearGradient>
+        <radialGradient id="paint" cx=".3" cy=".18" r=".85"><stop stop-color="#e4ffff"/><stop offset=".18" stop-color="#65e8e7"/><stop offset=".46" stop-color="#20bac4"/><stop offset=".78" stop-color="#067789"/><stop offset="1" stop-color="#03424f"/></radialGradient>
+        <filter id="shadow" x="-25%" y="-30%" width="155%" height="170%"><feGaussianBlur stdDeviation="5"/></filter>
+        </defs>
+
+        <ellipse cx="135" cy="222" rx="88" ry="14" fill="#143c42" opacity=".42" filter="url(#shadow)"/>
+        <!-- A wet, pooled paint stroke with a raised lip and curved reflected light. -->
+        <path d="M118 174q-37-12-67 12-18 15-7 31 13 17 51 10 31-6 50-22 17-15 4-27-10-9-31-4Z" fill="#053a45" opacity=".8" transform="translate(0 6)"/>
+        <path d="M117 169q-36-13-66 11-18 15-7 31 13 17 51 10 31-6 50-22 17-15 4-27-10-9-32-3Z" fill="url(#paint)" stroke="#c4ffff" stroke-opacity=".72" stroke-width="3"/>
+        <path d="M67 188q24-22 48-12m-65 31q15 9 37 3" fill="none" stroke="#f4ffff" stroke-width="4" stroke-linecap="round" opacity=".76"/>
+        <ellipse cx="107" cy="179" rx="8" ry="3" fill="#fff" opacity=".7" transform="rotate(-16 107 179)"/>
+        <!-- Curved varnished handle, ferrule, and individually separated bristle planes. -->
+        <path d="M118 159Q142 121 173 78q19-27 37-35 7-3 10 3 4 8-4 24-8 18-30 39-35 34-58 63Z" fill="#301f18" opacity=".8" transform="translate(2 7)" filter="url(#shadow)"/>
+        <path d="M113 157Q139 116 169 73q21-29 40-36 8-3 12 4 3 7-5 23-9 18-32 40-34 33-58 62Z" fill="url(#wood)" stroke="#51311f" stroke-width="3" stroke-linejoin="round"/>
+        <path d="M126 140Q157 96 183 64q13-16 24-21M136 147q27-28 57-57" fill="none" stroke="#fff0ce" stroke-opacity=".72" stroke-width="4" stroke-linecap="round"/>
+        <path d="M143 120q12-9 21-15m-8 29 16-13m-43 2 12-17" fill="none" stroke="url(#grain)" stroke-width="2.4" stroke-linecap="round"/>
+        <path d="M113 157q13-19 25-35l16 14q-15 13-29 27Z" fill="url(#ferrule)" stroke="#394e59" stroke-width="2"/>
+        <path d="m113 157 9-14 12 11-11 13Z" fill="#fff" opacity=".65"/>
+        <path d="M113 157q-22 8-35 26 17-2 33-12 11-7 17-13l-9-10Z" fill="url(#bristle)" stroke="#26242a" stroke-width="2" stroke-linejoin="round"/>
+        <path d="M113 157q-16 12-29 25m41-27q-18 18-38 26m44-30q-9 14-20 20" fill="none" stroke="#b9a88b" stroke-opacity=".8" stroke-width="2" stroke-linecap="round"/>
+        <path d="M178 63q14-16 27-20" fill="none" stroke="#fff" stroke-opacity=".8" stroke-width="3.5" stroke-linecap="round"/>
+        
+</svg>

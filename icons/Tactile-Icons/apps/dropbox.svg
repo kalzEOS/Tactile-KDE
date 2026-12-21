@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="tile" x1="44" y1="32" x2="214" y2="222" gradientUnits="userSpaceOnUse"><stop stop-color="#8ED8FF"/><stop offset=".35" stop-color="#37A9F2"/><stop offset=".76" stop-color="#0874D1"/><stop offset="1" stop-color="#064C9F"/></linearGradient>
+    <linearGradient id="facet" x1="80" y1="70" x2="143" y2="132" gradientUnits="userSpaceOnUse"><stop stop-color="#DDF5FF"/><stop offset="1" stop-color="#79C9FF"/></linearGradient>
+    <linearGradient id="shine" x1="61" y1="40" x2="159" y2="155" gradientUnits="userSpaceOnUse"><stop stop-color="#FFF" stop-opacity=".46"/><stop offset="1" stop-color="#FFF" stop-opacity="0"/></linearGradient>
+    <filter id="shadow" x="16" y="20" width="224" height="232" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feGaussianBlur in="SourceAlpha" stdDeviation="7"/><feOffset dy="8"/><feComponentTransfer><feFuncA type="linear" slope=".38"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <g transform="translate(-10.24 -10.24) scale(1.08)" filter="url(#shadow)">
+    <rect x="27" y="25" width="202" height="202" rx="47" fill="#063F7E" opacity=".48" transform="translate(0 5)"/>
+    <rect x="27" y="23" width="202" height="202" rx="47" fill="url(#tile)" stroke="#B6E8FF" stroke-width="4"/>
+    <path d="M47 72c27-38 72-53 116-39 22 7 41 22 53 42-45-23-117-20-169 10z" fill="url(#shine)"/>
+    <g stroke="#0759A5" stroke-width="3" stroke-linejoin="round">
+      <path d="m71 83 35-23 35 23-35 24z" fill="url(#facet)"/>
+      <path d="m143 83 35-23 35 23-35 24z" fill="#4DB3F4"/>
+      <path d="m71 127 35-23 35 23-35 24z" fill="#208FE0"/>
+      <path d="m143 127 35-23 35 23-35 24z" fill="#6BC5FF"/>
+      <path d="m106 171 36-23 36 23-36 24z" fill="#D8F3FF"/>
+    </g>
+    <path d="m79 84 27-18 27 18" fill="none" stroke="#FFF" stroke-opacity=".72" stroke-width="3" stroke-linecap="round"/>
+    <path d="M42 53h105" stroke="#FFF" stroke-opacity=".3" stroke-width="2" stroke-linecap="round"/>
+  </g>
+</svg>

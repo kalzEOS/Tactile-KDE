@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- oxylite-depth-refinement: batch-3 / yad -->
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<defs>
+      <radialGradient id="green" cx=".28" cy=".18" r=".85"><stop stop-color="#edffcf"/><stop offset=".13" stop-color="#b1f078"/><stop offset=".4" stop-color="#63c43d"/><stop offset=".68" stop-color="#218440"/><stop offset=".9" stop-color="#0d4f32"/><stop offset="1" stop-color="#063020"/></radialGradient>
+      <linearGradient id="sole" x1=".15" y1="0" x2=".86" y2="1"><stop stop-color="#fff"/><stop offset=".22" stop-color="#f1f3e6"/><stop offset=".58" stop-color="#c7d2be"/><stop offset=".82" stop-color="#899985"/><stop offset="1" stop-color="#4d6357"/></linearGradient>
+      <filter id="shadow" x="-20%" y="-25%" width="140%" height="150%"><feGaussianBlur stdDeviation="4"/></filter></defs>
+
+      <ellipse cx="128" cy="220" rx="82" ry="10" fill="#123a24" opacity=".3" filter="url(#shadow)"/>
+      <circle cx="128" cy="121" r="98" fill="#063526" transform="translate(0 6)"/><circle cx="128" cy="117" r="98" fill="url(#green)" stroke="#1e6337" stroke-width="4"/><circle cx="128" cy="117" r="87" fill="none" stroke="#eaffd9" stroke-opacity=".68" stroke-width="2"/>
+      <path d="M64 72q28-42 66-43m61 9q22 20 28 48" fill="none" stroke="#fff" stroke-opacity=".84" stroke-width="6" stroke-linecap="round"/><ellipse cx="79" cy="61" rx="13" ry="5" fill="#fff" opacity=".8" transform="rotate(-39 79 61)"/>
+      <!-- The YAD footprint is a raised, contoured sole with separate toe pads and heel. -->
+      <path d="M133 195q-21 5-34-10-12-14-5-34l14-32q8-20 24-15 13 4 10 20l-4 10q20-10 30 2 8 10 1 23 17-3 22 9 5 13-7 23-14 11-51 4Z" fill="#1d4a34" transform="translate(2 7)"/>
+      <path d="M131 190q-21 5-34-10-12-14-5-34l14-32q8-20 24-15 13 4 10 20l-4 10q20-10 30 2 8 10 1 23 17-3 22 9 5 13-7 23-14 11-51 4Z" fill="url(#sole)" stroke="#536d5c" stroke-width="3"/>
+      <ellipse cx="109" cy="84" rx="9" ry="12" fill="url(#sole)" stroke="#566e60" stroke-width="2" transform="rotate(18 109 84)"/><ellipse cx="130" cy="76" rx="9" ry="12" fill="url(#sole)" stroke="#566e60" stroke-width="2" transform="rotate(5 130 76)"/><ellipse cx="151" cy="83" rx="9" ry="12" fill="url(#sole)" stroke="#566e60" stroke-width="2" transform="rotate(-18 151 83)"/><ellipse cx="169" cy="98" rx="8" ry="10" fill="url(#sole)" stroke="#566e60" stroke-width="2" transform="rotate(-34 169 98)"/>
+      <path d="M106 145q8-23 24-22m-24 38q19 11 37 1m-18 24q20 2 39-6" fill="none" stroke="#fff" stroke-opacity=".82" stroke-width="3" stroke-linecap="round"/>
+    
+</svg>

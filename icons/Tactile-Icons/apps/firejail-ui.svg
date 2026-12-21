@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- oxylite-depth-refinement: batch-2 / firejail-ui -->
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<defs>
+      <linearGradient id="ruby" x1=".12" y1="0" x2=".86" y2="1"><stop stop-color="#ffd3c6"/><stop offset=".16" stop-color="#ff705e"/><stop offset=".45" stop-color="#d83330"/><stop offset=".78" stop-color="#8e1b2b"/><stop offset="1" stop-color="#4e1322"/></linearGradient>
+      <linearGradient id="steel" x1=".08" y1="0" x2=".92" y2="1"><stop stop-color="#fff"/><stop offset=".18" stop-color="#d3e1e5"/><stop offset=".48" stop-color="#687d86"/><stop offset=".68" stop-color="#f6ffff"/><stop offset="1" stop-color="#314951"/></linearGradient>
+      <linearGradient id="wood" x1="0" y1="0" x2="1" y2=".2"><stop stop-color="#ffe8a9"/><stop offset=".35" stop-color="#ce9a50"/><stop offset=".65" stop-color="#7a4724"/><stop offset="1" stop-color="#e1b569"/></linearGradient>
+      <radialGradient id="star" cx=".3" cy=".2"><stop stop-color="#fff"/><stop offset=".38" stop-color="#fff0b4"/><stop offset="1" stop-color="#cc7026"/></radialGradient>
+      <filter id="shadow" x="-20%" y="-25%" width="145%" height="155%"><feGaussianBlur stdDeviation="4"/></filter></defs>
+
+      <ellipse cx="128" cy="220" rx="82" ry="12" fill="#34171e" opacity=".34" filter="url(#shadow)"/>
+      <!-- A red enamel security seal, shaped as a shield with a forged rim and rivets. -->
+      <path d="M128 23 213 53v77q-4 52-85 94-81-42-85-94V53Z" fill="#4e1724" transform="translate(0 6)"/>
+      <path d="M128 18 215 49v79q-4 57-87 98-83-41-87-98V49Z" fill="url(#ruby)" stroke="url(#steel)" stroke-width="6" stroke-linejoin="round"/>
+      <path d="M128 30 202 57v69q-4 46-74 82-70-36-74-82V57Z" fill="url(#ruby)" stroke="#ffd7c8" stroke-opacity=".7" stroke-width="2"/>
+      <path d="M56 58q31-18 64-21m76 26q-17-9-33-13" fill="none" stroke="#fff" stroke-opacity=".7" stroke-width="4" stroke-linecap="round"/>
+      <circle cx="128" cy="52" r="4" fill="url(#steel)"/><circle cx="128" cy="52" r="1.5" fill="#fff"/>
+      <!-- Wood wand has a rounded grip, a metal ferrule and a faceted star tip. -->
+      <path d="m79 172 65-88q8-10 17-3 10 7 2 18l-66 88q-8 9-17 2-9-7-1-17Z" fill="#4d2919" transform="translate(2 5)"/>
+      <path d="m76 168 66-89q8-10 17-3 10 7 2 18l-66 89q-8 9-17 2-9-7-2-17Z" fill="url(#wood)" stroke="#4a2d1b" stroke-width="3"/>
+      <path d="m88 153 52-71m-48 85 51-70" stroke="#fff1c1" stroke-opacity=".72" stroke-width="3" stroke-linecap="round"/>
+      <path d="m145 78 10-13 15 11-10 13Z" fill="url(#steel)" stroke="#415660" stroke-width="2"/>
+      <path d="m170 57 7-17 6 13 14-3-9 12 7 12-15-4-10 11 1-15-13-7Z" fill="url(#star)" stroke="#70432c" stroke-width="2" stroke-linejoin="round"/>
+      <path d="m91 72 5-10 4 10 11 1-9 6 3 10-9-6-9 6 3-10-8-6Z" fill="url(#star)" stroke="#773f31" stroke-width="1.5"/>
+      <path d="M66 120q9-12 18-12m79 70q11-9 19-22" fill="none" stroke="#ffdfd4" stroke-opacity=".55" stroke-width="3" stroke-linecap="round"/>
+    
+</svg>

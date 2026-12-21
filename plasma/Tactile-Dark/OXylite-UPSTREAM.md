@@ -1,0 +1,1 @@
+This Plasma Style is the dark color variant of Tactile KDE. It preserves the light style's SVG geometry, element IDs, viewBoxes, frame margins, component metrics, and 3D artwork. SVG colors are rebalanced for the Tactile Dark palette, and the matching KDE color scheme is bundled unchanged. The project README credits Oxylite Icons for retained and adapted icon artwork.

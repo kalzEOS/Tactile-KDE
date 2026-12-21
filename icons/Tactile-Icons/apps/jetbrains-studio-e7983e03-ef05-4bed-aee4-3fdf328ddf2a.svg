@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- oxylite-depth-refinement: batch-1 / android-studio -->
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<defs>
+        <linearGradient id="tool" x1=".08" y1="0" x2=".92" y2="1"><stop stop-color="#fff"/><stop offset=".18" stop-color="#dce8ed"/><stop offset=".45" stop-color="#8296a0"/><stop offset=".65" stop-color="#f7ffff"/><stop offset="1" stop-color="#475e68"/></linearGradient>
+        <linearGradient id="green" x1=".1" y1="0" x2=".9" y2="1"><stop stop-color="#d7ffb7"/><stop offset=".25" stop-color="#8de85f"/><stop offset=".56" stop-color="#42b62a"/><stop offset=".85" stop-color="#167221"/><stop offset="1" stop-color="#0b451d"/></linearGradient>
+        <linearGradient id="blue" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#bfe7ff"/><stop offset=".24" stop-color="#56aafa"/><stop offset=".58" stop-color="#1970d4"/><stop offset=".84" stop-color="#104394"/><stop offset="1" stop-color="#092753"/></linearGradient>
+        <radialGradient id="joint" cx=".3" cy=".2" r=".8"><stop stop-color="#fff"/><stop offset=".22" stop-color="#c5d6de"/><stop offset=".55" stop-color="#607581"/><stop offset=".8" stop-color="#f7ffff"/><stop offset="1" stop-color="#344851"/></radialGradient>
+        <filter id="shadow" x="-25%" y="-30%" width="155%" height="175%"><feGaussianBlur stdDeviation="6"/></filter>
+        </defs>
+
+        <ellipse cx="129" cy="222" rx="86" ry="14" fill="#182d30" opacity=".43" filter="url(#shadow)"/>
+        <!-- Android Studio's drafting compass is a real hinged instrument. -->
+        <path d="M103 66 69 193q-4 13 5 15 8 2 14-10l43-113Zm35 5 43 120q5 13 13 9 8-3 3-16L155 59Z" fill="#152c50" opacity=".78" transform="translate(2 7)"/>
+        <path d="M101 63 66 190q-4 13 5 16 8 2 14-10l45-116Zm36 4 43 121q5 13 13 9 8-3 3-16L155 57Z" fill="url(#tool)" stroke="#344b59" stroke-width="3" stroke-linejoin="round"/>
+        <path d="m104 73-29 113 6 2 38-103Zm35 3 39 107 6-2-35-112Z" fill="#fff" opacity=".66"/>
+        <!-- The joint is a dark recessed socket with a bright steel pivot and lock screw. -->
+        <path d="M93 58q0-27 34-31 32 2 39 28l-11 16-48 5Z" fill="url(#blue)" stroke="#163b69" stroke-width="4"/>
+        <path d="M105 54q3-17 22-19 19 2 24 18l-12 11-24 1Z" fill="#183b54" stroke="#bfe8ff" stroke-width="2"/>
+        <circle cx="130" cy="61" r="19" fill="#152c3a" stroke="url(#tool)" stroke-width="5"/>
+        <circle cx="130" cy="61" r="11" fill="url(#joint)" stroke="#324954" stroke-width="2"/>
+        <circle cx="130" cy="61" r="4" fill="#253d49"/><path d="M127 60h6" stroke="#fff" stroke-width="1.7"/>
+        <!-- Green Android head cue is molded into the compass brace. -->
+        <path d="M153 113q0-22 24-22t24 22v15q0 10-11 10h-26q-11 0-11-10Z" fill="url(#green)" stroke="#155421" stroke-width="3"/>
+        <path d="m161 93-7-10m34 10 7-10" stroke="#a7fa79" stroke-width="4" stroke-linecap="round"/>
+        <circle cx="166" cy="106" r="2.5" fill="#133a20"/><circle cx="188" cy="106" r="2.5" fill="#133a20"/>
+        <path d="M67 194q8 5 16 1m88-9q6 5 14 1" fill="none" stroke="#34464b" stroke-width="4" stroke-linecap="round"/>
+        <path d="M96 55q8-20 27-23m21 28 6-4" fill="none" stroke="#fff" stroke-opacity=".86" stroke-width="3" stroke-linecap="round"/>
+        
+</svg>

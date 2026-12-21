@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="-7.757576 -3.007576 271.515152 271.515152">
+  <!-- org.kde.isoimagewriter: preserved source icon; dimensional lighting is applied to its foreground logo -->
+  <defs>
+    <defs xmlns="http://www.w3.org/2000/svg" xmlns:ns1="http://www.inkscape.org/namespaces/inkscape" xmlns:ns2="http://www.w3.org/1999/xlink" id="defs5455">
+  <linearGradient ns1:collect="always" id="linearGradient4158" ns2:href="#linearGradient4143" y1="557.79803" y2="505.798" gradientUnits="userSpaceOnUse" x2="0" gradientTransform="matrix(0.78261 0 0 1 83.25419 -8.00002)" />
+  <linearGradient ns1:collect="always" id="linearGradient4400">
+   <stop style="stop-color:#020303" id="stop4402" />
+   <stop offset="1" style="stop-color:#424649;stop-opacity:0" id="stop4404" />
+  </linearGradient>
+  <linearGradient ns1:collect="always" ns2:href="#linearGradient4400" id="linearGradient4231" y1="14.00002" x1="13.999987" y2="34.00002" x2="33.999985" gradientUnits="userSpaceOnUse" gradientTransform="matrix(1 0 0 1 10 22)" />
+  <linearGradient ns1:collect="always" id="linearGradient4143">
+   <stop style="stop-color:#197cf1" id="stop4145" />
+   <stop offset="1" style="stop-color:#20bcfa" id="stop4147" />
+  </linearGradient>
+  <linearGradient ns1:collect="always" ns2:href="#linearGradient4290" id="linearGradient4301" y1="52.00002" y2="36.00002" x2="0" gradientUnits="userSpaceOnUse" />
+  <linearGradient ns1:collect="always" id="linearGradient4290">
+   <stop style="stop-color:#7cbaf8" id="stop4292" />
+   <stop offset="1" style="stop-color:#f4fcff" id="stop4294" />
+  </linearGradient>
+  <linearGradient ns1:collect="always" ns2:href="#linearGradient4303" id="linearGradient4319" y1="551.79791" y2="528.79791" gradientUnits="userSpaceOnUse" x2="0" gradientTransform="matrix(0.63587062 0 0 1 144.25118 -30.99993)" />
+  <linearGradient ns1:collect="always" id="linearGradient4303">
+   <stop style="stop-color:#c6cdd1" id="stop4305" />
+   <stop offset="1" style="stop-color:#e0e5e7" id="stop4307" />
+  </linearGradient>
+  <linearGradient ns1:collect="always" ns2:href="#linearGradient4143-8" id="linearGradient4375" x1="398.57144" gradientUnits="userSpaceOnUse" x2="400.57144" gradientTransform="matrix(2 0 0 2 -384.5714 -537.79802)" />
+  <linearGradient ns1:collect="always" id="linearGradient4143-8">
+   <stop style="stop-color:#faae2a" id="stop4145-7" />
+   <stop offset="1" style="stop-color:#ffc35a" id="stop4147-4" />
+  </linearGradient>
+  <linearGradient ns1:collect="always" ns2:href="#linearGradient4143-8" id="linearGradient4371" x1="398.57144" x2="400.57144" gradientUnits="userSpaceOnUse" gradientTransform="matrix(2 0 0 2 -396.57143 -537.79802)" />
+ </defs>
+ 
+    
+    <linearGradient id="ox-brand-albertEnamel" x1="0" y1="0" x2=".25" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#d4ffff"/><stop offset=".16" stop-color="#55f3ed"/><stop offset=".42" stop-color="#00c8c8"/><stop offset=".72" stop-color="#008f9b"/><stop offset=".9" stop-color="#55edeb"/><stop offset="1" stop-color="#006c79"/></linearGradient>
+    <linearGradient id="ox-brand-birdEnamel" x1="0" y1="0" x2=".72" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#ffbd75"/><stop offset=".22" stop-color="#ff7040"/><stop offset=".58" stop-color="#f52c11"/><stop offset=".82" stop-color="#b91508"/><stop offset="1" stop-color="#ff5127"/></linearGradient>
+    <linearGradient id="ox-brand-silverEnamel" x1="0" y1="0" x2=".8" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#fff"/><stop offset=".2" stop-color="#fff"/><stop offset=".48" stop-color="#e6eef2"/><stop offset=".74" stop-color="#bcc9d0"/><stop offset=".9" stop-color="#fff"/><stop offset="1" stop-color="#a6b3bc"/></linearGradient>
+    <linearGradient id="ox-brand-coralEnamel" x1="0" y1="0" x2=".8" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#ff9a86"/><stop offset=".22" stop-color="#ff5b4e"/><stop offset=".7" stop-color="#e52e34"/><stop offset="1" stop-color="#a91e2a"/></linearGradient>
+    <linearGradient id="ox-brand-blueEnamel" x1="0" y1="0" x2=".8" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#a6edff"/><stop offset=".2" stop-color="#4bc8f1"/><stop offset=".68" stop-color="#168dc9"/><stop offset="1" stop-color="#11628f"/></linearGradient>
+    <linearGradient id="ox-brand-aquaEnamel" x1="0" y1="0" x2=".8" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#efffff"/><stop offset=".28" stop-color="#8ee7fb"/><stop offset=".72" stop-color="#62b6d8"/><stop offset="1" stop-color="#3287ad"/></linearGradient>
+    <linearGradient id="ox-brand-woodEnamel" x1="0" y1="0" x2=".7" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#d69a72"/><stop offset=".25" stop-color="#704b3e"/><stop offset=".72" stop-color="#372821"/><stop offset="1" stop-color="#9b6f53"/></linearGradient>
+    <linearGradient id="ox-brand-darkMetal" x1="0" y1="0" x2=".8" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#9299a2"/><stop offset=".25" stop-color="#555b66"/><stop offset=".68" stop-color="#303640"/><stop offset=".9" stop-color="#727a84"/><stop offset="1" stop-color="#20252c"/></linearGradient>
+    <linearGradient id="ox-brand-violetEnamel" x1="0" y1="0" x2=".8" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#e0a5eb"/><stop offset=".22" stop-color="#a65ebc"/><stop offset=".72" stop-color="#71377f"/><stop offset="1" stop-color="#4d225b"/></linearGradient>
+    <linearGradient id="ox-brand-goldEnamel" x1="0" y1="0" x2=".8" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#fff4b1"/><stop offset=".2" stop-color="#ffdb5e"/><stop offset=".66" stop-color="#f1aa14"/><stop offset="1" stop-color="#ae6900"/></linearGradient>
+    <linearGradient id="ox-brand-lutrisSteel" x1="0" y1="0" x2=".8" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#f2eee9"/><stop offset=".2" stop-color="#c4beb8"/><stop offset=".52" stop-color="#77716b"/><stop offset=".78" stop-color="#494541"/><stop offset=".92" stop-color="#dad5cf"/><stop offset="1" stop-color="#625d57"/></linearGradient>
+    <linearGradient id="ox-brand-lutrisSilver" x1="0" y1="0" x2=".8" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#fffaf1"/><stop offset=".26" stop-color="#e8e0d7"/><stop offset=".7" stop-color="#aaa198"/><stop offset="1" stop-color="#6f6963"/></linearGradient>
+    <linearGradient id="ox-brand-lutrisCopper" x1="0" y1="0" x2=".8" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#ffe1a1"/><stop offset=".28" stop-color="#d79a53"/><stop offset=".72" stop-color="#8b512c"/><stop offset="1" stop-color="#4b3024"/></linearGradient>
+    <linearGradient id="ox-brand-lutrisGold" x1="0" y1="0" x2=".8" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#fff5c8"/><stop offset=".3" stop-color="#e4c07b"/><stop offset=".76" stop-color="#a07a45"/><stop offset="1" stop-color="#58442e"/></linearGradient>
+    <linearGradient id="ox-brand-paperEdge" x1="0" y1="0" x2=".8" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#fff"/><stop offset=".24" stop-color="#d6d4ce"/><stop offset=".72" stop-color="#8f8e89"/><stop offset="1" stop-color="#4e4c49"/></linearGradient>
+    <linearGradient id="ox-brand-paperShadow" x1="0" y1="0" x2=".7" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#fff"/><stop offset=".45" stop-color="#d5d3ce"/><stop offset="1" stop-color="#aaa8a3"/></linearGradient>
+    <linearGradient id="ox-brand-vellum" x1="0" y1="0" x2=".8" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#fffef8"/><stop offset=".38" stop-color="#f1eee5"/><stop offset=".78" stop-color="#d5d0c5"/><stop offset=".94" stop-color="#fffdf5"/><stop offset="1" stop-color="#b8b4ad"/></linearGradient>
+    <linearGradient id="ox-brand-leafEnamel" x1="0" y1="0" x2=".8" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#ddffc8"/><stop offset=".25" stop-color="#6ee35a"/><stop offset=".7" stop-color="#27ad2a"/><stop offset="1" stop-color="#176e27"/></linearGradient>
+    <linearGradient id="ox-brand-pineappleGold" x1="0" y1="0" x2=".8" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#fff3a0"/><stop offset=".2" stop-color="#ffd53a"/><stop offset=".62" stop-color="#eea900"/><stop offset=".88" stop-color="#bf7100"/><stop offset="1" stop-color="#ffe368"/></linearGradient>
+    <linearGradient id="ox-brand-pineappleShade" x1="0" y1="0" x2=".8" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#ffe577"/><stop offset=".45" stop-color="#d79a00"/><stop offset="1" stop-color="#8b4f00"/></linearGradient>
+    <linearGradient id="ox-brand-glassSilver" x1="0" y1="0" x2=".8" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#fff" stop-opacity=".85"/><stop offset=".45" stop-color="#dce9ef" stop-opacity=".24"/><stop offset=".72" stop-color="#fff" stop-opacity=".64"/><stop offset="1" stop-color="#9aaeb5" stop-opacity=".72"/></linearGradient>
+    <linearGradient id="ox-brand-cocktailAmber" x1="0" y1="0" x2=".8" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#ffe1a0"/><stop offset=".35" stop-color="#ff9f32"/><stop offset=".8" stop-color="#d95c0d"/><stop offset="1" stop-color="#87370c"/></linearGradient>
+    <linearGradient id="ox-brand-cocktailLight" x1="0" y1="0" x2=".8" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#fff2dc"/><stop offset=".48" stop-color="#f7c47e"/><stop offset="1" stop-color="#be7a3b"/></linearGradient>
+    <linearGradient id="ox-brand-writerBlue" x1="0" y1="0" x2=".8" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#bceaff"/><stop offset=".18" stop-color="#53baff"/><stop offset=".6" stop-color="#0878d7"/><stop offset=".9" stop-color="#064888"/><stop offset="1" stop-color="#80d4ff"/></linearGradient>
+    <linearGradient id="ox-brand-writerGraphite" x1="0" y1="0" x2=".8" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#aeb9c1"/><stop offset=".2" stop-color="#414952"/><stop offset=".7" stop-color="#171c22"/><stop offset=".92" stop-color="#77828b"/><stop offset="1" stop-color="#11161b"/></linearGradient>
+    <linearGradient id="ox-brand-toolboxWhite" x1="0" y1="0" x2=".8" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#fff"/><stop offset=".42" stop-color="#fff"/><stop offset=".82" stop-color="#dedce5"/><stop offset="1" stop-color="#aaa8b5"/></linearGradient>
+    <linearGradient id="ox-brand-toolboxGraphite" x1="0" y1="0" x2=".8" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#4c4658"/><stop offset=".3" stop-color="#16141c"/><stop offset=".72" stop-color="#050508"/><stop offset=".94" stop-color="#33303a"/><stop offset="1" stop-color="#111"/></linearGradient>
+    <linearGradient id="ox-brand-dashboardGraphite" x1="0" y1="0" x2=".8" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#858197"/><stop offset=".18" stop-color="#353044"/><stop offset=".72" stop-color="#171522"/><stop offset=".92" stop-color="#514b61"/><stop offset="1" stop-color="#12101a"/></linearGradient>
+    <linearGradient id="ox-brand-chatKnot" x1="0" y1="0" x2=".8" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#d8fff0"/><stop offset=".18" stop-color="#54e4bd"/><stop offset=".5" stop-color="#139875"/><stop offset=".78" stop-color="#075c4f"/><stop offset=".94" stop-color="#56e1b5"/><stop offset="1" stop-color="#03443d"/></linearGradient>
+    <linearGradient id="ox-brand-cloudLink" x1="0" y1="0" x2=".8" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#e3faff"/><stop offset=".18" stop-color="#73d8f6"/><stop offset=".48" stop-color="#259dd4"/><stop offset=".78" stop-color="#126295"/><stop offset=".94" stop-color="#8be5ff"/><stop offset="1" stop-color="#08466f"/></linearGradient>
+    <linearGradient id="ox-brand-missionAluminum" x1="0" y1="0" x2=".8" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#fff"/><stop offset=".2" stop-color="#e5e3df"/><stop offset=".5" stop-color="#aaa9a6"/><stop offset=".76" stop-color="#777a7d"/><stop offset=".92" stop-color="#f6f5f4"/><stop offset="1" stop-color="#63686c"/></linearGradient>
+    <linearGradient id="ox-brand-gloss" x1="0" y1="0" x2="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#fff" stop-opacity=".68"/><stop offset=".18" stop-color="#fff" stop-opacity=".34"/><stop offset=".52" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+
+    <clipPath id="brandClip" clipPathUnits="userSpaceOnUse"><g transform="translate(-10.6667 -19.3333) scale(4.333333)"><g xmlns="http://www.w3.org/2000/svg" xmlns:ns1="http://www.inkscape.org/namespaces/inkscape" ns1:label="Capa 1" ns1:groupmode="layer" id="layer1" transform="matrix(1 0 0 1 -376.57144 -491.79797)"><rect width="26" x="395.57144" y="497.79813" rx="0" height="23.999866" style="fill:url(#linearGradient4319)" id="rect4317" />
+  <rect width="32" x="392.57144" y="520.79797" rx="0" height="28.999859" style="fill:url(#linearGradient4158)" id="rect4139" />
+  <path style="fill:url(#linearGradient4231);opacity:0.2" id="rect4200" d="M 28.707031 36.292969 L 27.292969 37.707031 L 35.292969 45.707031 L 35 46 L 47 58 L 48 58 L 48 49 L 40 41 L 36.707031 44.292969 L 28.707031 36.292969 z M 26.560547 42.439453 L 24.439453 44.560547 L 29.939453 50.060547 L 28.585938 51.414062 L 35.171875 58 L 42.123047 58 L 26.560547 42.439453 z " transform="matrix(1 0 0 1 376.57144 491.79797)" />
+  <path style="fill:url(#linearGradient4301)" id="path4292" d="M 28 36 C 27.446 36 27 36.446 27 37 C 27 37.554 27.446 38 28 38 C 28.554 38 29 37.554 29 37 C 29 36.446 28.554 36 28 36 z M 35 36 L 33 38 L 36 41 L 33 44 L 35 46 L 38 43 L 40 41 L 35 36 z M 25.5 42 C 24.669 42 24 42.669 24 43.5 C 24 44.331 24.669 45 25.5 45 C 26.331 45 27 44.331 27 43.5 C 27 42.669 26.331 42 25.5 42 z M 30 48 C 28.892 48 28 48.892 28 50 C 28 51.108 28.892 52 30 52 C 31.108 52 32 51.108 32 50 C 32 48.892 31.108 48 30 48 z " transform="matrix(1 0 0 1 376.57144 491.79797)" />
+  <rect width="32" x="392.57144" y="548.79797" height="1.00002" style="stroke-opacity:0.550265;stroke-width:2.8" id="rect4492" fill="url(#ox-brand-writerBlue)" />
+  <rect width="8.00005" x="398.57144" y="501.79794" height="8.00005" id="rect4359" fill="url(#ox-brand-writerGraphite)" />
+  <rect width="8.00005" x="410.57153" y="501.79794" height="8.00005" id="rect4361" fill="url(#ox-brand-writerGraphite)" />
+  <rect width="4.00002" x="400.57144" y="501.79794" height="8" style="fill:url(#linearGradient4371)" id="rect4363" />
+  <rect width="4.00002" x="412.57153" y="501.79794" height="8" style="fill:url(#linearGradient4375)" id="rect4373" />
+ </g></g></clipPath>
+    <filter id="brandShadow" x="-30%" y="-30%" width="160%" height="170%" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="0.4154" result="blur"/>
+      <feOffset in="blur" dx="0.1385" dy="0.8077" result="offset"/>
+      <feFlood flood-color="#201713" flood-opacity=".55" result="shade"/>
+      <feComposite in="shade" in2="offset" operator="in"/>
+    </filter>
+    <filter id="brandSide" x="-30%" y="-30%" width="160%" height="180%" color-interpolation-filters="sRGB">
+      <feMorphology in="SourceAlpha" operator="dilate" radius="0.5538" result="edge"/>
+      <feFlood flood-color="#145778" result="material"/>
+      <feComposite in="material" in2="edge" operator="in"/>
+    </filter>
+    <filter id="brandFace" x="-22%" y="-22%" width="144%" height="150%" color-interpolation-filters="sRGB">
+      <feSpecularLighting in="SourceAlpha" surfaceScale="1.0385" specularConstant="1.18" specularExponent="12" lighting-color="#e0f7ff" result="specular">
+        <feDistantLight azimuth="225" elevation="68"/>
+      </feSpecularLighting>
+      <feComposite in="specular" in2="SourceAlpha" operator="in" result="highlight"/>
+      <feMerge><feMergeNode in="SourceGraphic"/><feMergeNode in="highlight"/></feMerge>
+    </filter>
+  </defs>
+  <g transform="translate(-10.6667 -19.3333) scale(4.333333)">
+    <g><g xmlns="http://www.w3.org/2000/svg" xmlns:ns1="http://www.inkscape.org/namespaces/inkscape" ns1:label="Capa 1" ns1:groupmode="layer" id="layer1" transform="matrix(1 0 0 1 -376.57144 -491.79797)"><rect width="26" x="395.57144" y="497.79813" rx="0" height="23.999866" style="fill:url(#linearGradient4319)" id="rect4317" />
+  <rect width="32" x="392.57144" y="520.79797" rx="0" height="28.999859" style="fill:url(#linearGradient4158)" id="rect4139" />
+  <path style="fill:url(#linearGradient4231);opacity:0.2" id="rect4200" d="M 28.707031 36.292969 L 27.292969 37.707031 L 35.292969 45.707031 L 35 46 L 47 58 L 48 58 L 48 49 L 40 41 L 36.707031 44.292969 L 28.707031 36.292969 z M 26.560547 42.439453 L 24.439453 44.560547 L 29.939453 50.060547 L 28.585938 51.414062 L 35.171875 58 L 42.123047 58 L 26.560547 42.439453 z " transform="matrix(1 0 0 1 376.57144 491.79797)" />
+  <path style="fill:url(#linearGradient4301)" id="path4292" d="M 28 36 C 27.446 36 27 36.446 27 37 C 27 37.554 27.446 38 28 38 C 28.554 38 29 37.554 29 37 C 29 36.446 28.554 36 28 36 z M 35 36 L 33 38 L 36 41 L 33 44 L 35 46 L 38 43 L 40 41 L 35 36 z M 25.5 42 C 24.669 42 24 42.669 24 43.5 C 24 44.331 24.669 45 25.5 45 C 26.331 45 27 44.331 27 43.5 C 27 42.669 26.331 42 25.5 42 z M 30 48 C 28.892 48 28 48.892 28 50 C 28 51.108 28.892 52 30 52 C 31.108 52 32 51.108 32 50 C 32 48.892 31.108 48 30 48 z " transform="matrix(1 0 0 1 376.57144 491.79797)" />
+  <rect width="32" x="392.57144" y="548.79797" height="1.00002" style="stroke-opacity:0.550265;fill:#0c69cf;stroke-width:2.8" id="rect4492" />
+  <rect width="8.00005" x="398.57144" y="501.79794" height="8.00005" style="fill:#23262c" id="rect4359" />
+  <rect width="8.00005" x="410.57153" y="501.79794" height="8.00005" style="fill:#23262c" id="rect4361" />
+  <rect width="4.00002" x="400.57144" y="501.79794" height="8" style="fill:url(#linearGradient4371)" id="rect4363" />
+  <rect width="4.00002" x="412.57153" y="501.79794" height="8" style="fill:url(#linearGradient4375)" id="rect4373" />
+ </g></g>
+    <g id="brand"><g xmlns="http://www.w3.org/2000/svg" xmlns:ns1="http://www.inkscape.org/namespaces/inkscape" ns1:label="Capa 1" ns1:groupmode="layer" id="layer1" transform="matrix(1 0 0 1 -376.57144 -491.79797)"><rect width="26" x="395.57144" y="497.79813" rx="0" height="23.999866" style="fill:url(#linearGradient4319)" id="rect4317" />
+  <rect width="32" x="392.57144" y="520.79797" rx="0" height="28.999859" style="fill:url(#linearGradient4158)" id="rect4139" />
+  <path style="fill:url(#linearGradient4231);opacity:0.2" id="rect4200" d="M 28.707031 36.292969 L 27.292969 37.707031 L 35.292969 45.707031 L 35 46 L 47 58 L 48 58 L 48 49 L 40 41 L 36.707031 44.292969 L 28.707031 36.292969 z M 26.560547 42.439453 L 24.439453 44.560547 L 29.939453 50.060547 L 28.585938 51.414062 L 35.171875 58 L 42.123047 58 L 26.560547 42.439453 z " transform="matrix(1 0 0 1 376.57144 491.79797)" />
+  <path style="fill:url(#linearGradient4301)" id="path4292" d="M 28 36 C 27.446 36 27 36.446 27 37 C 27 37.554 27.446 38 28 38 C 28.554 38 29 37.554 29 37 C 29 36.446 28.554 36 28 36 z M 35 36 L 33 38 L 36 41 L 33 44 L 35 46 L 38 43 L 40 41 L 35 36 z M 25.5 42 C 24.669 42 24 42.669 24 43.5 C 24 44.331 24.669 45 25.5 45 C 26.331 45 27 44.331 27 43.5 C 27 42.669 26.331 42 25.5 42 z M 30 48 C 28.892 48 28 48.892 28 50 C 28 51.108 28.892 52 30 52 C 31.108 52 32 51.108 32 50 C 32 48.892 31.108 48 30 48 z " transform="matrix(1 0 0 1 376.57144 491.79797)" />
+  <rect width="32" x="392.57144" y="548.79797" height="1.00002" style="stroke-opacity:0.550265;stroke-width:2.8" id="rect4492" fill="url(#ox-brand-writerBlue)" />
+  <rect width="8.00005" x="398.57144" y="501.79794" height="8.00005" id="rect4359" fill="url(#ox-brand-writerGraphite)" />
+  <rect width="8.00005" x="410.57153" y="501.79794" height="8.00005" id="rect4361" fill="url(#ox-brand-writerGraphite)" />
+  <rect width="4.00002" x="400.57144" y="501.79794" height="8" style="fill:url(#linearGradient4371)" id="rect4363" />
+  <rect width="4.00002" x="412.57153" y="501.79794" height="8" style="fill:url(#linearGradient4375)" id="rect4373" />
+ </g></g>
+    <use href="#brand" filter="url(#brandShadow)"/>
+    <use href="#brand" filter="url(#brandSide)" transform="translate(0 2.7692)"/>
+    <use href="#brand" filter="url(#brandFace)"/>
+  </g>
+  <rect x="24" y="24" width="208" height="150" fill="url(#ox-brand-gloss)" clip-path="url(#brandClip)"/>
+</svg>

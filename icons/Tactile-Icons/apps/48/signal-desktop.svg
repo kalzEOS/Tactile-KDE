@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="-7.757576 -4.257576 271.515152 271.515152">
+  <defs>
+    <linearGradient id="blue" x1="54" y1="39" x2="205" y2="218" gradientUnits="userSpaceOnUse"><stop stop-color="#65D5FF"/><stop offset=".38" stop-color="#279FE8"/><stop offset=".75" stop-color="#1680CE"/><stop offset="1" stop-color="#07589D"/></linearGradient>
+    <linearGradient id="shine" x1="78" y1="43" x2="167" y2="145" gradientUnits="userSpaceOnUse"><stop stop-color="#FFF" stop-opacity=".58"/><stop offset="1" stop-color="#FFF" stop-opacity="0"/></linearGradient>
+    <filter id="shadow" x="14" y="19" width="228" height="232" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feGaussianBlur in="SourceAlpha" stdDeviation="7"/><feOffset dy="8"/><feComponentTransfer><feFuncA type="linear" slope=".38"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <g transform="translate(-5.12 3.2) scale(1.04)" filter="url(#shadow)">
+    <circle cx="128" cy="123" r="103" fill="#073F70" opacity=".55" transform="translate(0 5)"/>
+    <circle cx="128" cy="120" r="102" fill="url(#blue)" stroke="#B9EDFF" stroke-width="4"/>
+    <circle cx="128" cy="120" r="94" fill="none" stroke="#075A9B" stroke-opacity=".58" stroke-width="2"/>
+    <path d="M57 94c13-35 45-59 81-59 28 0 52 13 68 34-29-18-73-22-106-10-18 7-32 19-43 35z" fill="url(#shine)"/>
+    <path d="M128 65c-36 0-65 25-65 56 0 16 8 30 21 40l-2 23c0 5 5 8 9 5l24-14c4 1 9 2 13 2 36 0 65-25 65-56s-29-56-65-56z" fill="#064D88" opacity=".42" transform="translate(0 5)"/>
+    <path d="M128 62c-36 0-65 25-65 56 0 16 8 30 21 40l-2 23c0 5 5 8 9 5l24-14c4 1 9 2 13 2 36 0 65-25 65-56s-29-56-65-56z" fill="#F8FDFF" stroke="#D9F5FF" stroke-width="2"/>
+    <circle cx="99" cy="118" r="5" fill="#42A9E8"/><circle cx="128" cy="118" r="5" fill="#42A9E8"/><circle cx="157" cy="118" r="5" fill="#42A9E8"/>
+    <path d="M73 83c12-17 31-26 54-26" fill="none" stroke="#FFF" stroke-opacity=".46" stroke-width="3" stroke-linecap="round"/>
+  </g>
+</svg>

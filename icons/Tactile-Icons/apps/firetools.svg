@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- oxylite-depth-refinement: batch-2 / firetools -->
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<defs>
+      <linearGradient id="red" x1=".1" y1="0" x2=".9" y2="1"><stop stop-color="#ffd0b7"/><stop offset=".18" stop-color="#ff784e"/><stop offset=".5" stop-color="#db3929"/><stop offset=".8" stop-color="#9a1d1e"/><stop offset="1" stop-color="#581622"/></linearGradient>
+      <linearGradient id="iron" x1=".08" y1="0" x2=".9" y2="1"><stop stop-color="#fff"/><stop offset=".18" stop-color="#c9d4d7"/><stop offset=".45" stop-color="#65747a"/><stop offset=".7" stop-color="#f8ffff"/><stop offset="1" stop-color="#293a40"/></linearGradient>
+      <linearGradient id="brass" x1=".1" y1="0" x2=".9" y2="1"><stop stop-color="#fff5b5"/><stop offset=".2" stop-color="#e8be56"/><stop offset=".58" stop-color="#a3691e"/><stop offset=".8" stop-color="#ffdf79"/><stop offset="1" stop-color="#754112"/></linearGradient>
+      <filter id="shadow" x="-20%" y="-25%" width="145%" height="155%"><feGaussianBlur stdDeviation="4"/></filter></defs>
+
+      <ellipse cx="128" cy="220" rx="86" ry="12" fill="#351b1b" opacity=".34" filter="url(#shadow)"/>
+      <!-- Firetools safety grate: bent iron bars sit above a curved red furnace housing. -->
+      <path d="M42 54q0-20 20-20h132q20 0 20 20v133q0 20-20 20H62q-20 0-20-20Z" fill="#521c1d" transform="translate(0 6)"/>
+      <path d="M38 49q0-20 20-20h140q20 0 20 20v133q0 20-20 20H58q-20 0-20-20Z" fill="url(#red)" stroke="#651f20" stroke-width="4"/>
+      <path d="M47 52q0-12 13-12h136q12 0 12 12v124q0 13-13 13H60q-13 0-13-13Z" fill="url(#red)" stroke="#ffd5ba" stroke-opacity=".72" stroke-width="2"/>
+      <path d="M53 51q37-11 72-7m73 9v26" fill="none" stroke="#fff" stroke-opacity=".75" stroke-width="4" stroke-linecap="round"/>
+      <!-- Crossed vertical and horizontal rails have rounded metal shoulders. -->
+      <g fill="url(#iron)" stroke="#3c4b50" stroke-width="2">
+       <path d="M68 43h14v140H68Zm39-4h14v148h-14Zm40 0h14v148h-14Zm39 4h14v140h-14Z"/>
+       <path d="M45 68h148v14H45Zm-5 40h156v14H40Zm5 40h148v14H45Z"/>
+      </g>
+      <path d="M72 46v127m40-130v131m40-131v131m40-127v127M49 72h139m-144 40h151m-146 40h139" stroke="#fff" stroke-opacity=".78" stroke-width="2"/>
+      <!-- Brass key is a physical lock key in front of the grate, with teeth and a ring. -->
+      <path d="M169 113q0-22 19-22 18 0 18 18 0 15-12 20l-2 39h-12l-2-38q-9-5-9-17Z" fill="#5a300f" transform="translate(2 5)"/>
+      <path d="M165 110q0-22 19-22 18 0 18 18 0 15-12 20l-2 39h-12l-2-38q-9-5-9-17Z" fill="url(#brass)" stroke="#604017" stroke-width="3"/>
+      <circle cx="184" cy="106" r="8" fill="#702b18" stroke="#fff0a1" stroke-width="3"/><circle cx="184" cy="106" r="3" fill="#451e18"/>
+      <path d="M173 147h26v11h-26Zm0 14h10v9h-10Z" fill="url(#brass)" stroke="#674319" stroke-width="2"/>
+      <path d="M171 98q4-10 13-9" fill="none" stroke="#fff4be" stroke-width="3" stroke-linecap="round"/>
+    
+</svg>

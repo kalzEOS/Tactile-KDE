@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- oxylite-depth-refinement: batch-2 / io.github.Faugus.faugus-launcher -->
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<defs>
+      <linearGradient id="black" x1=".15" y1="0" x2=".84" y2="1"><stop stop-color="#e4f6f7"/><stop offset=".13" stop-color="#506d77"/><stop offset=".33" stop-color="#132f3e"/><stop offset=".72" stop-color="#031724"/><stop offset="1" stop-color="#010b14"/></linearGradient>
+      <linearGradient id="white" x1=".1" y1="0" x2=".8" y2="1"><stop stop-color="#fff"/><stop offset=".3" stop-color="#edf8f7"/><stop offset=".72" stop-color="#b5cbcb"/><stop offset="1" stop-color="#637a7c"/></linearGradient>
+      <linearGradient id="beak" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffe485"/><stop offset=".42" stop-color="#e9a92c"/><stop offset="1" stop-color="#9d4d12"/></linearGradient>
+      <linearGradient id="foot" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ffbf48"/><stop offset="1" stop-color="#c45117"/></linearGradient>
+      <radialGradient id="eye"><stop stop-color="#fff"/><stop offset=".25" stop-color="#e8faff"/><stop offset="1" stop-color="#243641"/></radialGradient>
+      <filter id="shadow" x="-20%" y="-25%" width="145%" height="155%"><feGaussianBlur stdDeviation="4"/></filter></defs>
+
+      <ellipse cx="128" cy="222" rx="70" ry="12" fill="#0a202b" opacity=".34" filter="url(#shadow)"/>
+      <!-- Penguin body, head, flippers, belly, beak, and feet are layered curved forms. -->
+      <path d="M127 27q-57 0-72 67-9 42 0 82 8 32 38 47h72q29-15 37-47 10-40 0-82-16-67-75-67Z" fill="#061a27" opacity=".85" transform="translate(0 6)"/>
+      <path d="M127 22q-58 0-74 68-9 42 0 82 8 32 39 48h72q30-16 38-48 10-40 0-82-16-68-75-68Z" fill="url(#black)" stroke="#081d28" stroke-width="4"/>
+      <path d="M86 83q-17 34-7 77 8 34 34 45 25 10 48-7 24-18 29-50 5-34-12-65-16-29-47-28-29 0-45 28Z" fill="url(#white)" stroke="#607a7c" stroke-width="3"/>
+      <!-- Crown and wing overlap have dark seams; each catches its own reflected light. -->
+      <path d="M75 102q-23 15-26 51 1 25 17 36 14 8 25-2-12-31-9-59Z" fill="url(#black)" stroke="#d9ecea" stroke-opacity=".45" stroke-width="2"/>
+      <path d="M179 102q23 15 26 51-1 25-17 36-14 8-25-2 12-31 9-59Z" fill="url(#black)" stroke="#d9ecea" stroke-opacity=".45" stroke-width="2"/>
+      <path d="M92 44q8-12 23-14m34 4q15 9 19 23" fill="none" stroke="#f0ffff" stroke-opacity=".62" stroke-width="4" stroke-linecap="round"/>
+      <ellipse cx="106" cy="83" rx="9" ry="12" fill="url(#eye)" stroke="#fff" stroke-width="2"/><ellipse cx="149" cy="83" rx="9" ry="12" fill="url(#eye)" stroke="#fff" stroke-width="2"/>
+      <circle cx="108" cy="81" r="3" fill="#fff"/><circle cx="151" cy="81" r="3" fill="#fff"/>
+      <path d="m113 101 16-9 17 9-17 14Z" fill="url(#beak)" stroke="#80420e" stroke-width="2.5" stroke-linejoin="round"/><path d="m116 101 13-6v15Z" fill="#fff0a2" opacity=".82"/>
+      <path d="M84 207q13-9 29 1l-6 11q-19 4-28-3Zm48 1q16-10 31-1l6 10q-11 8-30 2Z" fill="url(#foot)" stroke="#7e3511" stroke-width="3"/>
+      <path d="M52 145q3-25 15-38m132 38q-3-24-15-38" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="3" stroke-linecap="round"/>
+    
+</svg>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- oxylite-depth-refinement: batch-1 / appmanager -->
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<defs>
+        <linearGradient id="case" x1=".12" y1="0" x2=".85" y2="1"><stop stop-color="#e9faff"/><stop offset=".18" stop-color="#90d8f6"/><stop offset=".45" stop-color="#278cc9"/><stop offset=".76" stop-color="#145b9a"/><stop offset="1" stop-color="#10385f"/></linearGradient>
+        <linearGradient id="screen" x1=".1" y1="0" x2=".7" y2="1"><stop stop-color="#faffff"/><stop offset=".48" stop-color="#d9f3f8"/><stop offset="1" stop-color="#9dc7d2"/></linearGradient>
+        <linearGradient id="appTile" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#fff"/><stop offset=".2" stop-color="#e8f7fc"/><stop offset=".72" stop-color="#b6d8e2"/><stop offset="1" stop-color="#7599a8"/></linearGradient>
+        <linearGradient id="arrow" x1="0" y1="0" x2=".7" y2="1"><stop stop-color="#ff9984"/><stop offset=".35" stop-color="#f14536"/><stop offset=".75" stop-color="#b91623"/><stop offset="1" stop-color="#701323"/></linearGradient>
+        <filter id="shadow" x="-25%" y="-30%" width="155%" height="175%"><feGaussianBlur stdDeviation="6"/></filter>
+        </defs>
+
+        <ellipse cx="130" cy="220" rx="83" ry="14" fill="#153c59" opacity=".43" filter="url(#shadow)"/>
+        <!-- A small app catalog terminal: a deep cast-metal housing and glass display. -->
+        <path d="M53 28h126q20 0 20 20v139q0 21-21 21H56q-21 0-21-21V49q0-21 18-21Z" fill="#0c3155" opacity=".75" transform="translate(0 7)"/>
+        <path d="M51 25h130q20 0 20 20v139q0 22-21 22H55q-21 0-21-22V47q0-22 17-22Z" fill="url(#case)" stroke="#13446c" stroke-width="4"/>
+        <path d="M45 47q0-12 12-12h118q12 0 12 12v117q0 13-13 13H58q-13 0-13-13Z" fill="#15354c" stroke="#e0f8ff" stroke-width="2.5"/>
+        <path d="M51 50q0-9 9-9h111q9 0 9 9v109q0 10-10 10H61q-10 0-10-10Z" fill="url(#screen)"/>
+        <path d="M57 48q44-8 80-4m35 3v30" fill="none" stroke="#fff" stroke-opacity=".83" stroke-width="4" stroke-linecap="round"/>
+        <!-- Catalog card stack protrudes from screen; A mark and download arrow are raised pieces. -->
+        <path d="M72 78h96v65H72Z" fill="#476c7c" opacity=".65" transform="translate(0 4)"/>
+        <path d="M67 73h96v66H67Z" fill="url(#appTile)" stroke="#5c899b" stroke-width="2"/>
+        <path d="M78 84h43v44H78Z" fill="url(#case)" stroke="#edfaff" stroke-width="2"/>
+        <path d="m88 116 11-24 11 24m-17-8h12" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M137 92v27m-12-11 12 12 12-12" fill="none" stroke="url(#arrow)" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M84 149h67m-67 8h51" stroke="#628793" stroke-width="3" stroke-linecap="round" opacity=".75"/>
+        <circle cx="128" cy="190" r="5" fill="#0a385b" stroke="#d3f4ff" stroke-width="2"/>
+        <path d="M57 44q-5 6-3 19m125-15v20" fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="2.5" stroke-linecap="round"/>
+        
+</svg>

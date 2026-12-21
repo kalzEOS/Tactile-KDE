@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>LACT — sculpted dual-fan graphics card</title>
+<defs>
+  <linearGradient id="caseSide" x1="0" y1="0" x2="0" y2="1">
+    <stop stop-color="#30313a"/><stop offset=".34" stop-color="#14151d"/><stop offset=".82" stop-color="#090a10"/><stop offset="1" stop-color="#55545a"/>
+  </linearGradient>
+  <linearGradient id="shroud" x1=".12" y1="0" x2=".82" y2="1">
+    <stop stop-color="#ff7768"/><stop offset=".14" stop-color="#df2634"/><stop offset=".46" stop-color="#991b2b"/><stop offset=".77" stop-color="#5c1827"/><stop offset=".93" stop-color="#dc3941"/><stop offset="1" stop-color="#651727"/>
+  </linearGradient>
+  <linearGradient id="redBevel" x1="0" y1="0" x2="1" y2="1">
+    <stop stop-color="#ffd0bd"/><stop offset=".16" stop-color="#fa6a5b"/><stop offset=".55" stop-color="#9a202d"/><stop offset=".86" stop-color="#521523"/><stop offset="1" stop-color="#c34644"/>
+  </linearGradient>
+  <linearGradient id="fanBlade" x1=".18" y1="0" x2=".84" y2="1">
+    <stop stop-color="#c2c4cc"/><stop offset=".18" stop-color="#737783"/><stop offset=".58" stop-color="#343640"/><stop offset=".9" stop-color="#171923"/><stop offset="1" stop-color="#9698a0"/>
+  </linearGradient>
+  <radialGradient id="fanWell" cx=".35" cy=".24" r=".82">
+    <stop stop-color="#343640"/><stop offset=".58" stop-color="#171922"/><stop offset=".84" stop-color="#090a10"/><stop offset=".93" stop-color="#6a6b72"/><stop offset="1" stop-color="#11131a"/>
+  </radialGradient>
+  <radialGradient id="hub" cx=".28" cy=".2" r=".88">
+    <stop stop-color="#f0f1f2"/><stop offset=".17" stop-color="#aeb1b8"/><stop offset=".44" stop-color="#555965"/><stop offset=".73" stop-color="#282b34"/><stop offset=".9" stop-color="#11131a"/><stop offset="1" stop-color="#858790"/>
+  </radialGradient>
+  <linearGradient id="bracket" x1="0" y1="0" x2="1" y2=".2">
+    <stop stop-color="#f5f5f7"/><stop offset=".18" stop-color="#9b9da4"/><stop offset=".45" stop-color="#e5e6e9"/><stop offset=".7" stop-color="#696c75"/><stop offset="1" stop-color="#d0d2d6"/>
+  </linearGradient>
+  <filter id="cardShadow" x="-.1" y="-.12" width="1.2" height="1.3" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="4"/></filter>
+  <filter id="smallShadow" x="-.2" y="-.2" width="1.4" height="1.5" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="1.4"/></filter>
+  <g id="fan">
+    <circle r="43" fill="#08090e" opacity=".62" transform="translate(1.4 2.2)" filter="url(#smallShadow)"/>
+    <circle r="41.5" fill="url(#redBevel)" stroke="#f3a49a" stroke-opacity=".75" stroke-width="1.4"/>
+    <circle r="37.4" fill="#13151c" stroke="#4b4d56" stroke-width="1.1"/>
+    <circle r="34.4" fill="url(#fanWell)" stroke="#05060a" stroke-width="1.2"/>
+    <g fill="url(#fanBlade)" stroke="#d8d9de" stroke-opacity=".45" stroke-width=".55">
+      <path d="M-2-7C1-28 14-31 23-26 24-17 13-7 3 1 1 2-2-2-2-7Z"/>
+      <path d="M-2-7C1-28 14-31 23-26 24-17 13-7 3 1 1 2-2-2-2-7Z" transform="rotate(45)"/>
+      <path d="M-2-7C1-28 14-31 23-26 24-17 13-7 3 1 1 2-2-2-2-7Z" transform="rotate(90)"/>
+      <path d="M-2-7C1-28 14-31 23-26 24-17 13-7 3 1 1 2-2-2-2-7Z" transform="rotate(135)"/>
+      <path d="M-2-7C1-28 14-31 23-26 24-17 13-7 3 1 1 2-2-2-2-7Z" transform="rotate(180)"/>
+      <path d="M-2-7C1-28 14-31 23-26 24-17 13-7 3 1 1 2-2-2-2-7Z" transform="rotate(225)"/>
+      <path d="M-2-7C1-28 14-31 23-26 24-17 13-7 3 1 1 2-2-2-2-7Z" transform="rotate(270)"/>
+      <path d="M-2-7C1-28 14-31 23-26 24-17 13-7 3 1 1 2-2-2-2-7Z" transform="rotate(315)"/>
+    </g>
+    <circle r="11.8" fill="#08090e" opacity=".65" transform="translate(0 1.1)"/>
+    <circle r="10.4" fill="url(#hub)" stroke="#e1e2e6" stroke-opacity=".8" stroke-width=".9"/>
+    <circle r="6.2" fill="none" stroke="#f8f9fa" stroke-opacity=".42" stroke-width=".65"/>
+    <path d="M-6-6Q-2-10 4-8" fill="none" stroke="#fff" stroke-width="1.1" stroke-linecap="round" opacity=".82"/>
+  </g>
+</defs>
+<g transform="translate(128 128) scale(1.06) translate(-128 -128)">
+<!-- A close, restrained shadow anchors the card. -->
+<ellipse cx="132" cy="205" rx="99" ry="13" fill="#11131a" opacity=".32" filter="url(#cardShadow)"/>
+<!-- Display connector and machined metal mounting bracket. -->
+<path d="M24 75 35 68v119l-11-7z" fill="url(#bracket)" stroke="#4e515a" stroke-width="1.4"/>
+<path d="M24 79 35 74M24 174l11 6" fill="none" stroke="#fff" stroke-opacity=".75" stroke-width="1.2"/>
+<circle cx="29.5" cy="88" r="2.1" fill="#3c3e46" stroke="#f0f1f3" stroke-width=".8"/>
+<circle cx="29.5" cy="161" r="2.1" fill="#3c3e46" stroke="#f0f1f3" stroke-width=".8"/>
+<!-- Layered underside, exposed cooling fins, and raised red shroud. -->
+<path d="M35 75Q39 63 53 61h159q16 0 19 14v91q-3 15-19 16H50q-13-2-15-13z" transform="translate(0 7)" fill="url(#caseSide)" stroke="#07080d" stroke-width="2"/>
+<path d="M50 174h158q12 0 18-8v12q-4 10-17 10H52q-13-1-17-9v-11q5 5 15 6z" fill="#181a21" stroke="#777982" stroke-width="1"/>
+<path d="M60 181h135" fill="none" stroke="#c3c5ca" stroke-opacity=".45" stroke-width="1.3"/>
+<path d="M72 178v8m8-8v8m8-8v8m8-8v8m8-8v8m8-8v8m8-8v8m8-8v8m8-8v8m8-8v8m8-8v8m8-8v8m8-8v8" stroke="#92949b" stroke-opacity=".65" stroke-width="1.1"/>
+<path d="M37 78q3-15 17-17h157q15 1 18 15v82q-2 13-17 15H51q-13-1-14-13z" fill="url(#shroud)" stroke="url(#redBevel)" stroke-width="3"/>
+<path d="M44 78q4-11 14-12h150q12 1 15 12" fill="none" stroke="#ffe0cf" stroke-opacity=".78" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M46 164q10 7 25 7h127q13 0 20-7" fill="none" stroke="#270d19" stroke-opacity=".8" stroke-width="2.4"/>
+<!-- Twin fans are modeled as separate metal and polymer assemblies. -->
+<use href="#fan" transform="translate(96 121)"/>
+<use href="#fan" transform="translate(176 121)"/>
+<!-- Small raised fasteners catch the same upper-left light. -->
+<g fill="url(#hub)" stroke="#f6c6bd" stroke-width=".7">
+  <circle cx="48" cy="76" r="2.2"/><circle cx="215" cy="76" r="2.2"/>
+  <circle cx="48" cy="164" r="2.2"/><circle cx="215" cy="164" r="2.2"/>
+</g>
+<path d="M46.8 76h2.4m164.6 0h2.4M46.8 164h2.4m164.6 0h2.4" stroke="#4e252c" stroke-width=".6"/>
+</g>
+</svg>

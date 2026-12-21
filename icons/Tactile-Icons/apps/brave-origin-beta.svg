@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- oxylite-depth-refinement: batch-1 / brave-origin-beta -->
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<defs>
+        <linearGradient id="shield" x1=".16" y1=".08" x2=".82" y2=".96"><stop stop-color="#8bc9f4"/><stop offset=".14" stop-color="#2869ad"/><stop offset=".45" stop-color="#153f79"/><stop offset=".76" stop-color="#082650"/><stop offset="1" stop-color="#061a38"/></linearGradient>
+        <linearGradient id="steel" x1="0" y1="0" x2=".9" y2="1"><stop stop-color="#f5fcff"/><stop offset=".18" stop-color="#aecde0"/><stop offset=".42" stop-color="#507eaa"/><stop offset=".6" stop-color="#e7f5ff"/><stop offset="1" stop-color="#496b8e"/></linearGradient>
+        <linearGradient id="fur" x1=".2" y1="0" x2=".78" y2="1"><stop stop-color="#fff6d9"/><stop offset=".28" stop-color="#c9dced"/><stop offset=".55" stop-color="#789bbd"/><stop offset=".78" stop-color="#f4f8fa"/><stop offset="1" stop-color="#8296ac"/></linearGradient>
+        <linearGradient id="furShade" x1="0" y1="0" x2=".3" y2="1"><stop stop-color="#daeafa"/><stop offset="1" stop-color="#54728e"/></linearGradient>
+        <radialGradient id="eye"><stop stop-color="#101b2b"/><stop offset=".7" stop-color="#07111e"/><stop offset="1" stop-color="#020812"/></radialGradient>
+        <linearGradient id="tag" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fffef4"/><stop offset=".55" stop-color="#f2ead2"/><stop offset="1" stop-color="#afa68d"/></linearGradient>
+        <linearGradient id="shine" x2="0" y2="1"><stop stop-color="#fff" stop-opacity=".86"/><stop offset=".32" stop-color="#d9f3ff" stop-opacity=".22"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+        <filter id="shadow" x="-25%" y="-25%" width="150%" height="165%"><feGaussianBlur stdDeviation="5"/></filter>
+        <filter id="smallShadow" x="-30%" y="-30%" width="160%" height="170%"><feGaussianBlur stdDeviation="2"/></filter>
+        </defs>
+
+        <ellipse cx="128" cy="228" rx="91" ry="15" fill="#06162d" opacity=".48" filter="url(#shadow)"/>
+        <!-- A shaped heraldic shield with a turned metal edge, not an app tile. -->
+        <path d="M128 15 215 43 212 133Q207 190 128 232 49 190 44 133L41 43Z" fill="#06172d" opacity=".65" transform="translate(0 6)" filter="url(#smallShadow)"/>
+        <path d="M128 13 216 42 213 133Q207 190 128 232 49 190 43 133L40 42Z" fill="url(#steel)" stroke="#071b34" stroke-width="4" stroke-linejoin="round"/>
+        <path d="M128 20 208 47 205 132Q200 182 128 221 56 182 51 132L48 47Z" fill="url(#shield)" stroke="#c8e6fa" stroke-width="2.5"/>
+        <path d="M56 52Q95 34 126 38M200 52Q181 43 162 41" fill="none" stroke="#fff" stroke-opacity=".72" stroke-width="4" stroke-linecap="round"/>
+        <!-- Lion relief: brow, cheek, muzzle, and mane are separate overlapping enamel forms. -->
+        <path d="M83 87 67 68 91 73 103 58 119 67 137 58 151 70 174 65 163 88Q182 103 176 130L162 149 171 164 150 157 142 174 127 164 112 175 103 159 84 165 94 148Q75 135 76 112Z" fill="#041831" opacity=".7" transform="translate(1 6)"/>
+        <path d="M82 87 66 67 91 73 103 57 119 67 137 58 151 70 175 65 163 88Q182 103 176 130L162 149 171 164 150 157 142 174 127 164 112 175 103 159 84 165 94 148Q75 135 76 112Z" fill="url(#furShade)" stroke="#d9f0ff" stroke-width="2.5" stroke-linejoin="round"/>
+        <path d="m86 91-10-13 18 5 10-15 14 10 18-9 12 13 18-4-9 16q12 11 8 29l-17-7-12 9-16-5-15 8-13-10-13 5q-5-17 5-32Z" fill="url(#fur)" stroke="#fff" stroke-opacity=".78" stroke-width="1.8" stroke-linejoin="round"/>
+        <path d="m86 92 13 8-5 20-15 8q-4-20 7-36m76 1-12 9 5 18 14 6q5-19-7-33M98 137l17 7 13-5 14 6 11-7-3 16-11 8-13-8-15 8-12-8Z" fill="#7895b1" stroke="#eaf7ff" stroke-opacity=".68" stroke-width="2" stroke-linejoin="round"/>
+        <path d="m101 98 17 6-2 13-18 3-7-9Zm36 1 17-5 9 10-8 10-18-2Z" fill="#10243a" stroke="#f5fbff" stroke-width="2" stroke-linejoin="round"/>
+        <ellipse cx="108" cy="108" rx="5" ry="4" fill="url(#eye)"/><ellipse cx="150" cy="108" rx="5" ry="4" fill="url(#eye)"/>
+        <path d="m119 129 9-7 10 7-10 8Z" fill="#1b2e43" stroke="#fff" stroke-width="1.8"/>
+        <path d="M117 139q11 9 22 0M128 137v10" fill="none" stroke="#f8fbff" stroke-width="2" stroke-linecap="round"/>
+        <path d="M52 53Q59 107 67 125M202 55q-1 38-9 54" fill="none" stroke="url(#shine)" stroke-width="7" stroke-linecap="round" opacity=".8"/>
+        <!-- Small raised Origin tab retained as the variant cue. -->
+        <path d="M162 183h48q7 0 7 7v19q0 7-7 7h-48q-7 0-7-7v-19q0-7 7-7Z" fill="#06182d" opacity=".65" transform="translate(0 4)"/>
+        <path d="M160 179h48q7 0 7 7v19q0 7-7 7h-48q-7 0-7-7v-19q0-7 7-7Z" fill="url(#tag)" stroke="#45566a" stroke-width="2"/>
+        <text x="184" y="199" text-anchor="middle" font-family="Noto Sans,sans-serif" font-size="11" font-weight="700" fill="#273347">ORIGIN</text>
+        
+</svg>

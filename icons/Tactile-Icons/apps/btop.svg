@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- oxylite-depth-refinement: batch-2 / btop -->
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<defs>
+      <linearGradient id="case" x1=".1" y1="0" x2=".9" y2="1"><stop stop-color="#e8f6fa"/><stop offset=".16" stop-color="#829ca7"/><stop offset=".4" stop-color="#344d59"/><stop offset=".68" stop-color="#cad9de"/><stop offset="1" stop-color="#192d37"/></linearGradient>
+      <linearGradient id="glass" x1=".08" y1="0" x2=".86" y2="1"><stop stop-color="#536a79"/><stop offset=".18" stop-color="#1b2d3a"/><stop offset=".6" stop-color="#07131e"/><stop offset="1" stop-color="#030a10"/></linearGradient>
+      <linearGradient id="red" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff18b"/><stop offset=".3" stop-color="#ff8050"/><stop offset=".7" stop-color="#e73428"/><stop offset="1" stop-color="#8b171c"/></linearGradient>
+      <linearGradient id="knob" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff"/><stop offset=".25" stop-color="#d4e3e9"/><stop offset=".6" stop-color="#708692"/><stop offset=".8" stop-color="#f6ffff"/><stop offset="1" stop-color="#31444e"/></linearGradient>
+      <filter id="shadow" x="-20%" y="-25%" width="140%" height="155%"><feGaussianBlur stdDeviation="4"/></filter></defs>
+
+      <ellipse cx="128" cy="220" rx="91" ry="13" fill="#101b20" opacity=".34" filter="url(#shadow)"/>
+      <!-- Compact terminal monitor: cast housing, inset curved glass, feet, and controls. -->
+      <path d="M34 52q0-20 21-20h146q21 0 21 20v132q0 18-18 18H52q-18 0-18-18Z" fill="#1d2931" transform="translate(0 6)"/>
+      <path d="M31 47q0-21 22-21h150q22 0 22 21v134q0 18-18 18H50q-19 0-19-19Z" fill="url(#case)" stroke="#283942" stroke-width="4"/>
+      <path d="M43 50q0-12 13-12h145q12 0 12 12v113q0 12-13 12H56q-13 0-13-13Z" fill="#172833" stroke="#eff9f8" stroke-opacity=".7" stroke-width="2"/>
+      <path d="M48 53q0-9 10-9h137q11 0 11 10v102q0 11-11 11H59q-11 0-11-11Z" fill="url(#glass)"/>
+      <path d="M55 52q47-9 91-5m54 4v26" fill="none" stroke="#e9ffff" stroke-opacity=".68" stroke-width="4" stroke-linecap="round"/>
+      <path d="M62 71h41v10H62Zm0 18h28v8H62Zm0 16h37v8H62Z" fill="#8db1b0" opacity=".7"/>
+      <!-- The btop glyph becomes three red phosphor columns with rounded luminous faces. -->
+      <path d="M122 69h47v13h-32v18h29v13h-29v18h32v13h-47Z" fill="#531619" transform="translate(1 4)"/>
+      <path d="M119 65h47v13h-32v18h29v13h-29v18h32v13h-47Z" fill="url(#red)" stroke="#481820" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M123 68h8v11h-8m0 21h8v14h-8m0 20h8v13h-8" fill="#fff4ca" opacity=".72"/>
+      <path d="M185 181h17l-5 20h-13Zm-130 0h17l-2 20H59Z" fill="url(#case)" stroke="#31434a" stroke-width="2"/>
+      <circle cx="198" cy="185" r="7" fill="url(#knob)" stroke="#263c44" stroke-width="2"/><circle cx="177" cy="185" r="4" fill="#d54a3d" stroke="#fff" stroke-width="1"/>
+      <path d="M48 58q5-8 17-8" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="2" stroke-linecap="round"/>
+    
+</svg>

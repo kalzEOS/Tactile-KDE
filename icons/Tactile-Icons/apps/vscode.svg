@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="blue" x1="47" y1="57" x2="202" y2="199" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8BD8FF"/><stop offset=".35" stop-color="#40B8F4"/><stop offset=".72" stop-color="#168BE2"/><stop offset="1" stop-color="#1160B9"/>
+    </linearGradient>
+    <linearGradient id="fold" x1="135" y1="57" x2="202" y2="202" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D7F5FF"/><stop offset=".38" stop-color="#78CFFF"/><stop offset="1" stop-color="#2385D0"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="60" y1="91" x2="132" y2="166" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D9F7FF"/><stop offset="1" stop-color="#54B6ED"/>
+    </linearGradient>
+    <filter id="shadow" x="21" y="29" width="220" height="205" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="7"/><feOffset dy="8"/><feComponentTransfer><feFuncA type="linear" slope=".34"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <g transform="translate(-26.8 -26.2) scale(1.2)" filter="url(#shadow)">
+    <path d="m38 91 47-36 49 37 44-34q7-5 14-1l21 11q7 4 7 12v98q0 8-7 12l-21 11q-7 4-14-1l-44-34-49 37-47-36q-5-4 0-8l20-17q4-3 8 0l19 15 34-28-34-28-19 15q-4 3-8 0L38 99q-5-4 0-8z" fill="url(#blue)" stroke="#1165AE" stroke-width="3" stroke-linejoin="round"/>
+    <path d="m180 59 19-1q7 0 7 8v124q0 8-7 8l-19-1z" fill="url(#fold)" stroke="#C7F1FF" stroke-opacity=".8" stroke-width="2"/>
+    <path d="m66 91 74 57-17 14-39-30-20 16q-4 3-8 0l-13-10 32-27-32-26 13-10q4-3 8 0z" fill="url(#edge)" opacity=".9"/>
+    <path d="M53 93 86 67l38 29-34 28-37-31z" fill="#F5FDFF" opacity=".16"/>
+    <path d="m185 69 14 0v111l-14 0z" fill="#FFFFFF" opacity=".17"/>
+    <path d="m41 93 43-33 46 35 47-35" fill="none" stroke="#D4F5FF" stroke-opacity=".85" stroke-width="3" stroke-linecap="round"/>
+  </g>
+</svg>

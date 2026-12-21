@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<!-- Batch 5: Goverlay's layered windows become stacked blue-tinted glass display panels --><defs>
+ <linearGradient id="steel" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#fff"/><stop offset=".12" stop-color="#d9e2e5"/><stop offset=".38" stop-color="#74828a"/><stop offset=".62" stop-color="#e9f1f2"/><stop offset=".84" stop-color="#7e898e"/><stop offset="1" stop-color="#424b50"/></linearGradient>
+ <linearGradient id="blackEnamel" x1="0" y1="0" x2=".7" y2="1"><stop stop-color="#59636b"/><stop offset=".16" stop-color="#232b32"/><stop offset=".65" stop-color="#090e13"/><stop offset=".9" stop-color="#35424a"/><stop offset="1" stop-color="#11171c"/></linearGradient>
+ <linearGradient id="redEnamel" x1="0" y1="0" x2=".75" y2="1"><stop stop-color="#ffe2db"/><stop offset=".12" stop-color="#ff675a"/><stop offset=".48" stop-color="#dc211e"/><stop offset=".83" stop-color="#9c151c"/><stop offset=".96" stop-color="#f58377"/><stop offset="1" stop-color="#71121a"/></linearGradient>
+ <linearGradient id="blueEnamel" x1="0" y1="0" x2=".7" y2="1"><stop stop-color="#e2faff"/><stop offset=".18" stop-color="#37b6ed"/><stop offset=".55" stop-color="#0876bb"/><stop offset=".85" stop-color="#06446f"/><stop offset="1" stop-color="#032e52"/></linearGradient>
+ <linearGradient id="goldEnamel" x1="0" y1="0" x2=".7" y2="1"><stop stop-color="#fff4c0"/><stop offset=".18" stop-color="#ffd059"/><stop offset=".62" stop-color="#c77b0b"/><stop offset=".9" stop-color="#f4bf38"/><stop offset="1" stop-color="#78450a"/></linearGradient>
+ <radialGradient id="glass" cx=".3" cy=".2" r=".85"><stop stop-color="#728997"/><stop offset=".18" stop-color="#253947"/><stop offset=".58" stop-color="#08131c"/><stop offset=".88" stop-color="#142632"/><stop offset="1" stop-color="#02080d"/></radialGradient>
+ <filter id="shadow" x="-25%" y="-25%" width="150%" height="170%"><feGaussianBlur in="SourceAlpha" stdDeviation="3" result="b"/><feOffset in="b" dx="1" dy="5" result="o"/><feFlood flood-color="#1b1715" flood-opacity=".52" result="s"/><feComposite in="s" in2="o" operator="in"/></filter>
+ <filter id="bevel" x="-24%" y="-24%" width="148%" height="165%"><feGaussianBlur in="SourceAlpha" stdDeviation=".7" result="h"/><feSpecularLighting in="h" surfaceScale="5" specularConstant="1.2" specularExponent="12" lighting-color="#fff" result="s"><feDistantLight azimuth="225" elevation="68"/></feSpecularLighting><feComposite in="s" in2="SourceAlpha" operator="in" result="shine"/><feMerge><feMergeNode in="SourceGraphic"/><feMergeNode in="shine"/></feMerge></filter>
+ </defs>
+<path d="M75 36h132q15 0 15 15v132q0 15-15 15H75q-15 0-15-15V51q0-15 15-15z" fill="#095082" opacity=".58" transform="translate(12 12)"/>
+<path d="M59 27h132q15 0 15 15v132q0 15-15 15H59q-15 0-15-15V42q0-15 15-15z" fill="#147fbd" opacity=".74" transform="translate(7 7)"/>
+<path d="M44 20h136q16 0 16 16v133q0 16-16 16H44q-16 0-16-16V36q0-16 16-16z" fill="url(#steel)" stroke="#4d626d" stroke-width="4" filter="url(#shadow)" transform="translate(0 4)"/>
+<path d="M44 16h136q16 0 16 16v133q0 16-16 16H44q-16 0-16-16V32q0-16 16-16z" fill="url(#blueEnamel)" stroke="#d8f7ff" stroke-width="3"/>
+<rect x="43" y="32" width="138" height="116" rx="8" fill="url(#glass)" stroke="#eefcff" stroke-width="3"/>
+<path d="M51 41h117q-16 40-55 65H51z" fill="#b7f1ff" opacity=".24"/><path d="M48 158h128" stroke="#fff" stroke-width="4" opacity=".66" stroke-linecap="round"/>
+<path d="M65 194v17m89-17v17m-89 0h89" stroke="url(#steel)" stroke-width="7" stroke-linecap="round"/>
+</svg>

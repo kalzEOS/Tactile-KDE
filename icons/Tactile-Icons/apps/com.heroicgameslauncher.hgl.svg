@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- oxylite-depth-refinement: batch-1 / heroic -->
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<defs>
+        <linearGradient id="gold" x1=".1" y1="0" x2=".7" y2="1"><stop stop-color="#fff3b1"/><stop offset=".18" stop-color="#ffd95e"/><stop offset=".48" stop-color="#d99a16"/><stop offset=".68" stop-color="#fff0a2"/><stop offset="1" stop-color="#80500a"/></linearGradient>
+        <linearGradient id="steel" x1="0" y1="0" x2="1" y2=".8"><stop stop-color="#f4f8ff"/><stop offset=".16" stop-color="#a7bacf"/><stop offset=".43" stop-color="#465d79"/><stop offset=".68" stop-color="#d0dbe8"/><stop offset="1" stop-color="#293c55"/></linearGradient>
+        <linearGradient id="enamel" x1=".15" y1="0" x2=".8" y2="1"><stop stop-color="#688eca"/><stop offset=".2" stop-color="#315b9b"/><stop offset=".56" stop-color="#19345f"/><stop offset=".82" stop-color="#0d2042"/><stop offset="1" stop-color="#07132a"/></linearGradient>
+        <linearGradient id="blade" x1="0" y1="0" x2="1" y2=".25"><stop stop-color="#fff6c1"/><stop offset=".32" stop-color="#ffe58a"/><stop offset=".52" stop-color="#bd7910"/><stop offset=".8" stop-color="#fff0a2"/><stop offset="1" stop-color="#9a610c"/></linearGradient>
+        <filter id="shadow" x="-25%" y="-25%" width="150%" height="165%"><feGaussianBlur stdDeviation="6"/></filter>
+        </defs>
+
+        <ellipse cx="128" cy="224" rx="82" ry="14" fill="#10192a" opacity=".5" filter="url(#shadow)"/>
+        <!-- The shield is an independently edged heraldic object. -->
+        <path d="M128 24 211 51 204 140q-8 50-76 89-68-39-76-89l-7-89Z" fill="#08172c" opacity=".7" transform="translate(0 7)"/>
+        <path d="M128 18 216 47 209 140q-8 53-81 95-73-42-81-95l-7-93Z" fill="url(#steel)" stroke="#1a2940" stroke-width="4" stroke-linejoin="round"/>
+        <path d="M128 27 205 53 199 139q-7 45-71 83-64-38-71-83l-6-86Z" fill="url(#enamel)" stroke="#d9e6f7" stroke-width="2.5" stroke-linejoin="round"/>
+        <path d="M61 58q40-22 68-21m69 24q-17-8-32-11" fill="none" stroke="#fff" stroke-opacity=".62" stroke-width="4" stroke-linecap="round"/>
+        <path d="M75 69q53-24 106-3" fill="none" stroke="#a9d2ff" stroke-opacity=".32" stroke-width="2"/>
+        <!-- Raised golden sword/exclamation: pommel, guard, grip, and blade have separate faces. -->
+        <path d="m119 46 18 0 4 104-13 23-14-23Z" fill="#4b2f0c" opacity=".8" transform="translate(4 7)"/>
+        <path d="m117 45 19 0 2 99-11 22-12-22Z" fill="url(#gold)" stroke="#553a13" stroke-width="3" stroke-linejoin="round"/>
+        <path d="m119 51 6 0-1 82-7 10Z" fill="#fff8d0" opacity=".78"/>
+        <path d="M106 139q22 8 43 0l-5 15q-17 8-34 0Z" fill="url(#steel)" stroke="#273a53" stroke-width="2.5"/>
+        <path d="M115 154h23l-3 21h-17Z" fill="url(#gold)" stroke="#573a14" stroke-width="2"/>
+        <path d="M116 157h5v15h-5Zm12 0h5v15h-5Z" fill="#75440d" opacity=".75"/>
+        <path d="m121 176 7 15 8-15Z" fill="url(#steel)" stroke="#293d56" stroke-width="2"/>
+        <circle cx="126.5" cy="202" r="6" fill="url(#gold)" stroke="#503710" stroke-width="2"/>
+        
+</svg>

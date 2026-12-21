@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- oxylite-depth-refinement: batch-3 / haruna -->
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<defs>
+      <linearGradient id="film" x1=".05" y1="0" x2=".95" y2="1"><stop stop-color="#fff"/><stop offset=".18" stop-color="#c6d4dc"/><stop offset=".5" stop-color="#70838e"/><stop offset=".76" stop-color="#edf4f6"/><stop offset="1" stop-color="#40525d"/></linearGradient>
+      <linearGradient id="cell" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#354652"/><stop offset=".55" stop-color="#182833"/><stop offset="1" stop-color="#09151e"/></linearGradient>
+      <linearGradient id="play" x1="0" y1="0" x2=".7" y2="1"><stop stop-color="#8ff1ff"/><stop offset=".5" stop-color="#3ab5e6"/><stop offset="1" stop-color="#125986"/></linearGradient>
+      <filter id="shadow" x="-20%" y="-25%" width="140%" height="150%"><feGaussianBlur stdDeviation="4"/></filter></defs>
+
+      <ellipse cx="128" cy="221" rx="77" ry="10" fill="#142129" opacity=".3" filter="url(#shadow)"/>
+      <!-- The H is formed from two curled perforated film strips and a raised bridge. -->
+      <path d="M42 38h69v180H42q-8 0-8-8V46q0-8 8-8Zm103 0h69q8 0 8 8v164q0 8-8 8h-69Z" fill="#263640" transform="translate(0 6)"/>
+      <path d="M39 32h70v180H39q-8 0-8-8V40q0-8 8-8Zm108 0h70q8 0 8 8v164q0 8-8 8h-70Z" fill="url(#film)" stroke="#263b47" stroke-width="4"/>
+      <path d="M47 43h54v157H47q-5 0-5-6V49q0-6 5-6Zm108 0h54q5 0 5 6v145q0 6-5 6h-54Z" fill="url(#cell)" stroke="#f5ffff" stroke-opacity=".72" stroke-width="2"/>
+      <g fill="#d7e2e4" stroke="#42535b" stroke-width="1.5"><rect x="48" y="51" width="13" height="15" rx="3"/><rect x="48" y="85" width="13" height="15" rx="3"/><rect x="48" y="120" width="13" height="15" rx="3"/><rect x="48" y="154" width="13" height="15" rx="3"/><rect x="48" y="182" width="13" height="11" rx="3"/><rect x="87" y="51" width="13" height="15" rx="3"/><rect x="87" y="85" width="13" height="15" rx="3"/><rect x="87" y="120" width="13" height="15" rx="3"/><rect x="87" y="154" width="13" height="15" rx="3"/><rect x="87" y="182" width="13" height="11" rx="3"/><rect x="156" y="51" width="13" height="15" rx="3"/><rect x="156" y="85" width="13" height="15" rx="3"/><rect x="156" y="120" width="13" height="15" rx="3"/><rect x="156" y="154" width="13" height="15" rx="3"/><rect x="156" y="182" width="13" height="11" rx="3"/><rect x="195" y="51" width="13" height="15" rx="3"/><rect x="195" y="85" width="13" height="15" rx="3"/><rect x="195" y="120" width="13" height="15" rx="3"/><rect x="195" y="154" width="13" height="15" rx="3"/><rect x="195" y="182" width="13" height="11" rx="3"/></g>
+      <path d="M72 112h112q12 0 12 12v12q0 12-12 12H72q-12 0-12-12v-12q0-12 12-12Z" fill="url(#film)" stroke="#344852" stroke-width="3"/>
+      <path d="M102 119v22l21-11Z" fill="url(#play)" stroke="#f0ffff" stroke-width="2"/>
+      <path d="M42 44q18-8 38-5m75 5h37" fill="none" stroke="#fff" stroke-opacity=".8" stroke-width="3" stroke-linecap="round"/>
+    
+</svg>

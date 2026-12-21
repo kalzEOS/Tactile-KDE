@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- oxylite-depth-refinement: batch-2 / cachyos-sysctl-manager -->
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<defs>
+      <linearGradient id="teal" x1=".12" y1="0" x2=".86" y2="1"><stop stop-color="#caffff"/><stop offset=".18" stop-color="#52e8e7"/><stop offset=".5" stop-color="#08bac4"/><stop offset=".78" stop-color="#08788c"/><stop offset="1" stop-color="#064553"/></linearGradient>
+      <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e2ffff"/><stop offset=".3" stop-color="#61caff"/><stop offset=".75" stop-color="#1688d0"/><stop offset="1" stop-color="#09517e"/></linearGradient>
+      <linearGradient id="steel" x1="0" y1="0" x2="1" y2=".8"><stop stop-color="#fff"/><stop offset=".2" stop-color="#bad6df"/><stop offset=".52" stop-color="#708d99"/><stop offset=".75" stop-color="#efffff"/><stop offset="1" stop-color="#435f6b"/></linearGradient>
+      <filter id="softShadow" x="-20%" y="-30%" width="140%" height="165%"><feGaussianBlur stdDeviation="5"/></filter>
+      <filter id="shadow" x="-20%" y="-25%" width="145%" height="155%"><feGaussianBlur stdDeviation="4"/></filter></defs>
+
+      <ellipse cx="126" cy="216" rx="82" ry="10" fill="#073b43" opacity=".26" filter="url(#softShadow)"/>
+      <!-- Same faceted Cachy C family, paired with raised glass control beads and a metal gear. -->
+      <path d="m174 37 44 0-50 47v30l42 38h-42l-43-40V78Z" fill="#064450" transform="translate(0 6)"/>
+      <path d="m164 30 47 0-51 49v31l43 40h-42l-43-40V73Z" fill="url(#teal)" stroke="#075564" stroke-width="4" stroke-linejoin="round"/>
+      <path d="m165 38 33 0-38 36-26-1Z" fill="#c9ffff"/><path d="m126 79 31 0v31l-28 27-21-20 18-17Z" fill="#087b88"/>
+      <path d="m112 71 28-29h24l-34 34v29l31 29-22 20-36-37Z" fill="url(#blue)" stroke="#d9ffff" stroke-width="2"/>
+      <!-- Three convex controls are staggered along the original dot arc. -->
+      <circle cx="224" cy="56" r="8" fill="url(#blue)" stroke="#e5ffff" stroke-width="2"/><ellipse cx="221" cy="53" rx="3" ry="2" fill="#fff"/>
+      <circle cx="226" cy="100" r="12" fill="url(#blue)" stroke="#eaffff" stroke-width="2"/><ellipse cx="222" cy="96" rx="4" ry="2.5" fill="#fff"/>
+      <circle cx="217" cy="148" r="17" fill="url(#blue)" stroke="#e9ffff" stroke-width="2.5"/><ellipse cx="211" cy="142" rx="6" ry="3.5" fill="#fff"/>
+      <path d="m194 185 6-5 5 2 4-4 5 1 3 6 5 1 1 5-4 4 1 5-4 4-5-1-4 4-5-2-1-6-5-2-1-5 4-4Z" fill="url(#steel)" stroke="#1c6872" stroke-width="2"/>
+      <circle cx="209" cy="192" r="5" fill="#096a75" stroke="#e8ffff" stroke-width="2"/>
+      <path d="M118 68q14-17 29-20" fill="none" stroke="#fff" stroke-opacity=".82" stroke-width="4" stroke-linecap="round"/>
+    
+</svg>

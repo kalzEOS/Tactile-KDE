@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- oxylite-depth-refinement: batch-3 / corectrl -->
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<defs>
+      <linearGradient id="chip" x1=".1" y1="0" x2=".9" y2="1"><stop stop-color="#d6e5e9"/><stop offset=".15" stop-color="#586a74"/><stop offset=".47" stop-color="#202a32"/><stop offset=".75" stop-color="#677880"/><stop offset="1" stop-color="#111921"/></linearGradient>
+      <linearGradient id="die" x1=".08" y1="0" x2=".9" y2="1"><stop stop-color="#71808a"/><stop offset=".25" stop-color="#202b35"/><stop offset=".7" stop-color="#101820"/><stop offset="1" stop-color="#050b10"/></linearGradient>
+      <linearGradient id="amber" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff0a0"/><stop offset=".3" stop-color="#ffac43"/><stop offset=".7" stop-color="#e96624"/><stop offset="1" stop-color="#8f3020"/></linearGradient>
+      <linearGradient id="red" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ffdfcf"/><stop offset=".34" stop-color="#ff5948"/><stop offset="1" stop-color="#a51f24"/></linearGradient>
+      <filter id="shadow" x="-20%" y="-25%" width="140%" height="150%"><feGaussianBlur stdDeviation="4"/></filter></defs>
+
+      <ellipse cx="128" cy="220" rx="89" ry="11" fill="#151c23" opacity=".33" filter="url(#shadow)"/>
+      <!-- Processor package with projecting pins, ceramic substrate, and inset silicon die. -->
+      <path d="M57 42h142v164H57q-14 0-14-14V56q0-14 14-14Z" fill="#33424b" transform="translate(0 6)"/>
+      <path d="M51 35h148v171H51q-14 0-14-14V49q0-14 14-14Z" fill="url(#chip)" stroke="#263640" stroke-width="4"/>
+      <g stroke="#87979b" stroke-width="3"><path d="M58 28v10m23-10v10m23-10v10m23-10v10m23-10v10m23-10v10m23-10v10M58 207v13m23-13v13m23-13v13m23-13v13m23-13v13m23-13v13m23-13v13"/></g>
+      <path d="M55 47h132v145H55Z" fill="url(#die)" stroke="#d2e4e8" stroke-width="3"/>
+      <path d="M64 54q35-9 66-4m48 4v19" fill="none" stroke="#fff" stroke-opacity=".66" stroke-width="3" stroke-linecap="round"/>
+      <!-- C mark is a copper conductor loop; red and amber bars are separate control sliders. -->
+      <path d="M144 75q-24-20-47-4-19 14-19 41 0 30 23 42 25 13 45-7l-13-13q-14 11-25 3-11-8-11-25 0-17 10-25 11-9 25 1Z" fill="#1e1010" transform="translate(2 5)"/>
+      <path d="M141 71q-24-20-47-4-19 14-19 41 0 30 23 42 25 13 45-7l-13-13q-14 11-25 3-11-8-11-25 0-17 10-25 11-9 25 1Z" fill="url(#amber)" stroke="#ffd98d" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M154 77h13v99h-13Zm25-18h11v117h-11Z" fill="#431c1b" transform="translate(1 5)"/><path d="M151 73h13v99h-13Z" fill="url(#red)" stroke="#ffd4b8" stroke-width="2"/><path d="M176 55h12v117h-12Z" fill="url(#amber)" stroke="#ffe6a8" stroke-width="2"/>
+      <path d="M154 78h5v87h-5m26-104h5v104h-5" stroke="#fff4cf" stroke-opacity=".72" stroke-width="2"/>
+      <circle cx="66" cy="187" r="4" fill="#fa6242"/><circle cx="81" cy="187" r="4" fill="#f7c85e"/><path d="M56 45h120" stroke="#fff" stroke-opacity=".48" stroke-width="2"/>
+    
+</svg>

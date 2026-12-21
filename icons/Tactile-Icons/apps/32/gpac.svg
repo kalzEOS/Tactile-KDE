@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>GPAC — polished red ring and black orb</title>
+<defs>
+  <linearGradient id="ringFace" x1=".18" y1=".04" x2=".78" y2="1">
+    <stop stop-color="#fff0e7"/><stop offset=".1" stop-color="#ff8b78"/>
+    <stop offset=".27" stop-color="#e53032"/><stop offset=".51" stop-color="#a8101d"/>
+    <stop offset=".72" stop-color="#f34a45"/><stop offset=".91" stop-color="#78111c"/>
+    <stop offset="1" stop-color="#cf292f"/>
+  </linearGradient>
+  <linearGradient id="ringSide" x1="0" y1="0" x2="0" y2="1">
+    <stop stop-color="#8e1821"/><stop offset=".32" stop-color="#4b0d17"/>
+    <stop offset=".78" stop-color="#240b12"/><stop offset="1" stop-color="#a21e27"/>
+  </linearGradient>
+  <linearGradient id="innerBevel" x1="0" y1="0" x2=".7" y2="1">
+    <stop stop-color="#ffd8cc"/><stop offset=".2" stop-color="#d83637"/>
+    <stop offset=".58" stop-color="#4c1219"/><stop offset=".86" stop-color="#210d13"/>
+    <stop offset="1" stop-color="#b32a30"/>
+  </linearGradient>
+  <radialGradient id="orbFace" cx=".3" cy=".18" r=".88">
+    <stop stop-color="#b5c2c7"/><stop offset=".07" stop-color="#68777d"/>
+    <stop offset=".18" stop-color="#343e43"/><stop offset=".48" stop-color="#11171b"/>
+    <stop offset=".76" stop-color="#05090c"/><stop offset=".94" stop-color="#20282d"/>
+    <stop offset="1" stop-color="#030608"/>
+  </radialGradient>
+  <filter id="ground" x="-.2" y="-.2" width="1.4" height="1.5" color-interpolation-filters="sRGB">
+    <feGaussianBlur stdDeviation="3.2"/>
+  </filter>
+  <filter id="orbSpecular" x="-.12" y="-.12" width="1.24" height="1.3" color-interpolation-filters="sRGB">
+    <feGaussianBlur in="SourceAlpha" stdDeviation="1.1" result="height"/>
+    <feSpecularLighting in="height" surfaceScale="7" specularConstant="1.12" specularExponent="22" lighting-color="#effbff" result="shine">
+      <feDistantLight azimuth="225" elevation="68"/>
+    </feSpecularLighting>
+    <feComposite in="shine" in2="SourceAlpha" operator="in" result="edge"/>
+    <feMerge><feMergeNode in="SourceGraphic"/><feMergeNode in="edge"/></feMerge>
+  </filter>
+</defs>
+<!-- Tight shadow grounds the circular mark without a floating halo. -->
+<ellipse cx="128" cy="235" rx="83" ry="10" fill="#180a0d" opacity=".32" filter="url(#ground)"/>
+<!-- Deep red underside and rolled enamel face preserve the native ring silhouette. -->
+<circle cx="128" cy="128" r="113" transform="translate(0 5)" fill="url(#ringSide)"/>
+<circle cx="128" cy="128" r="112" fill="url(#ringFace)" stroke="#5d0f19" stroke-width="2.4"/>
+<!-- Recessed inner turn catches a dark occlusion edge before the black glass sphere. -->
+<circle cx="128" cy="128" r="75" fill="#300d14" stroke="#ff9686" stroke-opacity=".55" stroke-width="1.4"/>
+<circle cx="128" cy="128" r="70" fill="url(#innerBevel)"/>
+<!-- The original upper notch remains visible and joins the ring to the orb. -->
+<path d="M108 17Q128 11 148 17L137 70Q128 75 119 70Z" fill="#070b0e" stroke="#230b11" stroke-width="1.2"/>
+<circle cx="128" cy="128" r="63" fill="url(#orbFace)" filter="url(#orbSpecular)"/>
+<!-- Curved reflections follow the ring and sphere surfaces. -->
+<path d="M21 121C24 69 62 29 111 20" fill="none" stroke="#fff1e9" stroke-width="3.2" stroke-linecap="round" opacity=".78"/>
+<path d="M28 111C35 73 65 43 94 34" fill="none" stroke="#ffd5ca" stroke-width="1.1" stroke-linecap="round" opacity=".52"/>
+<path d="M49 116C54 83 76 62 106 57" fill="none" stroke="#ffc1b4" stroke-width="2" stroke-linecap="round" opacity=".64"/>
+<path d="M82 89Q96 68 119 67" fill="none" stroke="#f5ffff" stroke-width="1.5" stroke-linecap="round" opacity=".62"/>
+<path d="M85 94Q99 79 115 78" fill="none" stroke="#d6e8ed" stroke-width=".7" stroke-linecap="round" opacity=".43"/>
+<path d="M73 187C103 203 154 204 183 187" fill="none" stroke="#ff9d8c" stroke-width="2.1" stroke-linecap="round" opacity=".43"/>
+</svg>

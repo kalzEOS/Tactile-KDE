@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- oxylite-depth-refinement: batch-3 / mission-center -->
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<defs>
+      <linearGradient id="housing" x1=".08" y1="0" x2=".9" y2="1"><stop stop-color="#fff"/><stop offset=".17" stop-color="#dce2e5"/><stop offset=".45" stop-color="#88949b"/><stop offset=".68" stop-color="#f1f5f6"/><stop offset="1" stop-color="#4b5964"/></linearGradient>
+      <linearGradient id="glass" x1=".1" y1="0" x2=".8" y2="1"><stop stop-color="#536276"/><stop offset=".3" stop-color="#252e43"/><stop offset="1" stop-color="#101a2a"/></linearGradient>
+      <linearGradient id="blue" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#8af1ff"/><stop offset=".35" stop-color="#40b5d3"/><stop offset="1" stop-color="#126381"/></linearGradient>
+      <filter id="shadow" x="-20%" y="-25%" width="140%" height="150%"><feGaussianBlur stdDeviation="4"/></filter></defs>
+
+      <ellipse cx="128" cy="219" rx="88" ry="11" fill="#1c2230" opacity=".32" filter="url(#shadow)"/>
+      <!-- Desktop monitoring instrument with two inset glass panels and a raised lower bezel. -->
+      <path d="M30 44q0-18 18-18h160q18 0 18 18v150q0 18-18 18H48q-18 0-18-18Z" fill="#333d49" transform="translate(0 6)"/>
+      <path d="M27 38q0-18 18-18h166q18 0 18 18v151q0 18-18 18H45q-18 0-18-18Z" fill="url(#housing)" stroke="#4f5d64" stroke-width="4"/>
+      <path d="M38 44q0-10 11-10h148q11 0 11 10v126q0 11-11 11H49q-11 0-11-11Z" fill="#172231" stroke="#f8ffff" stroke-opacity=".76" stroke-width="2"/>
+      <path d="M44 49q0-7 8-7h32q7 0 7 7v106q0 8-8 8H52q-8 0-8-8Z" fill="url(#glass)" stroke="#bbcbd0" stroke-width="2"/>
+      <path d="M99 49q0-7 8-7h83q8 0 8 7v106q0 8-8 8h-83q-8 0-8-8Z" fill="url(#glass)" stroke="#bbcbd0" stroke-width="2"/>
+      <path d="M51 57h24m-24 10h18m-18 10h25" stroke="#6a8192" stroke-width="3" stroke-linecap="round"/>
+      <path d="M54 143v-31l8 8 7-20 8 11" fill="none" stroke="url(#blue)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M110 137h12v-32h12v19h12V79h12v26h12v-44h12v76Z" fill="#1c566e" opacity=".72"/><path d="M110 125h12v-26h12v18h12v-45h12v29h12v-39h12v68Z" fill="url(#blue)" stroke="#caffff" stroke-width="1.5"/>
+      <path d="M43 48q23-9 38-4m22 1q39-8 79-3" fill="none" stroke="#fff" stroke-opacity=".72" stroke-width="3" stroke-linecap="round"/>
+      <circle cx="69" cy="189" r="5" fill="#183847" stroke="#f5ffff" stroke-width="2"/><circle cx="69" cy="189" r="2" fill="#50dfd2"/>
+    
+</svg>
